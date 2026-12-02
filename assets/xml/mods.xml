@@ -2855,6 +2855,20 @@
     </Mutators>
     <DungeonUnique />
   </DungeonModifier>
+  <DungeonModifier id="WORM_INFESTATION" type="0x16b">
+    <DisplayId>Worm Infestation</DisplayId>
+    <Description>Worms appear more frequently.</Description>
+    <Weight>50000</Weight>
+    <Labels>ROLLABLE,PRIMORDIALCAVERN</Labels>
+    <IncompatibleLabels>FUNGAL,PRIMORDIALCAVERN</IncompatibleLabels>
+    <Mutators>
+      <GlobalFlag>WORM_INFESTATION</GlobalFlag>
+      <EntityStatMultiplier stat="XP" amount="1.15" />
+      <EntityDropMultiplier amount="1.15" />
+      <EntityDustMultiplier amount="1.2" />
+    </Mutators>
+    <DungeonUnique />
+  </DungeonModifier>
   <DungeonModifier id="ORYXMANIA_PORTAL" type="0x015f">
     <DisplayId>Oryxmania Rumble</DisplayId>
     <Description>A portal to the Oryxmania Rumble will appear after the boss is defeated.</Description>
@@ -3139,7 +3153,7 @@
     <Description>The Dwarf Miner's Drill Starts Fully Charged.</Description>
     <Weight>50000</Weight>
     <Labels>ROLLABLE,POWEREDUP,FUNGAL</Labels>
-    <IncompatibleLabels>POWEREDUP</IncompatibleLabels>
+    <IncompatibleLabels>POWEREDUP,FUNGAL</IncompatibleLabels>
     <Mutators>
       <GlobalFlag>POWEREDUP</GlobalFlag>
       <EntityStatMultiplier stat="XP" amount="1.2" />

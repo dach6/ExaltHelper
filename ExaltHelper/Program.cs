@@ -46,7 +46,7 @@ internal static class Program
 			catch
 			{
 			}
-			_gameVersion = "7.2.0.1.0";
+			_gameVersion = "7.3.0.0.0";
 			return _gameVersion;
 		}
 	}

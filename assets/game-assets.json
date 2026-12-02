@@ -1,27 +1,27 @@
 {
     "schemaVersion":  1,
-    "gameVersion":  "7.2.0.1.0",
+    "gameVersion":  "7.3.0.0.0",
     "provenance":  {
                        "origin":  "Locally installed official Production client",
-                       "extractedUtc":  "2026-11-06T04:03:05.6645931Z",
+                       "extractedUtc":  "2026-12-01T22:25:45.0000000Z",
                        "sources":  [
                                        {
                                            "fileName":  "resources.assets",
                                            "relativePath":  "resources.assets",
-                                           "sha256":  "CB64FA1CBFBFDBB3ECBAC28FCEC5FFDAC214D9B8FAF34C136C74901093637878",
-                                           "bytes":  430230800
+                                           "sha256":  "7CB6066DD702C88CF557B05308E23F8167436CCE40AC2BE192755C62B8FBC684",
+                                           "bytes":  430739680
                                        },
                                        {
                                            "fileName":  "global-metadata.dat",
                                            "relativePath":  "il2cpp_data/Metadata/global-metadata.dat",
-                                           "sha256":  "0F3CD3E0045341D8958EBF189A13202AEF67B39B881B5B4536B08D3ABF522DBD",
-                                           "bytes":  17498332
+                                           "sha256":  "E5DD51A985ED2EC952524BDB6DC38FD762B76E9C34A6A7F7C3CB78170F6564BD",
+                                           "bytes":  17664784
                                        }
                                    ],
                        "versionEvidence":  {
-                                               "byteOffset":  11034925,
+                                               "byteOffset":  11127399,
                                                "fileName":  "global-metadata.dat",
-                                               "value":  "7.2.0.1.0"
+                                               "value":  "7.3.0.0.0"
                                            },
                        "extractor":  {
                                          "fileName":  "Tomato-v1.9.2.jar",
@@ -37,21 +37,21 @@
                                                     ]
                    },
     "counts":  {
-                   "objects":  36857,
-                   "runtimeObjects":  36855,
-                   "items":  12843,
-                   "grounds":  10398,
-                   "objectRows":  37338,
-                   "groundRows":  10398
+                   "objects":  37197,
+                   "runtimeObjects":  37195,
+                   "items":  12943,
+                   "grounds":  10499,
+                   "objectRows":  37678,
+                   "groundRows":  10499
                },
     "changes":  {
-                    "previousGameVersion":  "7.2.0.0.0",
-                    "previousObjectsSha256":  "FC9151DEEB7FBF1B3EF9788833C8296E1C16C2D5664A9394421914C8E79570CD",
-                    "addedObjects":  0,
-                    "changedObjects":  1,
-                    "removedObjects":  0,
-                    "addedItems":  0,
-                    "addedGrounds":  0
+                    "previousGameVersion":  "7.2.0.1.0",
+                    "previousObjectsSha256":  "87833A6B1CE541971E5EA5127AB8CDC4F17908E01493BFB89B6AFF6F96BD78AC",
+                    "addedObjects":  343,
+                    "changedObjects":  97,
+                    "removedObjects":  3,
+                    "addedItems":  100,
+                    "addedGrounds":  101
                 },
     "sourceIdExceptions":  [
                                {
@@ -91,60 +91,60 @@
                        },
     "nativeHook":  {
                        "file":  "ExaltHelper_Data/version.dll",
-                       "status":  "Retained unchanged. Game-specific mappings and authenticated gameplay remain unverified for 7.2.0.1.0.",
-                       "gameAssemblySha256":  "D3DFFB55AAB250BD719554EEEFD9F57EDCD51EF9A6D32F690ADFCBB1780CB1B0"
+                       "status":  "Retained unchanged. Required 16 IL2CPP exports present in current GameAssembly.dll; game-specific mappings and authenticated gameplay remain unverified for 7.3.0.0.0.",
+                       "gameAssemblySha256":  "F8BB840DF6442DDD7DDCAA3D2F3A4643F63A4D775821078495BDA14DC70D5453"
                    },
     "files":  [
                   {
                       "relativePath":  "ExaltHelper_Data/Objects.xml",
-                      "sha256":  "87833A6B1CE541971E5EA5127AB8CDC4F17908E01493BFB89B6AFF6F96BD78AC",
-                      "bytes":  30414923
+                      "sha256":  "1A99188DB2AB3939FE1CE86451127E54C70CE4B9B0F7DF6FCE11ABCA33A9878A",
+                      "bytes":  30777216
                   },
                   {
                       "relativePath":  "ExaltHelper_Data/GroundTypes.xml",
-                      "sha256":  "B59186CC758ACED16DCA0B056AA980AA9A3125919936B7DB5B00861D08697261",
-                      "bytes":  2903828
+                      "sha256":  "3B6332FEFC0E7B5C05700108BA9EE68120EED6D4BFF7A30DE6EA1188334F935B",
+                      "bytes":  2928009
                   },
                   {
                       "relativePath":  "ObjectID.list",
-                      "sha256":  "59BAB61CC000F99D39D655509F5143674CCA410ADDF3B269B7FA82F753D2E59D",
-                      "bytes":  3007445,
+                      "sha256":  "2B553D40C05CE6E98676BD1B24486FCED2AE70BFAA6FA8E94F7D66D2AF8E2C1F",
+                      "bytes":  3041417,
                       "embeddedResource":  "ObjectID.list"
                   },
                   {
                       "relativePath":  "TileID.list",
-                      "sha256":  "DAB485265A98C34F165324249252F71CBC8EA47B0F23F17B5D71C9CBD83A86E3",
-                      "bytes":  762512
+                      "sha256":  "5D647891DBD4DCD64FA6CB17999F70EBFED56EACDA78C8B8FC802D9B46720769",
+                      "bytes":  767601
                   },
                   {
                       "relativePath":  "assets/flatbuffer/spritesheetf",
-                      "sha256":  "890D96C740774F36BDD96F4A767D6C249EA9B3AFA896F2C42C27EF6FCE345BF2",
-                      "bytes":  13906208
+                      "sha256":  "9DF3073396C295F6D41B321EEAA1D31B33A1361ABF94A2ACD50A5CD9C0FFB515",
+                      "bytes":  13983472
                   },
                   {
                       "relativePath":  "assets/sprites/mapObjects.png",
-                      "sha256":  "3119422DCBB66AD753B4D84A808C2954FEB459729FBF19BC307D2B0CB7CD153F",
-                      "bytes":  7783251
+                      "sha256":  "B0B14D4CB28E8797C37BAD9A55E1CE32F1E4F2605BB2113F3D0D725E1DB588B5",
+                      "bytes":  7829902
                   },
                   {
                       "relativePath":  "assets/sprites/characters.png",
-                      "sha256":  "BE547F98E206AAEB08DD822C3F03EDD1A6DC45CCEFF2186142524FAA8F5A1D1B",
-                      "bytes":  9361524
+                      "sha256":  "5FF99D7F869EBD7177390EA29F6CDE51B30DDABD270CB10B9826D4120843B989",
+                      "bytes":  8331688
                   },
                   {
                       "relativePath":  "assets/xml/mods.xml",
-                      "sha256":  "2AF1FB3A5A6EA6E01DB42BEBBDDFC6DEB2E91D10497EC6977183238F24360C04",
-                      "bytes":  145180
+                      "sha256":  "EBB67B1025A6F020DDA1F0109394D8C20493908E5F0121F41C6B5B51041B662E",
+                      "bytes":  145770
                   },
                   {
                       "relativePath":  "assets/xml/enchantments.xml",
-                      "sha256":  "BE8D2EF6F331D9CB294C340E1877A0B09D676553735D079E5CC6F5FEE9BFCCA5",
-                      "bytes":  976910
+                      "sha256":  "7E12B384634ACF644DEDB86CF945FCCC9E821B1F1F8F450D6C7A14F63B89BAEB",
+                      "bytes":  992850
                   },
                   {
                       "relativePath":  "assets/xml/forgeProperties.xml",
-                      "sha256":  "2C3D61B2327033C370598D40B93385BDC65E0F9675FF0E2A748B656B97DC7F65",
-                      "bytes":  1128451
+                      "sha256":  "AA1F16BDF6AAB17C40FC00A46CD83239E4039ADC34A7989750B1E711EDC517DD",
+                      "bytes":  1138176
                   },
                   {
                       "relativePath":  "ID3.list",
@@ -154,7 +154,7 @@
                   },
                   {
                       "relativePath":  "ExaltHelper_Data/version.txt",
-                      "sha256":  "873871D26D04A8BC9A71A752C514EB34BDD140A6D3D9183B3EC5E8D2A6D98759",
+                      "sha256":  "2556EE46FA521E2B6B7EACC3DE07C05179E8EE4CBAC9515584677C7A6500867E",
                       "bytes":  9
                   },
                   {
@@ -187,8 +187,8 @@
 
                                                         ],
                                         "spriteRect":  {
-                                                           "x":  6818,
-                                                           "y":  2006,
+                                                           "x":  6838,
+                                                           "y":  1490,
                                                            "width":  8,
                                                            "height":  8,
                                                            "atlasRelativePath":  "assets/sprites/mapObjects.png"
@@ -225,8 +225,8 @@
                                                             }
                                                         ],
                                         "spriteRect":  {
-                                                           "x":  6818,
-                                                           "y":  1994,
+                                                           "x":  6838,
+                                                           "y":  1478,
                                                            "width":  8,
                                                            "height":  8,
                                                            "atlasRelativePath":  "assets/sprites/mapObjects.png"
@@ -272,29 +272,142 @@
                                     }
                       },
                       {
-                          "id":  3089,
-                          "kind":  "changed",
-                          "before":  {
-                                         "objectName":  "Ocean Trench Key",
-                                         "dungeonDifficulty":  "",
-                                         "tooltipEffects":  [
-                                                                {
-                                                                    "name":  "Dungeon Difficulty",
-                                                                    "description":  "5"
-                                                                }
-                                                            ]
-                                     },
+                          "id":  36589,
+                          "kind":  "added",
                           "after":  {
-                                        "objectName":  "Ocean Trench Key",
-                                        "displayName":  "Ocean Trench Key",
+                                        "objectName":  "Wormtooth Saw",
+                                        "displayName":  "Wormtooth Saw",
+                                        "slotType":  2,
+                                        "labels":  [
+                                                       "EQUIPMENT",
+                                                       "WEAPON",
+                                                       "DAGGER",
+                                                       "UT",
+                                                       "TAB_UT",
+                                                       "POWERTIER_SS",
+                                                       "XPBONUS",
+                                                       "ORG_FUNGAL"
+                                                   ],
+                                        "sprite":  true,
+                                        "projectiles":  [
+                                                            {
+                                                                "id":  0,
+                                                                "minDamage":  180,
+                                                                "maxDamage":  230,
+                                                                "rateOfFire":  1.15
+                                                            }
+                                                        ],
+                                        "spriteRect":  {
+                                                           "x":  6406,
+                                                           "y":  1898,
+                                                           "width":  8,
+                                                           "height":  8,
+                                                           "atlasRelativePath":  "assets/sprites/mapObjects.png"
+                                                       }
+                                    }
+                      },
+                      {
+                          "id":  11048,
+                          "kind":  "added",
+                          "after":  {
+                                        "objectName":  "Tezutsu Hanabi Shiny",
+                                        "displayName":  "Tezutsu Hanabi (Shiny)",
+                                        "slotType":  23,
+                                        "labels":  [
+                                                       "EQUIPMENT",
+                                                       "ABILITY",
+                                                       "ORG_MOONLIGHT",
+                                                       "ORG_UMI",
+                                                       "UT",
+                                                       "TAB_UT",
+                                                       "POWERTIER_S",
+                                                       "XPBONUS",
+                                                       "STATMOD",
+                                                       "SHINY"
+                                                   ],
+                                        "sprite":  true,
+                                        "projectiles":  [
+
+                                                        ],
+                                        "spriteRect":  {
+                                                           "x":  6838,
+                                                           "y":  1670,
+                                                           "width":  8,
+                                                           "height":  8,
+                                                           "atlasRelativePath":  "assets/sprites/mapObjects.png"
+                                                       }
+                                    }
+                      },
+                      {
+                          "id":  36593,
+                          "kind":  "added",
+                          "after":  {
+                                        "objectName":  "Primordial Cavern Key",
+                                        "displayName":  "Primordial Cavern Key",
                                         "slotType":  10,
-                                        "dungeonDifficulty":  "5",
+                                        "dungeonDifficulty":  "8.5",
+                                        "labels":  [
+                                                       "KEY",
+                                                       "LEGEND_KEY",
+                                                       "COMMUNITY"
+                                                   ],
                                         "tooltipEffects":  [
                                                                {
                                                                    "name":  "Warning",
                                                                    "description":  "Keys can only be used once you have 10 or more stars!"
                                                                }
-                                                           ]
+                                                           ],
+                                        "sprite":  true,
+                                        "spriteRect":  {
+                                                           "x":  6406,
+                                                           "y":  1934,
+                                                           "width":  8,
+                                                           "height":  8,
+                                                           "atlasRelativePath":  "assets/sprites/mapObjects.png"
+                                                       }
+                                    }
+                      },
+                      {
+                          "id":  1151,
+                          "kind":  "changed",
+                          "before":  {
+                                         "objectName":  "Tome of the Mushroom Tribes",
+                                         "labels":  [
+                                                        "EQUIPMENT",
+                                                        "ABILITY",
+                                                        "TOME",
+                                                        "UT",
+                                                        "TAB_UT",
+                                                        "POWERTIER_S",
+                                                        "XPBONUS",
+                                                        "MPCOST",
+                                                        "ORG_FUNGAL"
+                                                    ]
+                                     },
+                          "after":  {
+                                        "objectName":  "Tome of the Mushroom Tribes",
+                                        "displayName":  "Tome of the Mushroom Tribes",
+                                        "slotType":  4,
+                                        "labels":  [
+                                                       "EQUIPMENT",
+                                                       "ABILITY",
+                                                       "TOME",
+                                                       "UT",
+                                                       "TAB_UT",
+                                                       "POWERTIER_S",
+                                                       "XPBONUS",
+                                                       "MPCOST",
+                                                       "ORG_FUNGAL",
+                                                       "TOMEOFTHEMUSHROOMTRIBES"
+                                                   ],
+                                        "sprite":  true,
+                                        "spriteRect":  {
+                                                           "x":  6478,
+                                                           "y":  1670,
+                                                           "width":  8,
+                                                           "height":  8,
+                                                           "atlasRelativePath":  "assets/sprites/mapObjects.png"
+                                                       }
                                     }
                       }
                   ]

@@ -17195,8 +17195,8 @@ On ability use summon a snow golem that can be controlled and attacks nearby ene
     <EnchantmentLabels>UNIQUE,MAGUS,WEAPONDAMAGE,WEAPONFIRERATE,WEAPONRANGE</EnchantmentLabels>
     <IncompatibleWithEnchantmentLabels>UNIQUE,WEAPONDAMAGE,WEAPONFIRERATE,WEAPONRANGE</IncompatibleWithEnchantmentLabels>
     <Mutators>
-      <SetSubAttack subAttackIndex="0" subAttackObject="MotMG 2023 Subattack Item">0</SetSubAttack>
-      <SetSubAttack subAttackIndex="1" subAttackObject="MotMG 2023 Subattack Item">1</SetSubAttack>
+      <SetSubAttack subAttackIndex="0" subAttackObject="MotMG 2023 Subattack Item Staff">0</SetSubAttack>
+      <SetSubAttack subAttackIndex="1" subAttackObject="MotMG 2023 Subattack Item Staff">1</SetSubAttack>
     </Mutators>
     <PowerLevelAdd>0</PowerLevelAdd>
     <PowerLevelMult>1</PowerLevelMult>
@@ -17215,7 +17215,7 @@ On ability use summon a snow golem that can be controlled and attacks nearby ene
     <EnchantmentLabels>UNIQUE,SNIPER,WEAPONDAMAGE,WEAPONFIRERATE,WEAPONRANGE</EnchantmentLabels>
     <IncompatibleWithEnchantmentLabels>UNIQUE,WEAPONDAMAGE,WEAPONFIRERATE,WEAPONRANGE</IncompatibleWithEnchantmentLabels>
     <Mutators>
-      <SetSubAttack subAttackIndex="2" subAttackObject="MotMG 2023 Subattack Item">0</SetSubAttack>
+      <SetSubAttack subAttackIndex="2" subAttackObject="MotMG 2023 Subattack Item Staff">0</SetSubAttack>
     </Mutators>
     <PowerLevelAdd>0</PowerLevelAdd>
     <PowerLevelMult>1</PowerLevelMult>
@@ -17234,7 +17234,7 @@ On ability use summon a snow golem that can be controlled and attacks nearby ene
     <EnchantmentLabels>UNIQUE,STALWART,WEAPONDAMAGE,WEAPONFIRERATE,WEAPONRANGE</EnchantmentLabels>
     <IncompatibleWithEnchantmentLabels>UNIQUE,WEAPONDAMAGE,WEAPONFIRERATE,WEAPONRANGE</IncompatibleWithEnchantmentLabels>
     <Mutators>
-      <SetSubAttack subAttackIndex="3" subAttackObject="MotMG 2023 Subattack Item">0</SetSubAttack>
+      <SetSubAttack subAttackIndex="3" subAttackObject="MotMG 2023 Subattack Item Staff">0</SetSubAttack>
     </Mutators>
     <PowerLevelAdd>0</PowerLevelAdd>
     <PowerLevelMult>1</PowerLevelMult>
@@ -17253,8 +17253,8 @@ On ability use summon a snow golem that can be controlled and attacks nearby ene
     <EnchantmentLabels>UNIQUE,SWIFTBLADE,WEAPONDAMAGE,WEAPONFIRERATE,WEAPONRANGE</EnchantmentLabels>
     <IncompatibleWithEnchantmentLabels>UNIQUE,WEAPONDAMAGE,WEAPONFIRERATE,WEAPONRANGE</IncompatibleWithEnchantmentLabels>
     <Mutators>
-      <SetSubAttack subAttackIndex="4" subAttackObject="MotMG 2023 Subattack Item">0</SetSubAttack>
-      <SetSubAttack subAttackIndex="5" subAttackObject="MotMG 2023 Subattack Item">1</SetSubAttack>
+      <SetSubAttack subAttackIndex="4" subAttackObject="MotMG 2023 Subattack Item Staff">0</SetSubAttack>
+      <SetSubAttack subAttackIndex="5" subAttackObject="MotMG 2023 Subattack Item Staff">1</SetSubAttack>
     </Mutators>
     <PowerLevelAdd>0</PowerLevelAdd>
     <PowerLevelMult>1</PowerLevelMult>
@@ -17273,7 +17273,7 @@ On ability use summon a snow golem that can be controlled and attacks nearby ene
     <EnchantmentLabels>UNIQUE,MAGUS,WEAPONDAMAGE,WEAPONFIRERATE,WEAPONRANGE</EnchantmentLabels>
     <IncompatibleWithEnchantmentLabels>UNIQUE,WEAPONDAMAGE,WEAPONFIRERATE,WEAPONRANGE</IncompatibleWithEnchantmentLabels>
     <Mutators>
-      <SetSubAttack subAttackIndex="6" subAttackObject="MotMG 2023 Subattack Item">0</SetSubAttack>
+      <SetSubAttack subAttackIndex="0" subAttackObject="MotMG 2023 Subattack Item Sword">0</SetSubAttack>
     </Mutators>
     <PowerLevelAdd>0</PowerLevelAdd>
     <PowerLevelMult>1</PowerLevelMult>
@@ -17292,7 +17292,7 @@ On ability use summon a snow golem that can be controlled and attacks nearby ene
     <EnchantmentLabels>UNIQUE,SNIPER,WEAPONDAMAGE,WEAPONFIRERATE,WEAPONRANGE</EnchantmentLabels>
     <IncompatibleWithEnchantmentLabels>UNIQUE,WEAPONDAMAGE,WEAPONFIRERATE,WEAPONRANGE</IncompatibleWithEnchantmentLabels>
     <Mutators>
-      <SetSubAttack subAttackIndex="7" subAttackObject="MotMG 2023 Subattack Item">0</SetSubAttack>
+      <SetSubAttack subAttackIndex="1" subAttackObject="MotMG 2023 Subattack Item Sword">0</SetSubAttack>
     </Mutators>
     <PowerLevelAdd>0</PowerLevelAdd>
     <PowerLevelMult>1</PowerLevelMult>
@@ -17311,7 +17311,7 @@ On ability use summon a snow golem that can be controlled and attacks nearby ene
     <EnchantmentLabels>UNIQUE,STALWART,WEAPONDAMAGE,WEAPONFIRERATE,WEAPONRANGE</EnchantmentLabels>
     <IncompatibleWithEnchantmentLabels>UNIQUE,WEAPONDAMAGE,WEAPONFIRERATE,WEAPONRANGE</IncompatibleWithEnchantmentLabels>
     <Mutators>
-      <SetSubAttack subAttackIndex="8" subAttackObject="MotMG 2023 Subattack Item">0</SetSubAttack>
+      <SetSubAttack subAttackIndex="2" subAttackObject="MotMG 2023 Subattack Item Sword">0</SetSubAttack>
     </Mutators>
     <PowerLevelAdd>0</PowerLevelAdd>
     <PowerLevelMult>1</PowerLevelMult>
@@ -17330,7 +17330,7 @@ On ability use summon a snow golem that can be controlled and attacks nearby ene
     <EnchantmentLabels>UNIQUE,SWIFTBLADE,WEAPONDAMAGE,WEAPONFIRERATE,WEAPONRANGE</EnchantmentLabels>
     <IncompatibleWithEnchantmentLabels>UNIQUE,WEAPONDAMAGE,WEAPONFIRERATE,WEAPONRANGE</IncompatibleWithEnchantmentLabels>
     <Mutators>
-      <SetSubAttack subAttackIndex="9" subAttackObject="MotMG 2023 Subattack Item">0</SetSubAttack>
+      <SetSubAttack subAttackIndex="3" subAttackObject="MotMG 2023 Subattack Item Sword">0</SetSubAttack>
     </Mutators>
     <PowerLevelAdd>0</PowerLevelAdd>
     <PowerLevelMult>1</PowerLevelMult>
@@ -17349,9 +17349,9 @@ On ability use summon a snow golem that can be controlled and attacks nearby ene
     <EnchantmentLabels>UNIQUE,MAGUS,WEAPONDAMAGE,WEAPONFIRERATE,WEAPONRANGE</EnchantmentLabels>
     <IncompatibleWithEnchantmentLabels>UNIQUE,WEAPONDAMAGE,WEAPONFIRERATE,WEAPONRANGE</IncompatibleWithEnchantmentLabels>
     <Mutators>
-      <SetSubAttack subAttackIndex="0" subAttackObject="MotMG 2023 Subattack Item 2">0</SetSubAttack>
-      <SetSubAttack subAttackIndex="1" subAttackObject="MotMG 2023 Subattack Item 2">1</SetSubAttack>
-      <SetSubAttack subAttackIndex="2" subAttackObject="MotMG 2023 Subattack Item 2">2</SetSubAttack>
+      <SetSubAttack subAttackIndex="0" subAttackObject="MotMG 2023 Subattack Item Dagger">0</SetSubAttack>
+      <SetSubAttack subAttackIndex="1" subAttackObject="MotMG 2023 Subattack Item Dagger">1</SetSubAttack>
+      <SetSubAttack subAttackIndex="2" subAttackObject="MotMG 2023 Subattack Item Dagger">2</SetSubAttack>
     </Mutators>
     <PowerLevelAdd>0</PowerLevelAdd>
     <PowerLevelMult>1</PowerLevelMult>
@@ -17370,7 +17370,7 @@ On ability use summon a snow golem that can be controlled and attacks nearby ene
     <EnchantmentLabels>UNIQUE,SNIPER,WEAPONDAMAGE,WEAPONFIRERATE,WEAPONRANGE</EnchantmentLabels>
     <IncompatibleWithEnchantmentLabels>UNIQUE,WEAPONDAMAGE,WEAPONFIRERATE,WEAPONRANGE</IncompatibleWithEnchantmentLabels>
     <Mutators>
-      <SetSubAttack subAttackIndex="3" subAttackObject="MotMG 2023 Subattack Item 2">0</SetSubAttack>
+      <SetSubAttack subAttackIndex="3" subAttackObject="MotMG 2023 Subattack Item Dagger">0</SetSubAttack>
     </Mutators>
     <PowerLevelAdd>0</PowerLevelAdd>
     <PowerLevelMult>1</PowerLevelMult>
@@ -17389,7 +17389,7 @@ On ability use summon a snow golem that can be controlled and attacks nearby ene
     <EnchantmentLabels>UNIQUE,STALWART,WEAPONDAMAGE,WEAPONFIRERATE,WEAPONRANGE</EnchantmentLabels>
     <IncompatibleWithEnchantmentLabels>UNIQUE,WEAPONDAMAGE,WEAPONFIRERATE,WEAPONRANGE</IncompatibleWithEnchantmentLabels>
     <Mutators>
-      <SetSubAttack subAttackIndex="4" subAttackObject="MotMG 2023 Subattack Item 2">0</SetSubAttack>
+      <SetSubAttack subAttackIndex="4" subAttackObject="MotMG 2023 Subattack Item Dagger">0</SetSubAttack>
     </Mutators>
     <PowerLevelAdd>0</PowerLevelAdd>
     <PowerLevelMult>1</PowerLevelMult>
@@ -17408,9 +17408,9 @@ On ability use summon a snow golem that can be controlled and attacks nearby ene
     <EnchantmentLabels>UNIQUE,SWIFTBLADE,WEAPONDAMAGE,WEAPONFIRERATE,WEAPONRANGE</EnchantmentLabels>
     <IncompatibleWithEnchantmentLabels>UNIQUE,WEAPONDAMAGE,WEAPONFIRERATE,WEAPONRANGE</IncompatibleWithEnchantmentLabels>
     <Mutators>
-      <SetSubAttack subAttackIndex="5" subAttackObject="MotMG 2023 Subattack Item 2">0</SetSubAttack>
-      <SetSubAttack subAttackIndex="6" subAttackObject="MotMG 2023 Subattack Item 2">1</SetSubAttack>
-      <SetSubAttack subAttackIndex="7" subAttackObject="MotMG 2023 Subattack Item 2">2</SetSubAttack>
+      <SetSubAttack subAttackIndex="5" subAttackObject="MotMG 2023 Subattack Item Dagger">0</SetSubAttack>
+      <SetSubAttack subAttackIndex="6" subAttackObject="MotMG 2023 Subattack Item Dagger">1</SetSubAttack>
+      <SetSubAttack subAttackIndex="7" subAttackObject="MotMG 2023 Subattack Item Dagger">2</SetSubAttack>
     </Mutators>
     <PowerLevelAdd>0</PowerLevelAdd>
     <PowerLevelMult>1</PowerLevelMult>
@@ -17429,8 +17429,8 @@ On ability use summon a snow golem that can be controlled and attacks nearby ene
     <EnchantmentLabels>UNIQUE,MAGUS,WEAPONDAMAGE,WEAPONFIRERATE,WEAPONRANGE</EnchantmentLabels>
     <IncompatibleWithEnchantmentLabels>UNIQUE,WEAPONDAMAGE,WEAPONFIRERATE,WEAPONRANGE</IncompatibleWithEnchantmentLabels>
     <Mutators>
-      <SetSubAttack subAttackIndex="8" subAttackObject="MotMG 2023 Subattack Item 2">0</SetSubAttack>
-      <SetSubAttack subAttackIndex="9" subAttackObject="MotMG 2023 Subattack Item 2">1</SetSubAttack>
+      <SetSubAttack subAttackIndex="0" subAttackObject="MotMG 2023 Subattack Item Wand">0</SetSubAttack>
+      <SetSubAttack subAttackIndex="1" subAttackObject="MotMG 2023 Subattack Item Wand">1</SetSubAttack>
     </Mutators>
     <PowerLevelAdd>0</PowerLevelAdd>
     <PowerLevelMult>1</PowerLevelMult>
@@ -17449,7 +17449,7 @@ On ability use summon a snow golem that can be controlled and attacks nearby ene
     <EnchantmentLabels>UNIQUE,SNIPER,WEAPONDAMAGE,WEAPONFIRERATE,WEAPONRANGE</EnchantmentLabels>
     <IncompatibleWithEnchantmentLabels>UNIQUE,WEAPONDAMAGE,WEAPONFIRERATE,WEAPONRANGE</IncompatibleWithEnchantmentLabels>
     <Mutators>
-      <SetSubAttack subAttackIndex="10" subAttackObject="MotMG 2023 Subattack Item 2">0</SetSubAttack>
+      <SetSubAttack subAttackIndex="2" subAttackObject="MotMG 2023 Subattack Item Wand">0</SetSubAttack>
     </Mutators>
     <PowerLevelAdd>0</PowerLevelAdd>
     <PowerLevelMult>1</PowerLevelMult>
@@ -17468,7 +17468,7 @@ On ability use summon a snow golem that can be controlled and attacks nearby ene
     <EnchantmentLabels>UNIQUE,STALWART,WEAPONDAMAGE,WEAPONFIRERATE,WEAPONRANGE</EnchantmentLabels>
     <IncompatibleWithEnchantmentLabels>UNIQUE,WEAPONDAMAGE,WEAPONFIRERATE,WEAPONRANGE</IncompatibleWithEnchantmentLabels>
     <Mutators>
-      <SetSubAttack subAttackIndex="11" subAttackObject="MotMG 2023 Subattack Item 2">0</SetSubAttack>
+      <SetSubAttack subAttackIndex="3" subAttackObject="MotMG 2023 Subattack Item Wand">0</SetSubAttack>
     </Mutators>
     <PowerLevelAdd>0</PowerLevelAdd>
     <PowerLevelMult>1</PowerLevelMult>
@@ -17487,7 +17487,7 @@ On ability use summon a snow golem that can be controlled and attacks nearby ene
     <EnchantmentLabels>UNIQUE,SWIFTBLADE,WEAPONDAMAGE,WEAPONFIRERATE,WEAPONRANGE</EnchantmentLabels>
     <IncompatibleWithEnchantmentLabels>UNIQUE,WEAPONDAMAGE,WEAPONFIRERATE,WEAPONRANGE</IncompatibleWithEnchantmentLabels>
     <Mutators>
-      <SetSubAttack subAttackIndex="12" subAttackObject="MotMG 2023 Subattack Item 2">0</SetSubAttack>
+      <SetSubAttack subAttackIndex="4" subAttackObject="MotMG 2023 Subattack Item Wand">0</SetSubAttack>
     </Mutators>
     <PowerLevelAdd>0</PowerLevelAdd>
     <PowerLevelMult>1</PowerLevelMult>
@@ -17506,8 +17506,8 @@ On ability use summon a snow golem that can be controlled and attacks nearby ene
     <EnchantmentLabels>UNIQUE,MAGUS,WEAPONDAMAGE,WEAPONFIRERATE,WEAPONRANGE</EnchantmentLabels>
     <IncompatibleWithEnchantmentLabels>UNIQUE,WEAPONDAMAGE,WEAPONFIRERATE,WEAPONRANGE</IncompatibleWithEnchantmentLabels>
     <Mutators>
-      <SetSubAttack subAttackIndex="0" subAttackObject="MotMG 2023 Subattack Item 3">0</SetSubAttack>
-      <SetSubAttack subAttackIndex="1" subAttackObject="MotMG 2023 Subattack Item 3">1</SetSubAttack>
+      <SetSubAttack subAttackIndex="0" subAttackObject="MotMG 2023 Subattack Item Bow">0</SetSubAttack>
+      <SetSubAttack subAttackIndex="1" subAttackObject="MotMG 2023 Subattack Item Bow">1</SetSubAttack>
     </Mutators>
     <PowerLevelAdd>0</PowerLevelAdd>
     <PowerLevelMult>1</PowerLevelMult>
@@ -17526,8 +17526,8 @@ On ability use summon a snow golem that can be controlled and attacks nearby ene
     <EnchantmentLabels>UNIQUE,SNIPER,WEAPONDAMAGE,WEAPONFIRERATE,WEAPONRANGE</EnchantmentLabels>
     <IncompatibleWithEnchantmentLabels>UNIQUE,WEAPONDAMAGE,WEAPONFIRERATE,WEAPONRANGE</IncompatibleWithEnchantmentLabels>
     <Mutators>
-      <SetSubAttack subAttackIndex="2" subAttackObject="MotMG 2023 Subattack Item 3">0</SetSubAttack>
-      <SetSubAttack subAttackIndex="3" subAttackObject="MotMG 2023 Subattack Item 3">1</SetSubAttack>
+      <SetSubAttack subAttackIndex="2" subAttackObject="MotMG 2023 Subattack Item Bow">0</SetSubAttack>
+      <SetSubAttack subAttackIndex="3" subAttackObject="MotMG 2023 Subattack Item Bow">1</SetSubAttack>
     </Mutators>
     <PowerLevelAdd>0</PowerLevelAdd>
     <PowerLevelMult>1</PowerLevelMult>
@@ -17546,8 +17546,8 @@ On ability use summon a snow golem that can be controlled and attacks nearby ene
     <EnchantmentLabels>UNIQUE,STALWART,WEAPONDAMAGE,WEAPONFIRERATE,WEAPONRANGE</EnchantmentLabels>
     <IncompatibleWithEnchantmentLabels>UNIQUE,WEAPONDAMAGE,WEAPONFIRERATE,WEAPONRANGE</IncompatibleWithEnchantmentLabels>
     <Mutators>
-      <SetSubAttack subAttackIndex="4" subAttackObject="MotMG 2023 Subattack Item 3">0</SetSubAttack>
-      <SetSubAttack subAttackIndex="5" subAttackObject="MotMG 2023 Subattack Item 3">1</SetSubAttack>
+      <SetSubAttack subAttackIndex="4" subAttackObject="MotMG 2023 Subattack Item Bow">0</SetSubAttack>
+      <SetSubAttack subAttackIndex="5" subAttackObject="MotMG 2023 Subattack Item Bow">1</SetSubAttack>
     </Mutators>
     <PowerLevelAdd>0</PowerLevelAdd>
     <PowerLevelMult>1</PowerLevelMult>
@@ -17566,8 +17566,8 @@ On ability use summon a snow golem that can be controlled and attacks nearby ene
     <EnchantmentLabels>UNIQUE,SWIFTBLADE,WEAPONDAMAGE,WEAPONFIRERATE,WEAPONRANGE</EnchantmentLabels>
     <IncompatibleWithEnchantmentLabels>UNIQUE,WEAPONDAMAGE,WEAPONFIRERATE,WEAPONRANGE</IncompatibleWithEnchantmentLabels>
     <Mutators>
-      <SetSubAttack subAttackIndex="6" subAttackObject="MotMG 2023 Subattack Item 3">0</SetSubAttack>
-      <SetSubAttack subAttackIndex="7" subAttackObject="MotMG 2023 Subattack Item 3">1</SetSubAttack>
+      <SetSubAttack subAttackIndex="6" subAttackObject="MotMG 2023 Subattack Item Bow">0</SetSubAttack>
+      <SetSubAttack subAttackIndex="7" subAttackObject="MotMG 2023 Subattack Item Bow">1</SetSubAttack>
     </Mutators>
     <PowerLevelAdd>0</PowerLevelAdd>
     <PowerLevelMult>1</PowerLevelMult>
@@ -17586,8 +17586,8 @@ On ability use summon a snow golem that can be controlled and attacks nearby ene
     <EnchantmentLabels>UNIQUE,MAGUS,WEAPONDAMAGE,WEAPONFIRERATE,WEAPONRANGE</EnchantmentLabels>
     <IncompatibleWithEnchantmentLabels>UNIQUE,WEAPONDAMAGE,WEAPONFIRERATE,WEAPONRANGE</IncompatibleWithEnchantmentLabels>
     <Mutators>
-      <SetSubAttack subAttackIndex="8" subAttackObject="MotMG 2023 Subattack Item 3">0</SetSubAttack>
-      <SetSubAttack subAttackIndex="9" subAttackObject="MotMG 2023 Subattack Item 3">1</SetSubAttack>
+      <SetSubAttack subAttackIndex="0" subAttackObject="MotMG 2023 Subattack Item Katana">0</SetSubAttack>
+      <SetSubAttack subAttackIndex="1" subAttackObject="MotMG 2023 Subattack Item Katana">1</SetSubAttack>
     </Mutators>
     <PowerLevelAdd>0</PowerLevelAdd>
     <PowerLevelMult>1</PowerLevelMult>
@@ -17606,7 +17606,7 @@ On ability use summon a snow golem that can be controlled and attacks nearby ene
     <EnchantmentLabels>UNIQUE,SNIPER,WEAPONDAMAGE,WEAPONFIRERATE,WEAPONRANGE</EnchantmentLabels>
     <IncompatibleWithEnchantmentLabels>UNIQUE,WEAPONDAMAGE,WEAPONFIRERATE,WEAPONRANGE</IncompatibleWithEnchantmentLabels>
     <Mutators>
-      <SetSubAttack subAttackIndex="10" subAttackObject="MotMG 2023 Subattack Item 3">0</SetSubAttack>
+      <SetSubAttack subAttackIndex="2" subAttackObject="MotMG 2023 Subattack Item Katana">0</SetSubAttack>
     </Mutators>
     <PowerLevelAdd>0</PowerLevelAdd>
     <PowerLevelMult>1</PowerLevelMult>
@@ -17625,7 +17625,7 @@ On ability use summon a snow golem that can be controlled and attacks nearby ene
     <EnchantmentLabels>UNIQUE,STALWART,WEAPONDAMAGE,WEAPONFIRERATE,WEAPONRANGE</EnchantmentLabels>
     <IncompatibleWithEnchantmentLabels>UNIQUE,WEAPONDAMAGE,WEAPONFIRERATE,WEAPONRANGE</IncompatibleWithEnchantmentLabels>
     <Mutators>
-      <SetSubAttack subAttackIndex="11" subAttackObject="MotMG 2023 Subattack Item 3">0</SetSubAttack>
+      <SetSubAttack subAttackIndex="3" subAttackObject="MotMG 2023 Subattack Item Katana">0</SetSubAttack>
     </Mutators>
     <PowerLevelAdd>0</PowerLevelAdd>
     <PowerLevelMult>1</PowerLevelMult>
@@ -17644,8 +17644,8 @@ On ability use summon a snow golem that can be controlled and attacks nearby ene
     <EnchantmentLabels>UNIQUE,SWIFTBLADE,WEAPONDAMAGE,WEAPONFIRERATE,WEAPONRANGE</EnchantmentLabels>
     <IncompatibleWithEnchantmentLabels>UNIQUE,WEAPONDAMAGE,WEAPONFIRERATE,WEAPONRANGE</IncompatibleWithEnchantmentLabels>
     <Mutators>
-      <SetSubAttack subAttackIndex="12" subAttackObject="MotMG 2023 Subattack Item 3">0</SetSubAttack>
-      <SetSubAttack subAttackIndex="13" subAttackObject="MotMG 2023 Subattack Item 3">1</SetSubAttack>
+      <SetSubAttack subAttackIndex="4" subAttackObject="MotMG 2023 Subattack Item Katana">0</SetSubAttack>
+      <SetSubAttack subAttackIndex="5" subAttackObject="MotMG 2023 Subattack Item Katana">1</SetSubAttack>
     </Mutators>
     <PowerLevelAdd>0</PowerLevelAdd>
     <PowerLevelMult>1</PowerLevelMult>
@@ -19934,6 +19934,135 @@ On ability use summon a snow golem that can be controlled and attacks nearby ene
     <Mutators>
       <ActivateOnEquip amount="3" stat="DEF">IncrementStat</ActivateOnEquip>
       <AddOnPlayerHitActivate amount="9" channel="noStack" cooldown="18" damageTreshold="20" duration="9" proc="1" stat="DEX">StatBoostSelf</AddOnPlayerHitActivate>
+    </Mutators>
+    <PowerLevelAdd>0</PowerLevelAdd>
+    <PowerLevelMult>1</PowerLevelMult>
+  </Enchantment>
+  <Enchantment id="LIFE_STREAM" type="0x680">
+    <DisplayId>Life Stream</DisplayId>
+    <Texture>
+      <File>enchantments16x16</File>
+      <Index>143</Index>
+    </Texture>
+    <Description>Ability costs 70% more MP. On ability use, release a stream of 8 shots dealing 35 armor piercing damage each, increasing by 4 damage per VIT over 50. On enemy hit while you have a VIT boost, heal 8 HP.</Description>
+    <Weight>3750</Weight>
+    <CompatibleWithItemLabels>ABILITY,SANDSTONESEAL</CompatibleWithItemLabels>
+    <IncompatibleWithItemLabels>RING,ARMOR,WEAPON</IncompatibleWithItemLabels>
+    <IncompatibleWithItemIds />
+    <EnchantmentLabels>AWAKENED,ROLLABLE,CASTING,AWAKENEDABILITY</EnchantmentLabels>
+    <IncompatibleWithEnchantmentLabels>AWAKENED,STATMODMULT,AWAKENEDABILITY</IncompatibleWithEnchantmentLabels>
+    <Mutators>
+      <MultiplyMPCost>1.7</MultiplyMPCost>
+      <AddOnEnemyHitActivate requiredConditions="Vit Boost" cooldown="0.1" amount="8" proc="1">Heal</AddOnEnemyHitActivate>
+      <AddOnPlayerAbilityActivate cooldown="0.5" arcGap="0" gapAngle="0" maxDistance="2.1" minDistance="2.1" numShots="1" offsetAngle="0" proc="1" scalingStat="VIT" statModDamage="4" statModScalingMin="50" targetMouse="true" type="0x8ed3">BulletCreate</AddOnPlayerAbilityActivate>
+      <AddOnPlayerAbilityActivate cooldown="0.5" arcGap="0" gapAngle="0" maxDistance="2.1" minDistance="2.1" numShots="1" offsetAngle="0" proc="1" scalingStat="VIT" statModDamage="4" statModScalingMin="50" targetMouse="true" type="0x8ed4">BulletCreate</AddOnPlayerAbilityActivate>
+      <AddOnPlayerAbilityActivate cooldown="0.5" arcGap="0" gapAngle="0" maxDistance="2.1" minDistance="2.1" numShots="1" offsetAngle="0" proc="1" scalingStat="VIT" statModDamage="4" statModScalingMin="50" targetMouse="true" type="0x8ed5">BulletCreate</AddOnPlayerAbilityActivate>
+      <AddOnPlayerAbilityActivate cooldown="0.5" arcGap="0" gapAngle="0" maxDistance="2.1" minDistance="2.1" numShots="1" offsetAngle="0" proc="1" scalingStat="VIT" statModDamage="4" statModScalingMin="50" targetMouse="true" type="0x8ed6">BulletCreate</AddOnPlayerAbilityActivate>
+      <AddOnPlayerAbilityActivate cooldown="0.5" arcGap="0" gapAngle="0" maxDistance="2.1" minDistance="2.1" numShots="1" offsetAngle="0" proc="1" scalingStat="VIT" statModDamage="4" statModScalingMin="50" targetMouse="true" type="0x8ed7">BulletCreate</AddOnPlayerAbilityActivate>
+      <AddOnPlayerAbilityActivate cooldown="0.5" arcGap="0" gapAngle="0" maxDistance="2.1" minDistance="2.1" numShots="1" offsetAngle="0" proc="1" scalingStat="VIT" statModDamage="4" statModScalingMin="50" targetMouse="true" type="0x8ed8">BulletCreate</AddOnPlayerAbilityActivate>
+      <AddOnPlayerAbilityActivate cooldown="0.5" arcGap="0" gapAngle="0" maxDistance="2.1" minDistance="2.1" numShots="1" offsetAngle="0" proc="1" scalingStat="VIT" statModDamage="4" statModScalingMin="50" targetMouse="true" type="0x8ed9">BulletCreate</AddOnPlayerAbilityActivate>
+      <AddOnPlayerAbilityActivate cooldown="0.5" arcGap="0" gapAngle="0" maxDistance="2.1" minDistance="2.1" numShots="1" offsetAngle="0" proc="1" scalingStat="VIT" statModDamage="4" statModScalingMin="50" targetMouse="true" type="0x8eda">BulletCreate</AddOnPlayerAbilityActivate>
+    </Mutators>
+    <PowerLevelAdd>0</PowerLevelAdd>
+    <PowerLevelMult>1</PowerLevelMult>
+  </Enchantment>
+  <Enchantment id="ENDEMIC_ADAPTATION" type="0x681">
+    <DisplayId>Endemic Adaptation</DisplayId>
+    <Texture>
+      <File>enchantments16x16</File>
+      <Index>143</Index>
+    </Texture>
+    <Description>For each unique negative status effect on the player, for 10 seconds gain stacking +10 VIT and a 20 HP/s Healing increasing by 0.3 per VIT over 90 (20 second cooldown).\n+40 HP</Description>
+    <Weight>3750</Weight>
+    <CompatibleWithItemLabels>EQUIPMENT,ARMOR,FUNGALBREASTPLATE</CompatibleWithItemLabels>
+    <IncompatibleWithItemLabels>WEAPON,ABILITY,RING</IncompatibleWithItemLabels>
+    <IncompatibleWithItemIds />
+    <EnchantmentLabels>AWAKENED,ROLLABLE,SINGLESTAT,ONHITSTAT,PROCVITALITY,STAT,LIFE</EnchantmentLabels>
+    <IncompatibleWithEnchantmentLabels>AWAKENED,ONHITSTAT,PROCVITALITY</IncompatibleWithEnchantmentLabels>
+    <Mutators>
+      <ActivateOnEquip amount="40" stat="MAXHP">IncrementStat</ActivateOnEquip>
+      <AddOnPlayerHitActivate requiredConditions="Armor Broken" amount="10" channel="stack" cooldown="20" duration="10" proc="1" stat="VIT">StatBoostSelf</AddOnPlayerHitActivate>
+      <AddOnPlayerHitActivate requiredConditions="Bleeding" amount="10" channel="stack" cooldown="20" duration="10" proc="1" stat="VIT">StatBoostSelf</AddOnPlayerHitActivate>
+      <AddOnPlayerHitActivate requiredConditions="Curse" amount="10" channel="stack" cooldown="20" duration="10" proc="1" stat="VIT">StatBoostSelf</AddOnPlayerHitActivate>
+      <AddOnPlayerHitActivate requiredConditions="Dazed" amount="10" channel="stack" cooldown="20" duration="10" proc="1" stat="VIT">StatBoostSelf</AddOnPlayerHitActivate>
+      <AddOnPlayerHitActivate requiredConditions="Drought" amount="10" channel="stack" cooldown="20" duration="10" proc="1" stat="VIT">StatBoostSelf</AddOnPlayerHitActivate>
+      <AddOnPlayerHitActivate requiredConditions="Exposed" amount="10" channel="stack" cooldown="20" duration="10" proc="1" stat="VIT">StatBoostSelf</AddOnPlayerHitActivate>
+      <AddOnPlayerHitActivate requiredConditions="Paralyzed" amount="10" channel="stack" cooldown="20" duration="10" proc="1" stat="VIT">StatBoostSelf</AddOnPlayerHitActivate>
+      <AddOnPlayerHitActivate requiredConditions="Petrify" amount="10" channel="stack" cooldown="20" duration="10" proc="1" stat="VIT">StatBoostSelf</AddOnPlayerHitActivate>
+      <AddOnPlayerHitActivate requiredConditions="Quiet" amount="10" channel="stack" cooldown="20" duration="10" proc="1" stat="VIT">StatBoostSelf</AddOnPlayerHitActivate>
+      <AddOnPlayerHitActivate requiredConditions="Sick" amount="10" channel="stack" cooldown="20" duration="10" proc="1" stat="VIT">StatBoostSelf</AddOnPlayerHitActivate>
+      <AddOnPlayerHitActivate requiredConditions="Silenced" amount="10" channel="stack" cooldown="20" duration="10" proc="1" stat="VIT">StatBoostSelf</AddOnPlayerHitActivate>
+      <AddOnPlayerHitActivate requiredConditions="Slowed" amount="10" channel="stack" cooldown="20" duration="10" proc="1" stat="VIT">StatBoostSelf</AddOnPlayerHitActivate>
+      <AddOnPlayerHitActivate requiredConditions="Stunned" amount="10" channel="stack" cooldown="20" duration="10" proc="1" stat="VIT">StatBoostSelf</AddOnPlayerHitActivate>
+      <AddOnPlayerHitActivate requiredConditions="Unstable" amount="10" channel="stack" cooldown="20" duration="10" proc="1" stat="VIT">StatBoostSelf</AddOnPlayerHitActivate>
+      <AddOnPlayerHitActivate requiredConditions="Weak" amount="10" channel="stack" cooldown="20" duration="10" proc="1" stat="VIT">StatBoostSelf</AddOnPlayerHitActivate>
+      <AddOnPlayerHitActivate requiredConditions="Blind" amount="10" channel="stack" cooldown="20" duration="10" proc="1" stat="VIT">StatBoostSelf</AddOnPlayerHitActivate>
+      <AddOnPlayerHitActivate requiredConditions="Confused" amount="10" channel="stack" cooldown="20" duration="10" proc="1" stat="VIT">StatBoostSelf</AddOnPlayerHitActivate>
+      <AddOnPlayerHitActivate requiredConditions="Darkness" amount="10" channel="stack" cooldown="20" duration="10" proc="1" stat="VIT">StatBoostSelf</AddOnPlayerHitActivate>
+      <AddOnPlayerHitActivate requiredConditions="Drunk" amount="10" channel="stack" cooldown="20" duration="10" proc="1" stat="VIT">StatBoostSelf</AddOnPlayerHitActivate>
+      <AddOnPlayerHitActivate requiredConditions="Hallucinating" amount="10" channel="stack" cooldown="20" duration="10" proc="1" stat="VIT">StatBoostSelf</AddOnPlayerHitActivate>
+      <AddOnPlayerHitActivate requiredConditions="Hexed" amount="10" channel="stack" cooldown="20" duration="10" proc="1" stat="VIT">StatBoostSelf</AddOnPlayerHitActivate>
+      <AddOnPlayerHitActivate requiredConditions="Armor Broken" effect="Healing" duration="10" scalingStat="VIT" statModScalingMin="90" statModDuration="0" statModAmount="0.3" proc="1" cooldown="20">ConditionEffectSelf</AddOnPlayerHitActivate>
+      <AddOnPlayerHitActivate requiredConditions="Bleeding" effect="Healing" duration="10" scalingStat="VIT" statModScalingMin="90" statModDuration="0" statModAmount="0.3" proc="1" cooldown="20">ConditionEffectSelf</AddOnPlayerHitActivate>
+      <AddOnPlayerHitActivate requiredConditions="Curse" effect="Healing" duration="10" scalingStat="VIT" statModScalingMin="90" statModDuration="0" statModAmount="0.3" proc="1" cooldown="20">ConditionEffectSelf</AddOnPlayerHitActivate>
+      <AddOnPlayerHitActivate requiredConditions="Dazed" effect="Healing" duration="10" scalingStat="VIT" statModScalingMin="90" statModDuration="0" statModAmount="0.3" proc="1" cooldown="20">ConditionEffectSelf</AddOnPlayerHitActivate>
+      <AddOnPlayerHitActivate requiredConditions="Drought" effect="Healing" duration="10" scalingStat="VIT" statModScalingMin="90" statModDuration="0" statModAmount="0.3" proc="1" cooldown="20">ConditionEffectSelf</AddOnPlayerHitActivate>
+      <AddOnPlayerHitActivate requiredConditions="Exposed" effect="Healing" duration="10" scalingStat="VIT" statModScalingMin="90" statModDuration="0" statModAmount="0.3" proc="1" cooldown="20">ConditionEffectSelf</AddOnPlayerHitActivate>
+      <AddOnPlayerHitActivate requiredConditions="Paralyzed" effect="Healing" duration="10" scalingStat="VIT" statModScalingMin="90" statModDuration="0" statModAmount="0.3" proc="1" cooldown="20">ConditionEffectSelf</AddOnPlayerHitActivate>
+      <AddOnPlayerHitActivate requiredConditions="Petrify" effect="Healing" duration="10" scalingStat="VIT" statModScalingMin="90" statModDuration="0" statModAmount="0.3" proc="1" cooldown="20">ConditionEffectSelf</AddOnPlayerHitActivate>
+      <AddOnPlayerHitActivate requiredConditions="Quiet" effect="Healing" duration="10" scalingStat="VIT" statModScalingMin="90" statModDuration="0" statModAmount="0.3" proc="1" cooldown="20">ConditionEffectSelf</AddOnPlayerHitActivate>
+      <AddOnPlayerHitActivate requiredConditions="Sick" effect="Healing" duration="10" scalingStat="VIT" statModScalingMin="90" statModDuration="0" statModAmount="0.3" proc="1" cooldown="20">ConditionEffectSelf</AddOnPlayerHitActivate>
+      <AddOnPlayerHitActivate requiredConditions="Silenced" effect="Healing" duration="10" scalingStat="VIT" statModScalingMin="90" statModDuration="0" statModAmount="0.3" proc="1" cooldown="20">ConditionEffectSelf</AddOnPlayerHitActivate>
+      <AddOnPlayerHitActivate requiredConditions="Slowed" effect="Healing" duration="10" scalingStat="VIT" statModScalingMin="90" statModDuration="0" statModAmount="0.3" proc="1" cooldown="20">ConditionEffectSelf</AddOnPlayerHitActivate>
+      <AddOnPlayerHitActivate requiredConditions="Stunned" effect="Healing" duration="10" scalingStat="VIT" statModScalingMin="90" statModDuration="0" statModAmount="0.3" proc="1" cooldown="20">ConditionEffectSelf</AddOnPlayerHitActivate>
+      <AddOnPlayerHitActivate requiredConditions="Unstable" effect="Healing" duration="10" scalingStat="VIT" statModScalingMin="90" statModDuration="0" statModAmount="0.3" proc="1" cooldown="20">ConditionEffectSelf</AddOnPlayerHitActivate>
+      <AddOnPlayerHitActivate requiredConditions="Weak" effect="Healing" duration="10" scalingStat="VIT" statModScalingMin="90" statModDuration="0" statModAmount="0.3" proc="1" cooldown="20">ConditionEffectSelf</AddOnPlayerHitActivate>
+      <AddOnPlayerHitActivate requiredConditions="Blind" effect="Healing" duration="10" scalingStat="VIT" statModScalingMin="90" statModDuration="0" statModAmount="0.3" proc="1" cooldown="20">ConditionEffectSelf</AddOnPlayerHitActivate>
+      <AddOnPlayerHitActivate requiredConditions="Confused" effect="Healing" duration="10" scalingStat="VIT" statModScalingMin="90" statModDuration="0" statModAmount="0.3" proc="1" cooldown="20">ConditionEffectSelf</AddOnPlayerHitActivate>
+      <AddOnPlayerHitActivate requiredConditions="Darkness" effect="Healing" duration="10" scalingStat="VIT" statModScalingMin="90" statModDuration="0" statModAmount="0.3" proc="1" cooldown="20">ConditionEffectSelf</AddOnPlayerHitActivate>
+      <AddOnPlayerHitActivate requiredConditions="Drunk" effect="Healing" duration="10" scalingStat="VIT" statModScalingMin="90" statModDuration="0" statModAmount="0.3" proc="1" cooldown="20">ConditionEffectSelf</AddOnPlayerHitActivate>
+      <AddOnPlayerHitActivate requiredConditions="Hallucinating" effect="Healing" duration="10" scalingStat="VIT" statModScalingMin="90" statModDuration="0" statModAmount="0.3" proc="1" cooldown="20">ConditionEffectSelf</AddOnPlayerHitActivate>
+      <AddOnPlayerHitActivate requiredConditions="Hexed" effect="Healing" duration="10" scalingStat="VIT" statModScalingMin="90" statModDuration="0" statModAmount="0.3" proc="1" cooldown="20">ConditionEffectSelf</AddOnPlayerHitActivate>
+    </Mutators>
+    <PowerLevelAdd>0</PowerLevelAdd>
+    <PowerLevelMult>1</PowerLevelMult>
+  </Enchantment>
+  <Enchantment id="LEECH_SPORES" type="0x682">
+    <DisplayId>Leech Spores</DisplayId>
+    <Texture>
+      <File>enchantments16x16</File>
+      <Index>143</Index>
+    </Texture>
+    <Description>Ability costs 20% more MP. Your Healing Mushrooms now heal 50 HP/sec but in exchange they rapidly emit spores dealing 15 armor piercing damage with 15% life steal, increasing by 1 damage per VIT above 40.</Description>
+    <Weight>3750</Weight>
+    <CompatibleWithItemLabels>ABILITY,TOMEOFTHEMUSHROOMTRIBES</CompatibleWithItemLabels>
+    <IncompatibleWithItemLabels>RING,ARMOR,WEAPON</IncompatibleWithItemLabels>
+    <IncompatibleWithItemIds />
+    <EnchantmentLabels>AWAKENED,ROLLABLE,CASTING,STAT,AWAKENEDABILITY</EnchantmentLabels>
+    <IncompatibleWithEnchantmentLabels>AWAKENED,STATMODMULT,AWAKENEDABILITY</IncompatibleWithEnchantmentLabels>
+    <Mutators>
+      <MultiplyMPCost>1.2</MultiplyMPCost>
+      <AddOnPlayerAbilityActivate cooldown="0.5" numDead="1" undeadId="Healing Mushroom Extra Proc" scalingStat="VIT" statModScalingMin="40" statModScaleProjs="0,1,2,3,4,5" statModDamage="1" proc="1" targetMouse="true">RaiseDead</AddOnPlayerAbilityActivate>
+    </Mutators>
+    <PowerLevelAdd>0</PowerLevelAdd>
+    <PowerLevelMult>1</PowerLevelMult>
+  </Enchantment>
+  <Enchantment id="PRIMAL_PROPAGATION" type="0x683">
+    <DisplayId>Primal Propagation</DisplayId>
+    <Texture>
+      <File>enchantments16x16</File>
+      <Index>143</Index>
+    </Texture>
+    <Description>Ability costs 30% more MP. Cnidarian have additional 25 damage bursts that grow in strength; each burst increases by 5 damage/VIT above 40. Step on fully grown cnidarian to pop into 12 x 250 damage bullets, granting 50 heal and 50 HP/s Healing (2 seconds).</Description>
+    <Weight>3750</Weight>
+    <CompatibleWithItemLabels>ABILITY,BOTTLEDMEDUSOZOAN</CompatibleWithItemLabels>
+    <IncompatibleWithItemLabels>RING,ARMOR,WEAPON</IncompatibleWithItemLabels>
+    <IncompatibleWithItemIds />
+    <EnchantmentLabels>AWAKENED,ROLLABLE,CASTING,AWAKENEDABILITY</EnchantmentLabels>
+    <IncompatibleWithEnchantmentLabels>AWAKENED,STATMODMULT,AWAKENEDABILITY</IncompatibleWithEnchantmentLabels>
+    <Mutators>
+      <MultiplyMPCost>1.3</MultiplyMPCost>
+      <AddOnPlayerAbilityActivate cooldown="0.5" numDead="1" undeadId="Primal Propagation Proc" scalingStat="VIT" statModScalingMin="40" statModScaleProjs="0,1,2,3,4" statModDamage="5" proc="1" targetMouse="true">RaiseDead</AddOnPlayerAbilityActivate>
     </Mutators>
     <PowerLevelAdd>0</PowerLevelAdd>
     <PowerLevelMult>1</PowerLevelMult>

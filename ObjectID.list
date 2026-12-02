@@ -554,7 +554,7 @@
 473;;Wall;;;137,lofiObj2;;Small Keg Wall
 474;;GameObject;;;44,lofiChar216x16;;Statue of Oryx
 475;;GameObject;;;255,lofiEnvironment;;Statue of Oryx Base
-476;;NameChanger;;;10,lofiChar8x8;;Name Changer
+476;;NameChanger;;;548,nexusObjects8x8;;Name Changer
 477;;ConnectedWall;;;;;Tomb Wall
 478;;GameObject;;;73,lofiEnvironment;;Landscaped Tree
 479;;GuildRegister;;;85,lofiEnvironment2;;Guild Register
@@ -1226,7 +1226,7 @@
 1137;Seasonal Forge Expansion;Equipment;;;3008,lofiObj3;EQUIPMENT,CONSUMABLE;Seasonal Forge Expansion
 1149;;Equipment;;15,240,240,0;379,lofiObj6;EQUIPMENT,ABILITY,EFFECT;Scarab Projectiles
 1150;;Equipment;;;172,lofiObj2;;Campaign Points Test
-1151;;Equipment;;;321,d2LofiObjEmbed;EQUIPMENT,ABILITY,TOME,UT,TAB_UT,POWERTIER_S,XPBONUS,MPCOST,ORG_FUNGAL;Tome of the Mushroom Tribes
+1151;;Equipment;;;321,d2LofiObjEmbed;EQUIPMENT,ABILITY,TOME,UT,TAB_UT,POWERTIER_S,XPBONUS,MPCOST,ORG_FUNGAL,TOMEOFTHEMUSHROOMTRIBES;Tome of the Mushroom Tribes
 1152;;Character;;;322,d2LofiObjEmbed;;Healing Shroom
 1153;;Projectile;;;409,oryxSanctuaryObjects8x8;;O3 Purple Wheel NRot
 1154;;Projectile;;;406,oryxSanctuaryObjects8x8;;O3 Purple Bash
@@ -1279,7 +1279,7 @@
 1202;;Equipment;;;332,d2LofiObjEmbed;EQUIPMENT,ABILITY,TRAP,UT,TAB_UT,POWERTIER_S,XPBONUS,MPCOST,ORG_FUNGAL;Cave Dweller Trap
 1203;;Equipment;;;323,d2LofiObjEmbed;EQUIPMENT,ABILITY,SPELL,STATMOD,UT,TAB_UT,POWERTIER_S,XPBONUS,MPCOST,ORG_FUNGAL;Sporous Spray Spell
 1204;;PlayerSpawnedObject;;;324,d2LofiObjEmbed;;Killer Shroom
-1205;;Equipment;;;328,d2LofiObjEmbed;EQUIPMENT,ARMOR,HEAVY,UT,TAB_UT,POWERTIER_S,XPBONUS,ORG_FUNGAL;Fungal Breastplate
+1205;;Equipment;;;328,d2LofiObjEmbed;EQUIPMENT,ARMOR,HEAVY,UT,TAB_UT,POWERTIER_S,XPBONUS,ORG_FUNGAL,FUNGALBREASTPLATE;Fungal Breastplate
 1206;Echoes Prism;Equipment;;22,50,75,1;322,lofiObj5new;EQUIPMENT,ABILITY,PRISM,UT,TAB_UT,POWERTIER_S,XPBONUS,MPCOST,ORG_CRYSTAL;Echoes Prism
 1207;;PlayerSpawnedObject;;;332,d2LofiObjEmbed;;Crystal Sentry
 1208;;Projectile;;;327,d2LofiObjEmbed;;Killer Shroom Spore
@@ -1328,7 +1328,7 @@
 1275;Resurrected Warrior's Armor;Equipment;;;42,lofiObjShiny;EQUIPMENT,ARMOR,HEAVY,UT,TAB_UT,POWERTIER_B,XPBONUS,SHINY,ORG_CEM;Resurrected Warrior's Armor Shiny
 1276;Candy Ring;Equipment;;;43,lofiObjShiny;EQUIPMENT,RING,UT,TAB_UT,POWERTIER_C,SHINY,ORG_CLAND;Candy Ring Shiny
 1277;Crystal Shield;Equipment;;5,250,350,0;44,lofiObjShiny;EQUIPMENT,ABILITY,SHIELD,UT,TAB_UT,POWERTIER_S,XPBONUS,COOLDOWN,ORG_FUNGAL,SHINY,STATMOD;Crystal Shield Shiny
-1278;Tome of the Mushroom Tribes;Equipment;;;45,lofiObjShiny;EQUIPMENT,ABILITY,TOME,UT,TAB_UT,POWERTIER_S,XPBONUS,MPCOST,ORG_FUNGAL,SHINY;Tome of the Mushroom Tribes Shiny
+1278;Tome of the Mushroom Tribes;Equipment;;;45,lofiObjShiny;EQUIPMENT,ABILITY,TOME,UT,TAB_UT,POWERTIER_S,XPBONUS,MPCOST,ORG_FUNGAL,SHINY,TOMEOFTHEMUSHROOMTRIBES;Tome of the Mushroom Tribes Shiny
 1279;;Character;;;46,lofiObjShiny;;Healing Shroom Shiny
 1280;;Container;;;208,lofiObj4;;Loot Bag 0
 1281;;Container;;;2,lofiObj;;Treasure Chest
@@ -2759,7 +2759,7 @@
 2554;Cnidarian Reef;Portal;;;6,cnidarianReefObjects8x8;;Cnidarian Reef Portal
 2555;;Equipment;;;7,cnidarianReefObjects8x8;KEY,EPIC_KEY,COMMUNITY;Reef Key
 2556;;Equipment;;;8,cnidarianReefObjects8x8;EQUIPMENT,ABILITY,SCEPTER,UT,TAB_UT,POWERTIER_A,XPBONUS,MPCOST,STATMOD,ORG_REEF;Cnidaria Rod
-2557;;Equipment;;;9,cnidarianReefObjects8x8;EQUIPMENT,ABILITY,POISON,UT,TAB_UT,POWERTIER_A,XPBONUS,MPCOST,ORG_REEF;Bottled Medusozoan
+2557;;Equipment;;;9,cnidarianReefObjects8x8;EQUIPMENT,ABILITY,POISON,UT,TAB_UT,POWERTIER_A,XPBONUS,MPCOST,ORG_REEF,BOTTLEDMEDUSOZOAN;Bottled Medusozoan
 2558;;GameObject;;;0,invisible;;CR Realm Portal
 2559;;Projectile;;;345,oryxSanctuaryObjects8x8;;O3 White Wheel NRot
 2560;;Equipment;;1,45,90,0;48,lofiObj5;EQUIPMENT,WEAPON,SWORD,TIERED,LOOTABLE,T0,TRADEABLE,BASETYPE;Short Sword
@@ -3657,15 +3657,15 @@
 3438;;Equipment;;;208,lofiObj2;EQUIPMENT,CONSUMABLE,UT,TAB_UT,TRADEABLE;Effusion of Vitality
 3439;;Equipment;;;209,lofiObj2;EQUIPMENT,CONSUMABLE,UT,TAB_UT,TRADEABLE;Effusion of Wisdom
 3440;;Wall;;;35,lofiEnvironment;;Destructible Castle Wall
-3441;;Character;;;7,lofiChar216x16;ENEMY,MINION,STASISIMMUNE,TRACKLOOT,MINION_STRONG;Suit of Armor
+3441;;Character;;;24,d3LofiObjEmbed16;ENEMY,MINION,STASISIMMUNE,TRACKLOOT,MINION_STRONG;Suit of Armor
 3442;Suit of Armor;GameObject;;;14,chars8x8dEncounters;ENEMY,MINION,CONSTRUCT,MINION_STRONG;Suit of Armor Sm
 3443;Castle Arch Wall;Wall;;;95,lofiEnvironment2;;CastleArch Wall Flame
 3444;Castle Arch Wall;Wall;;;101,lofiEnvironment2;;CastleArch Wall
 3445;;Wall;;;102,lofiEnvironment2;;Castle Wall Blank
 3446;Brick Castle Wall;Wall;;;103,lofiEnvironment2;;Castle Brick Wall2
 3447;Brick Castle Wall;Wall;;;104,lofiEnvironment2;;Castle Brick Wall3
-3448;Stone Guardian;Character;Oryx Minions;,115,115,0,150,150,0,70,70,0;20,chars16x16dEncounters;ENEMY,MINIBOSS,BOSSFIGHT,QUEST,STASISIMMUNE,TRACKLOOT,CONSTRUCT,GOD,AMULET_ROOKIE;Oryx Stone Guardian Right
-3449;Stone Guardian;Character;Oryx Minions;,115,115,0,150,150,0,70,70,0;2,chars16x16dEncounters2;ENEMY,MINIBOSS,BOSSFIGHT,QUEST,STASISIMMUNE,TRACKLOOT,CONSTRUCT,GOD,AMULET_ROOKIE;Oryx Stone Guardian Left
+3448;Stone Guardian;Character;Oryx Minions;,115,115,0,150,150,0,70,70,0;14,d3Chars16x16rEmbed;ENEMY,MINIBOSS,BOSSFIGHT,QUEST,STASISIMMUNE,TRACKLOOT,CONSTRUCT,GOD,AMULET_ROOKIE;Oryx Stone Guardian Right
+3449;Stone Guardian;Character;Oryx Minions;,115,115,0,150,150,0,70,70,0;19,d3Chars16x16rEmbed;ENEMY,MINIBOSS,BOSSFIGHT,QUEST,STASISIMMUNE,TRACKLOOT,CONSTRUCT,GOD,AMULET_ROOKIE;Oryx Stone Guardian Left
 3450;;GameObject;Oryx Minions;;164,lofiEnvironment;ENEMY,BOSS,BOSSFIGHT,HPSCALEONENTRY;Oryx Guardian TaskMaster
 3451;Oryx's Chamber;Portal;;;222,lofiEnvironment;;Oryx's Chamber Portal
 3452;Stone Guardian Sword;Character;Oryx Minions;,100,100,0;16,chars8x8dEncounters;ENEMY,STASISIMMUNE;Oryx Guardian Sword
@@ -3677,9 +3677,9 @@
 3458;Brute of Oryx;Character;Oryx Minions;,65,65,0,55,55,0,60,60,0;8,chars16x16dEncounters2;ENEMY,MINION,STASISIMMUNE,TRACKLOOT,HUMANOID,MINION_STRONG;Oryx Brute
 3459;Knight of Oryx;Character;Oryx Minions;,55,55,0,100,100,0,60,60,0,55,55,0;16,chars8x8rEncounters;ENEMY,MINION,HUMANOID,MINION_MID;Oryx Knight
 3460;Pet of Oryx;Character;Oryx Minions;,60,60,0;17,chars8x8rEncounters;ENEMY,MINION,CRITTER,MINION_WEAK;Oryx Pet
-3461;Oryx's Living Floor;GameObject;Oryx's Minions;,20,20,0;29,lofiEnvironment3;ENEMY;Oryx's Living Floor Fire Down
+3461;Oryx's Living Floor;GameObject;Oryx's Minions;,20,20,0;77,d3LofiObjEmbed;ENEMY;Oryx's Living Floor Fire Down
 3462;;GameObject;Oryx's Minions;,20,20,0;34,lofiEnvironment3;ENEMY;Quiet Bomb
-3463;;GameObject;Oryx's Minions;,20,20,0;29,lofiEnvironment3;ENEMY;Oryx's Living Floor
+3463;;GameObject;Oryx's Minions;,20,20,0;77,d3LofiObjEmbed;ENEMY;Oryx's Living Floor
 3464;Snowy Haunted Armor;Character;Oryx Minions;,65,65,0,1,1,0;12,d3Chars8x8rEmbed;ENEMY,CONSTRUCT;Oryx Suit of Armor Snowy
 3465;Oryx's Castle;Portal;;;223,lofiEnvironment;;Oryx's Castle Portal
 3466;Oryx's Castle Key;Equipment;;;95,d3LofiObjEmbed;PETBLACKLIST;Oryx's Castle Key
@@ -5339,7 +5339,7 @@
 5309;;Projectile;;;;;Colorful Sprite Bolt Shiny
 5310;Sprite Wand;Equipment;;8,10,290,0;411,lofiObjShiny;EQUIPMENT,WEAPON,WAND,UT,TAB_UT,POWERTIER_D,TRADEABLE,ORG_SPRITE,SHINY;Sprite Wand Shiny
 5311;Snakeskin Armor;Equipment;;;412,lofiObjShiny;EQUIPMENT,ARMOR,LEATHER,UT,TAB_UT,POWERTIER_D,TRADEABLE,XPBONUS,ORG_SPIT,SNAKESKIN,SHINY;Snake Skin Armor Shiny
-5312;Bottled Medusozoan;Equipment;;;413,lofiObjShiny;EQUIPMENT,ABILITY,POISON,UT,TAB_UT,POWERTIER_A,XPBONUS,MPCOST,ORG_REEF,SHINY;Bottled Medusozoan Shiny
+5312;Bottled Medusozoan;Equipment;;;413,lofiObjShiny;EQUIPMENT,ABILITY,POISON,UT,TAB_UT,POWERTIER_A,XPBONUS,MPCOST,ORG_REEF,SHINY,BOTTLEDMEDUSOZOAN;Bottled Medusozoan Shiny
 5313;Brewer's Bangle;Equipment;;;414,lofiObjShiny;EQUIPMENT,RING,UT,TAB_UT,POWERTIER_A,TRADEABLE,XPBONUS,ORG_TAVERN,SHINY;Brewer's Bangle Shiny
 5314;;Projectile;;;424,lofiObjShiny;;Phaedra Cross Slash Shiny
 5315;;Projectile;;;423,lofiObjShiny;;Valus Cross Slash Shiny
@@ -5383,7 +5383,7 @@
 5354;;Equipment;;15,0,0,0;1,lofiObjShiny;EQUIPMENT,ABILITY,EFFECT;ChainScytheProcD Shiny
 5355;;Summon;;;35,UGCSetPieceChars8x8;;Wandering Soul Shiny
 5356;Wandering Souls Spell;Equipment;;11,345,500,0;496,lofiObjShiny;EQUIPMENT,ABILITY,SPELL,STATMOD,UT,TAB_UT,POWERTIER_A,XPBONUS,MPCOST,ORG_UDL,SHINY;Wandering Souls Spell Shiny
-5357;Phantom Sickle;Equipment;;2,265,345,0;422,lofiObj6;EQUIPMENT,WEAPON,DAGGER,ST,TAB_ST,ST_WEAPON,STGEN_2,POWERTIER_C,XPBONUS;3RogueST0
+5357;Phantom Sickle;Equipment;;2,180,260,0;422,lofiObj6;EQUIPMENT,WEAPON,DAGGER,ST,TAB_ST,ST_WEAPON,STGEN_2,POWERTIER_C,XPBONUS;3RogueST0
 5359;Spectre Cloak;Equipment;;;433,lofiObj6;EQUIPMENT,ABILITY,CLOAK,ST,TAB_ST,ST_ABILITY,STGEN_3,POWERTIER_C,XPBONUS,MPCOST,COOLDOWN,STATMOD;3RogueST1
 5360;Reaper's Shroud;Equipment;;;426,lofiObj6;EQUIPMENT,ARMOR,LEATHER,ST,TAB_ST,ST_ARMOR,STGEN_3,POWERTIER_C,XPBONUS;3RogueST2
 5361;Soul Necklace;Equipment;;;427,lofiObj6;EQUIPMENT,RING,ST,TAB_ST,ST_RING,STGEN_3,POWERTIER_C,XPBONUS;3RogueST3
@@ -5705,7 +5705,7 @@
 5792;;Projectile;;;509,lofiObjShiny;;Woodland Missile Shiny
 5793;Spirit Staff;Equipment;;17,65,90,0,54,77,0;508,lofiObjShiny;EQUIPMENT,WEAPON,STAFF,UT,TAB_UT,POWERTIER_C,TRADEABLE,XPBONUS,ORG_MWOODS,SHINY;Spirit Staff Shiny
 5794;Breastplate of New Life;Equipment;;;510,lofiObjShiny;EQUIPMENT,ARMOR,HEAVY,UT,TAB_UT,POWERTIER_S,XPBONUS,ORG_LH,SHINY;Breastplate of New Life Shiny
-5795;Sandstone Seal;Equipment;;;511,lofiObjShiny;EQUIPMENT,ABILITY,SEAL,UT,TAB_UT,POWERTIER_D,TRADEABLE,XPBONUS,MPCOST,ORG_RUINS,SHINY,STATMOD;Sandstone Seal Shiny
+5795;Sandstone Seal;Equipment;;;511,lofiObjShiny;EQUIPMENT,ABILITY,SEAL,UT,TAB_UT,POWERTIER_D,TRADEABLE,XPBONUS,MPCOST,ORG_RUINS,SHINY,STATMOD,SANDSTONESEAL;Sandstone Seal Shiny
 5796;Tipsy Topper;Equipment;;;512,lofiObjShiny;EQUIPMENT,ABILITY,HELM,UT,TAB_UT,POWERTIER_A,XPBONUS,MPCOST,ORG_TAVERN,SHINY,STATMOD;Tipsy Topper Shiny
 5797;;Projectile;;;513,lofiObjShiny;;Igneous Starblossom Projectile Shiny
 5798;Igneous Starblossom;Equipment;;25,325,525,0;513,lofiObjShiny;EQUIPMENT,ABILITY,SHURIKEN,UT,TAB_UT,POWERTIER_A,XPBONUS,MPCOST,STATMOD,ORG_SHAITAN,SHINY;Igneous Starblossom Shiny
@@ -8790,7 +8790,7 @@
 9657;Ancient Ruins;Portal;;;26,ancientRuinsObjects8x8;;Ancient Ruins Portal
 9658;;Equipment;;;15,ancientRuinsObjects8x8;KEY,RARE_KEY,COMMUNITY;Ancient Ruins Key
 9659;;Equipment;;1,115,170,0,300,300,1;0,ancientRuinsObjects8x8;EQUIPMENT,WEAPON,SWORD,UT,TAB_UT,POWERTIER_B,TRADEABLE,XPBONUS,ORG_RUINS,ARAPIER;Arcane Rapier
-9660;;Equipment;;;2,ancientRuinsObjects8x8;EQUIPMENT,ABILITY,SEAL,UT,TAB_UT,POWERTIER_D,TRADEABLE,XPBONUS,MPCOST,ORG_RUINS,STATMOD;Sandstone Seal
+9660;;Equipment;;;2,ancientRuinsObjects8x8;EQUIPMENT,ABILITY,SEAL,UT,TAB_UT,POWERTIER_D,TRADEABLE,XPBONUS,MPCOST,ORG_RUINS,STATMOD,SANDSTONESEAL;Sandstone Seal
 9661;;Equipment;;;3,ancientRuinsObjects8x8;EQUIPMENT,ABILITY,HELM,UT,TAB_UT,POWERTIER_D,TRADEABLE,XPBONUS,MPCOST,ORG_RUINS;Amber Encrusted Helmet
 9662;Cactus;Character;Desert Ruins;;31,ancientRuinsObjects8x8;ENEMY,MINION,STASISIMMUNE,NATURE,MINION_STRONG;Ruins Cactus
 9663;Cactus;Character;Desert Ruins;,50,50,0;31,ancientRuinsObjects8x8;ENEMY;Ruins Cactus Burst
@@ -9937,6 +9937,31 @@
 11024;;Equipment;;;413,lofiObj5;TAB_ST,FORGESTORE;Mechanical Raptor ST Shard  x15
 11025;;Equipment;;;1853,d2LofiObjEmbed;EQUIPMENT,CONSUMABLE,ST;Mechanical Raptor Druid Mystery ST Crate
 11026;;Equipment;;;1854,d2LofiObjEmbed;EQUIPMENT,CONSUMABLE,ST;Mechanical Raptor Druid ST Selection Chest
+11040;Titan's Heart;Equipment;;;1044,lofiObjShiny;EQUIPMENT,ABILITY,ORB,UT,TAB_UT,POWERTIER_D,TRADEABLE,XPBONUS,MPCOST,ORG_RUINS,SHINY;Titan's Heart Shiny
+11041;Big Berdtha;Equipment;;29,90,100,0;1045,lofiObjShiny;EQUIPMENT,ABILITY,MACE,STATMOD,SUMMONPOWERED,UT,TAB_UT,POWERTIER_A,XPBONUS,MPCOST,ORG_DDOCKS,STATMOD,SHINY;Big Berdtha Shiny
+11042;Berdtha;Summon;;,120,150,0,120,150,0,120,150,0,120,150,0,120,150,0;25,newRealmSetPieceChars16x16;;Summon Berdtha Shiny
+11043;;Projectile;;;1043,lofiObjShiny;;Deadwater Flintlock Shot Shiny
+11044;Obsidian Lyre;Equipment;;28,500,650,0;1051,lofiObjShiny;EQUIPMENT,ABILITY,LUTE,UT,TAB_UT,POWERTIER_S,XPBONUS,MPCOST,REALMWHITE,STATMOD,SHINY;Obsidian Lyre Shiny
+11045;;Projectile;;;1043,lofiObjShiny;;Lyre Spinner Shiny
+11046;Cold Front;Equipment;;3,80,90,0,80,90,0,80,90,0,80,90,0,80,90,0;1047,lofiObjShiny;EQUIPMENT,WEAPON,BOW,UT,TAB_UT,POWERTIER_S,XPBONUS,REALMWHITE,SHINY;Cold Front Shiny
+11047;;Projectile;;;1048,lofiObjShiny;;Cold Front Arrow Shiny
+11048;Tezutsu Hanabi;Equipment;;;1052,lofiObjShiny;EQUIPMENT,ABILITY,ORG_MOONLIGHT,ORG_UMI,UT,TAB_UT,POWERTIER_S,XPBONUS,STATMOD,SHINY;Tezutsu Hanabi Shiny
+11049;Friendly Spirit;Summon;;,70,100,1,70,100,1,150,200,1;342,lofiObjShiny;;MV Hanabi Summon Shiny
+11050;Tezutsu Hanabi Object;PlayerSpawnedObject;;;0,invisible;;Hanabi Move Object Shiny
+11051;;Projectile;;;1065,lofiObjShiny;;MV Flame Twirl Shiny
+11052;;Projectile;;;1066,lofiObjShiny;;MV Flame Wave Shiny
+11053;;Projectile;;;1067,lofiObjShiny;;MV Flame Spear Shiny
+11054;Tezutsu Hanabi Object;PlayerSpawnedObject;;;0,invisible;;Tezutsu Hanabi Object 0 Shiny
+11055;Tezutsu Hanabi Object;PlayerSpawnedObject;;;0,invisible;;Tezutsu Hanabi Object 1 Shiny
+11056;Tezutsu Hanabi Object;PlayerSpawnedObject;;;0,invisible;;Tezutsu Hanabi Object 2 Shiny
+11057;Tezutsu Hanabi Object;PlayerSpawnedObject;;;0,invisible;;Tezutsu Hanabi Object 3 Shiny
+11058;Tezutsu Hanabi Object;Character;;;0,invisible;;Tezutsu Hanabi Effect 1 Shiny
+11059;Tezutsu Hanabi Object;Character;;;0,invisible;;Tezutsu Hanabi Effect 2 Shiny
+11060;Tezutsu Hanabi Object;Character;;;0,invisible;;Tezutsu Hanabi Effect 3 Shiny
+11061;Rectangular Prism;Equipment;;22,250,250,0;1053,lofiObjShiny;EQUIPMENT,ABILITY,PRISM,UT,TAB_UT,POWERTIER_SS,XPBONUS,MPCOST,REALMWHITE,SHINY;Rectangular Prism Shiny
+11062;;Summon;;,175,175,0,175,175,0,175,175,0;1054,lofiObjShiny;;Rectangular Prism Summon Shiny
+11063;;GameObject;;;1055,lofiObjShiny;;Rectangular Prism Decoy Shiny
+11064;;Projectile;;;1058,lofiObjShiny;;Prism Spinner Shiny
 12034;;Projectile;;;7,oryxHordeObjects8x8;;Big Grey Mossy Projectile
 12035;;Projectile;;;347,oryxSanctuaryObjects8x8;;O3 White Spinner FRot
 12036;;Equipment;;;336,d2LofiObjEmbed;FORGESTORE;Crystal of Fortune x1
@@ -14254,8 +14279,8 @@
 17454;;GameObject;;;24,theShattersObjects8x8;;Daichi Room Void Crack 3
 17455;Moonstone Blades;Equipment;;2,95,130,0,70,105,0;261,lofiObj;EQUIPMENT,WEAPON,DUALBLADE,TIERED,LOOTABLE,T13,T13_WEAPON,TRADEABLE,SUBTYPE;Moonstone Blades
 17456;Soulforged Blades;Equipment;;2,105,140,0,80,110,0;262,lofiObj;EQUIPMENT,WEAPON,DUALBLADE,TIERED,LOOTABLE,T14,T14_WEAPON,SUBTYPE;Soulforged Blades
-17457;;Equipment;;,20,40,1,300,400,0,100,165,0,170,215,0,50,75,0,70,75,0,130,160,0,350,400,0,140,190,0,160,170,0;60,lofiObj5new;SUBATTACK_CONTAINER;MotMG 2023 Subattack Item
-17458;;Equipment;;,100,135,0,100,175,0,0,0,0,180,260,0,110,150,0,80,110,0,80,110,0,80,110,0,80,120,0,80,120,0,175,215,0,60,100,0,90,115,0;60,lofiObj5new;SUBATTACK_CONTAINER;MotMG 2023 Subattack Item 2
+17457;;Equipment;;,20,40,1,300,400,0,100,165,0,170,215,0,50,75,0,70,75,0;60,lofiObj5new;SUBATTACK_CONTAINER;MotMG 2023 Subattack Item Staff
+17458;;Equipment;;,100,135,0,100,175,0,0,0,0,180,260,0,110,150,0,80,110,0,80,110,0,80,110,0;60,lofiObj5new;SUBATTACK_CONTAINER;MotMG 2023 Subattack Item Dagger
 17459;;GameObject;;;0,invisible;;Shatters A21
 17460;Plague Leech;Summon;;,0,0,0;195,chars8x8rEncounters;;Plague Leech
 17461;Plague Leech;Summon;;,0,0,0;196,chars8x8rEncounters;;Plague Leech Damage AOE
@@ -14377,7 +14402,10 @@
 17574;;Character;;;25,steamworksObjects16x16;;Beer God Anchor S
 17575;;Character;;;25,steamworksObjects16x16;;Beer God Anchor W
 17575;;Character;;;25,steamworksObjects16x16;;Beer God Anchor W
-17578;;Equipment;;,120,150,0,30,40,1,200,420,0,40,60,1,100,190,0,20,30,1,80,110,0,25,30,1,85,135,0,70,110,1,235,300,0,130,165,0,80,100,0,80,100,0;60,lofiObj5new;SUBATTACK_CONTAINER;MotMG 2023 Subattack Item 3
+17578;;Equipment;;,120,150,0,30,40,1,200,420,0,40,60,1,100,190,0,20,30,1,80,110,0,25,30,1;60,lofiObj5new;SUBATTACK_CONTAINER;MotMG 2023 Subattack Item Bow
+17579;;Equipment;;,130,160,0,350,400,0,140,190,0,160,170,0;60,lofiObj5new;SUBATTACK_CONTAINER;MotMG 2023 Subattack Item Sword
+17580;;Equipment;;,80,120,0,80,120,0,175,215,0,60,100,0,90,115,0;60,lofiObj5new;SUBATTACK_CONTAINER;MotMG 2023 Subattack Item Wand
+17581;;Equipment;;,85,135,0,70,110,1,235,300,0,130,165,0,80,100,0,80,100,0;60,lofiObj5new;SUBATTACK_CONTAINER;MotMG 2023 Subattack Item Katana
 17583;;Equipment;;;495,rollerRinkObjects8x8;MARK,TAB_ALL,FORGESTORE;Mark of the Barkeep
 17584;Aspirant's Sword Dropper;Equipment;;;1256,d2LofiObjEmbed;EQUIPMENT,CONSUMABLE,UT;Aspirant's Sword Dropper Item
 17585;Aspirant's Wand Dropper;Equipment;;;1256,d2LofiObjEmbed;EQUIPMENT,CONSUMABLE,UT;Aspirant's Wand Dropper Item
@@ -15529,9 +15557,18 @@
 19686;;Equipment;;;316,d2LofiObjEmbed;;Forax Fragment x25
 19721;;Projectile;;;;;Interregnum Spellblade Large
 19722;;Projectile;;;382,lofiProjs;;Interregnum Spellblade Small
+19748;;Projectile;;;2003,lofiObjShiny;;SpecPen Damnation Flail Ball Gold
+19749;;Projectile;;;2011,lofiObjShiny;;SpecPen Damnation Flail Chain Gold
+19750;Damnation;Equipment;;1,1000,1200,0,210,230,1,210,230,1;2002,lofiObjShiny;EQUIPMENT,WEAPON,FLAIL,UT,TAB_UT,POWERTIER_SS,XPBONUS,ORG_SPECTRAL;Damnation Gold
+19751;;Equipment;;;2008,lofiObjShiny;EQUIPMENT,ARMOR,ROBE,SUMMONPOWERED,UT,TAB_UT,POWERTIER_S,XPBONUS,ORG_CULT;Ritual Robe Gold
+19752;;Projectile;;;2007,lofiObjShiny;;tD Cloak Proj Gold
+19753;;Equipment;;21,5,5,0;2007,lofiObjShiny;EQUIPMENT,ABILITY,CLOAK;tD Cloak Proc Gold
 19754;;Projectile;;;39,wetlandsObjects8x8;;SulfW Dead Thorn
 19755;;Projectile;;;47,wetlandsObjects8x8;;SulfW Thorny Spinner
+19756;Pirate King's Cutlass;Equipment;;1,180,230,0;2009,lofiObjShiny;EQUIPMENT,WEAPON,SWORD,UT,TAB_UT,POWERTIER_B,TRADEABLE,XPBONUS,CUTLASS,ORG_DDOCKS;Pirate King's Cutlass Gold
+19757;Cloak of Cubic Enigma;Equipment;;;2006,lofiObjShiny;EQUIPMENT,ABILITY,CLOAK,UT,TAB_UT,POWERTIER_A,XPBONUS,MPCOST,COOLDOWN,STATMOD,ORG_3D;tD Cloak Gold
 19758;;Projectile;;;63,wetlandsObjects8x8;;SulfW Thorny Spinner Lite
+19759;;Projectile;;;2010,lofiObjShiny;;Cutlass Bolt Gold
 19948;;Equipment;;;618,d2LofiObjEmbed;EQUIPMENT,ABILITY,LUTE,UT,TAB_UT,POWERTIER_A,XPBONUS,MPCOST,ORG_DDOCKS;Wavecrest Concertina
 19949;;PlayerSpawnedObject;;;18,deadwaterDocksChars8x8;;Concertina Small Parrot
 19950;;Equipment;;;616,d2LofiObjEmbed;EQUIPMENT,ABILITY,LUTE,UT,TAB_UT,POWERTIER_B,TRADEABLE,XPBONUS,MPCOST,COOLDOWN,ORG_SPIT;Snake Charmer Pungi
@@ -16653,10 +16690,7 @@
 21990;Rock Dragon;Character;;,150,150,0;111,lairOfDraconisObjects16x16;ENEMY;New LOD Rock Dragon Bomb Eye
 21991;;Character;;;10,lairOfDraconisChars16x16;ENEMY;New LOD Rock Dragon Tail
 21992;Rock Dragon Bat;Character;;,80,80,0,60,60,0,40,40,0,80,80,0;126,lairOfDraconisObjects16x16;ENEMY,MINION,CRITTER,MINION_MID;New LOD Rock Dragon Bat
-21996;Lord of the Lost Lands;Character;New Knights of the Lost Lands;,95,95,0,250,250,0;14,chars16x16dEncounters;ENCOUNTER,Lord of the Lost Lands,VETERAN_ENCOUNTER;New Lord of the Lost Lands
-21997;Protection Crystal;Character;New Knights of the Lost Lands;,75,75,0;13,chars8x8dEncounters;;New Protection Crystal
-21998;Knight of the Lost Lands;Character;New Knights of the Lost Lands;,50,50,0;10,chars8x8rEncounters;;New Knight of the Lost Lands
-21999;Guardian of the Lost Lands;Character;New Knights of the Lost Lands;,60,60,0,50,50,0;19,chars16x16dEncounters;;New Guardian of the Lost Lands
+21996;Lord of the Lost Lands;Character;;,250,250,0,250,250,0,90,90,0,90,90,0,90,90,0,90,90,0,90,90,0,90,90,0,80,80,0,80,80,0,90,90,1,90,90,1,120,120,0,110,110,0,130,130,0,50,50,0,50,50,0,50,50,0,50,50,0,0,0,0,125,125,0;67,sorcEncountersChars16x16;ENCOUNTER,VETERAN_ENCOUNTER;New Lord of the Lost Lands
 22000;Grand Sphinx;Character;;,85,85,0,150,150,0,120,120,0;10,Rookie_24x24;ENCOUNTER,Grand Sphinx,ADEPT_ENCOUNTER;New Grand Sphinx
 22001;;GameObject;;;164,lofiEnvironment;;New Tomb Wall Deleter
 22002;Horrid Reaper;Character;;,80,80,0,65,65,0;74,charsRookie8x8;;New Horrid Reaper
@@ -24756,7 +24790,162 @@
 35265;;Equipment;;15,0,0,0;180,highTechTerrorObjects8x8;EQUIPMENT,ABILITY,EFFECT;HTT Quiver Shiny Proc 4
 35266;;Projectile;;;180,highTechTerrorObjects8x8;;Energy Splat Shiny
 35268;;Projectile;;;413,lofiObj6;;Summon Rabbit Projectile Shiny
+35491;Jotunn;GameObject;;;0,invisible;;Jotunn Map Clean
 36239;;Equipment;;1,45,90,0;48,lofiObj5;EQUIPMENT,WEAPON,SWORD,TIERED,LOOTABLE,T0,TRADEABLE,BASETYPE;Short Test Sword
+36476;;GameObject;;;163,lofiEnvironment;;PrC Boss Target
+36477;Ancient Worm Father;Character;;,160,160,0,100,100,1,160,160,0;0,fungalCavernObjects32x32;ENEMY,BOSS_SPAWNED,BOSSFIGHT,BEAST,GOD,STASISIMMUNE,MINION_STRONG;PrC Boss Support
+36478;Ancient Worm Child;Character;;,120,120,0,160,160,0,60,60,1;106,fungalCavernObjects16x16;ENEMY,BOSS_SPAWNED,BOSSFIGHT,BEAST,STASISIMMUNE,MINION_STRONG;PrC Boss Child
+36479;Ancient Worm Child;Character;;,60,60,1;107,fungalCavernObjects16x16;ENEMY,BOSS_SPAWNED,BOSSFIGHT,BEAST,STASISIMMUNE,MINION_STRONG;PrC Boss Child Body
+36480;Ancient Worm Child;Character;;,150,150,0;108,fungalCavernObjects16x16;ENEMY,BOSS_SPAWNED,BOSSFIGHT,BEAST,STASISIMMUNE,MINION_STRONG;PrC Boss Child Tail
+36481;Ancient Worm Mother;Character;;,140,140,0,100,100,1,150,150,0,85,85,1,50,50,1,130,130,0;11,fungalCavernChars16x16;ENEMY,BOSS,BOSSFIGHT,BEAST,GOD,QUEST,TRACKLOOT,STGEMDROP,HPSCALEONENTRY,AMULET_VETERAN;PrC Boss
+36482;Ancient Worm Mother;Character;;,140,140,0,150,150,0,150,150,0,150,150,0,150,150,0,150,150,0,150,150,0,150,150,0,150,150,0,150,150,0,30,30,1,150,150,0,150,150,0,150,150,0,150,150,0,150,150,0;12,fungalCavernChars16x16;ENEMY,BOSS_SPAWNED,BOSSFIGHT,BEAST,STASISIMMUNE;PrC Boss Body
+36483;;GameObject;;;97,parasiteDenObjects8x8;;PrC Boss Segment Counter
+36484;Ancient Worm Mother;GameObject;;,80,80,0,120,120,0;164,lofiEnvironment;ENEMY;PrC Boss Emitter
+36485;Primordial Cavern;Portal;;;143,fungalCavernObjects16x16;;Primordial Cavern Portal
+36486;Collapsing Rock;Character;;,150,150,0,100,100,0,100,100,0;20,fungalCavernChars8x8;;PrC Boss Collapsing Rock
+36487;Giga Crystal;Character;;,150,150,0,50,50,1,100,100,0,120,120,0;1,fungalCavernObjects32x32;ENEMY,MINION,CONSTRUCT,TRACKLOOT,MINION_STRONG;PrC Giga Crystal
+36488;Ancient Worm Mother;Character;;,175,175,0;13,fungalCavernChars16x16;ENEMY,BOSS_SPAWNED,BOSSFIGHT,BEAST,STASISIMMUNE;PrC Boss Tail
+36489;;GameObject;;;13,fungalCavernChars16x16;;PrC Portal Dropper
+36490;;GameObject;;;126,fungalCavernObjects16x16;ENEMY,STASISIMMUNE;PrC Stalagmite
+36491;;Portal;;;6,fungalCavernObjects32x32;;PrC Destroyed Giga Crystal
+36492;Mushroom Chieftain;Character;;,200,200,0,120,120,0,120,120,0,120,120,0;16,fungalCavernChars16x16;ENEMY,MINION,NATURE,STASISIMMUNE,TRACKLOOT,MINION_STRONG;PrC Mushroom Slammer Leader
+36493;Mushroom Keeper;Character;;,75,75,1,200,200,0;17,fungalCavernChars16x16;ENEMY,MINION,NATURE,STASISIMMUNE,TRACKLOOT,MINION_STRONG;PrC Mushroom Circler Leader
+36494;Mushroom Guardian;Character;;,120,120,0,200,200,0;18,fungalCavernChars16x16;ENEMY,MINION,NATURE,STASISIMMUNE,TRACKLOOT,MINION_STRONG;PrC Mushroom Passive Leader
+36495;Mushroom Sorcerer;Character;;,150,150,0,150,150,0,150,150,0,200,200,0,200,200,0,200,200,0;19,fungalCavernChars16x16;ENEMY,MINION,NATURE,STASISIMMUNE,TRACKLOOT,MINION_STRONG;PrC Mushroom Coward Leader
+36496;Mushroom Berserker;Character;;,120,120,0,200,200,0,120,120,0;20,fungalCavernChars16x16;ENEMY,MINION,NATURE,STASISIMMUNE,TRACKLOOT,MINION_STRONG;PrC Mushroom Charger Leader
+36497;Mushroom Shaman;Character;;,110,110,0,0,0,0,110,110,0,110,110,0,110,110,0;21,fungalCavernChars16x16;ENEMY,MINION,NATURE,STASISIMMUNE,TRACKLOOT,MINION_STRONG;PrC Mushroom Spiral Leader
+36498;Budding Brown Mushroom;Character;;;40,fungalCavernChars8x8;ENEMY,MINION,NATURE,MINION_MID;PrC Mushroom Slammer Small
+36499;Budding Red Mushroom;Character;;,110,110,0,120,120,0,160,160,0;41,fungalCavernChars8x8;ENEMY,MINION,NATURE,MINION_MID;PrC Mushroom Circler Small
+36500;Budding Blue Mushroom;Character;;,120,120,0,120,120,0,120,120,0,120,120,0,120,120,0,120,120,0;42,fungalCavernChars8x8;ENEMY,MINION,NATURE,MINION_MID;PrC Mushroom Passive Small
+36501;Budding Yellow Mushroom;Character;;,80,80,1,80,80,1,120,120,0,120,120,0,120,120,0;43,fungalCavernChars8x8;ENEMY,MINION,NATURE,MINION_MID;PrC Mushroom Coward Small
+36502;Budding Green Mushroom;Character;;,80,80,0,120,120,0,120,120,0,120,120,0;44,fungalCavernChars8x8;ENEMY,MINION,NATURE,MINION_MID;PrC Mushroom Charger Small
+36503;Sporatic Mushroom;Character;;,160,160,0,120,120,0,100,100,1;45,fungalCavernChars8x8;ENEMY,MINION,NATURE,MINION_MID;PrC Mushroom Spiral Small
+36504;Cavecrawler Arachnipod;Character;;,120,120,0,120,120,0,120,120,0,120,120,0,180,180,0,70,70,1;15,fungalCavernChars16x16;ENEMY,MINION,CRITTER,MINION_MID;PrC Cavecrawler Webslinger
+36505;Cavecrawler Bloodgorger;Character;;,100,100,0,200,200,0;22,fungalCavernChars16x16;ENEMY,MINION,CRITTER,MINION_MID;PrC Cavecrawler Bat
+36506;Cavecrawler Glowworm;Character;;,150,150,0,120,120,0;86,fungalCavernObjects8x8;ENEMY,MINION,BEAST,STASISIMMUNE,MINION_MID;PrC Blue Worm
+36507;Cavecrawler Glowworm;Character;;,120,120,0;87,fungalCavernObjects8x8;ENEMY,MINION,BEAST,STASISIMMUNE,MINION_WEAK;PrC Blue Worm Body
+36508;Cavecrawler Glowworm;Character;;,120,120,0;87,fungalCavernObjects8x8;ENEMY,MINION,BEAST,STASISIMMUNE,MINION_WEAK;PrC Blue Worm Tail
+36509;Cavecrawler Leech;Character;;,150,150,0,120,120,0;88,fungalCavernObjects8x8;ENEMY,MINION,BEAST,STASISIMMUNE,MINION_MID;PrC Red Worm
+36510;Cavecrawler Leech;Character;;,120,120,0;89,fungalCavernObjects8x8;ENEMY,MINION,BEAST,STASISIMMUNE,MINION_MID;PrC Red Worm Body
+36511;Cavecrawler Leech;Character;;,120,120,0;89,fungalCavernObjects8x8;ENEMY,MINION,BEAST,STASISIMMUNE,MINION_MID;PrC Red Worm Tail
+36512;Cavecrawler Maggot;Character;;,150,150,0,120,120,0;90,fungalCavernObjects8x8;ENEMY,MINION,BEAST,STASISIMMUNE,MINION_MID;PrC Yellow Worm
+36513;Cavecrawler Maggot;Character;;,120,120,0;91,fungalCavernObjects8x8;ENEMY,MINION,BEAST,STASISIMMUNE,MINION_WEAK;PrC Yellow Worm Body
+36514;Cavecrawler Maggot;Character;;,120,120,0;91,fungalCavernObjects8x8;ENEMY,MINION,BEAST,STASISIMMUNE,MINION_WEAK;PrC Yellow Worm Tail
+36515;Cavecrawler Hallucigenia;Character;;,175,175,0,80,80,1;109,fungalCavernObjects16x16;ENEMY,MINION,BEAST,STASISIMMUNE,MINION_MID;PrC Giant Blue Worm
+36516;Cavecrawler Hallucigenia;Character;;,80,80,1;110,fungalCavernObjects16x16;ENEMY,MINION,BEAST,STASISIMMUNE,MINION_WEAK;PrC Giant Blue Worm Body
+36517;Cavecrawler Hallucigenia;Character;;,120,120,0;111,fungalCavernObjects16x16;ENEMY,MINION,BEAST,STASISIMMUNE,MINION_WEAK;PrC Giant Blue Worm Tail
+36518;Cavecrawler Megascolide;Character;;,150,150,0,120,120,0;112,fungalCavernObjects16x16;ENEMY,MINION,BEAST,STASISIMMUNE,MINION_MID;PrC Giant Red Worm
+36519;Cavecrawler Megascolide;Character;;,120,120,0;113,fungalCavernObjects16x16;ENEMY,MINION,BEAST,STASISIMMUNE,MINION_MID;PrC Giant Red Worm Body
+36520;Cavecrawler Megascolide;Character;;,120,120,0;114,fungalCavernObjects16x16;ENEMY,MINION,BEAST,STASISIMMUNE,MINION_MID;PrC Giant Red Worm Tail
+36521;Cavecrawler Stanleycaris;Character;;,150,150,0,150,150,0,150,150,0;115,fungalCavernObjects16x16;ENEMY,MINION,BEAST,STASISIMMUNE,MINION_MID;PrC Giant Yellow Worm
+36522;Cavecrawler Stanleycaris;Character;;,120,120,0;116,fungalCavernObjects16x16;ENEMY,MINION,BEAST,STASISIMMUNE,MINION_WEAK;PrC Giant Yellow Worm Body
+36523;Cavecrawler Stanleycaris;Character;;,120,120,0;117,fungalCavernObjects16x16;ENEMY,MINION,BEAST,STASISIMMUNE,MINION_WEAK;PrC Giant Yellow Worm Tail
+36524;;GameObject;;;109,fungalCavernObjects8x8;;PrC Moss Pile
+36525;;GameObject;;;105,fungalCavernObjects8x8;;PrC Hallway Rock
+36526;;GameObject;;;97,parasiteDenObjects8x8;;PrC Spawn Room Anchor
+36527;;GameObject;;;462,moonlightVillageObjects8x8;;PrC Firefly
+36528;;GameObject;;;112,fungalCavernObjects8x8;;PrC Rock
+36529;;GameObject;;;118,fungalCavernObjects16x16;;PrC Hanging Vines
+36530;;GameObject;;;105,fungalCavernObjects8x8;;PrC Pebble
+36531;;GameObject;;;;;PrC Flowers
+36532;;GameObject;;;123,fungalCavernObjects8x8;;PrC Small Blue Mushroom
+36533;;CaveWall;;;116,fungalCavernObjects8x8;;PrC Wall
+36534;;GameObject;;;124,fungalCavernObjects8x8;;PrC Small Red Mushroom
+36535;;GameObject;;;125,fungalCavernObjects8x8;;PrC Small Yellow Mushroom
+36536;;GameObject;;;126,fungalCavernObjects8x8;;PrC Small Brown Mushroom
+36537;;GameObject;;;127,fungalCavernObjects8x8;;PrC Small Green Mushroom
+36538;;GameObject;;;128,fungalCavernObjects8x8;;PrC Small Purple Mushroom
+36539;;GameObject;;;129,fungalCavernObjects16x16;ENEMY,STASISIMMUNE;PrC Large Blue Mushroom
+36540;;GameObject;;;130,fungalCavernObjects16x16;ENEMY,STASISIMMUNE;PrC Large Red Mushroom
+36541;;GameObject;;;131,fungalCavernObjects16x16;ENEMY,STASISIMMUNE;PrC Large Yellow Mushroom
+36542;;GameObject;;;132,fungalCavernObjects16x16;ENEMY,STASISIMMUNE;PrC Large Brown Mushroom
+36543;;GameObject;;;133,fungalCavernObjects16x16;ENEMY,STASISIMMUNE;PrC Large Green Mushroom
+36544;;GameObject;;;134,fungalCavernObjects16x16;ENEMY,STASISIMMUNE;PrC Large Purple Mushroom
+36545;;GameObject;;;135,fungalCavernObjects16x16;;PrC Liquid Bubble
+36546;;Character;;;0,HanamiParts;;PrC Steam Particler
+36547;;GameObject;;;13,crystalCaveObjects8x8;;PrC Drill Fill N
+36548;;GameObject;;;13,crystalCaveObjects8x8;;PrC Drill Fill S
+36549;;GameObject;;;13,crystalCaveObjects8x8;;PrC Drill Fill W
+36550;;GameObject;;;13,crystalCaveObjects8x8;;PrC Drill Fill E
+36551;;GameObject;;;23,fungalCavernChars16x16;;PrC Drill Worm
+36552;;GameObject;;;107,fungalCavernObjects16x16;;PrC Drill Worm Body
+36553;;GameObject;;;108,fungalCavernObjects16x16;;PrC Drill Worm Tail
+36554;;Wall;;;116,fungalCavernObjects8x8;;PrC Drill Wall
+36555;;GameObject;;;12,fungalCavernObjects16x16;;PrC Drill Worm Charge
+36556;;Projectile;;;129,fungalCavernObjects8x8;;White Worm Fang
+36557;;Projectile;;;130,fungalCavernObjects8x8;;Red Worm Fang
+36558;;Projectile;;;131,fungalCavernObjects8x8;;Purple Worm Fang
+36559;;Projectile;;;132,fungalCavernObjects8x8;;Worm Eyes
+36560;;Projectile;;;133,fungalCavernObjects8x8;;Crushing Rock
+36561;;Projectile;;;134,fungalCavernObjects8x8;;Venom Droplet
+36562;;GameObject;;;118,fungalCavernObjects16x16;;PrC Vines Spawner
+36563;;Equipment;;12,30,30,1;2,ancientRuinsObjects8x8;EQUIPMENT,SEAL,UT;Sandstone Seal Life Stream Proc 1
+36564;;Equipment;;12,30,30,1;2,ancientRuinsObjects8x8;EQUIPMENT,SEAL,UT;Sandstone Seal Life Stream Proc 2
+36565;;Equipment;;12,30,30,1;2,ancientRuinsObjects8x8;EQUIPMENT,SEAL,UT;Sandstone Seal Life Stream Proc 3
+36566;;Equipment;;12,30,30,1;2,ancientRuinsObjects8x8;EQUIPMENT,SEAL,UT;Sandstone Seal Life Stream Proc 4
+36567;;Equipment;;12,30,30,1;2,ancientRuinsObjects8x8;EQUIPMENT,SEAL,UT;Sandstone Seal Life Stream Proc 5
+36568;;Equipment;;12,30,30,1;2,ancientRuinsObjects8x8;EQUIPMENT,SEAL,UT;Sandstone Seal Life Stream Proc 6
+36569;;Equipment;;12,30,30,1;2,ancientRuinsObjects8x8;EQUIPMENT,SEAL,UT;Sandstone Seal Life Stream Proc 7
+36570;;Equipment;;12,30,30,1;2,ancientRuinsObjects8x8;EQUIPMENT,SEAL,UT;Sandstone Seal Life Stream Proc 8
+36571;;Undead;;,15,15,1,15,15,1,15,15,1,15,15,1,15,15,1,15,15,1;142,fungalCavernObjects16x16;;Healing Mushroom Extra Proc
+36572;;Undead;;,25,25,0,50,50,0,75,75,0,100,100,0,125,125,0,250,250,0;36,cnidarianReefObjects8x8;;Primal Propagation Proc
+36573;;Projectile;;;135,fungalCavernObjects8x8;;Healing Mushroom Extra Shot Shiny
+36574;;Character;;;20,oryxSanctuaryObjects32x32;ENEMY,BANNER;Primordial Cavern Wis Exaltation
+36575;Weird Fungus;Equipment;;;147,enchantments8x8;ARTIFACT,FORGESTORE;Weird Fungus x1
+36576;Weird Fungus;Equipment;;;147,enchantments8x8;ARTIFACT,FORGESTORE;Weird Fungus x2
+36577;Weird Fungus;Equipment;;;147,enchantments8x8;ARTIFACT,FORGESTORE;Weird Fungus x3
+36578;Weird Fungus;Equipment;;;147,enchantments8x8;ARTIFACT,FORGESTORE;Weird Fungus x4
+36579;Weird Fungus;Equipment;;;147,enchantments8x8;ARTIFACT,FORGESTORE;Weird Fungus x5
+36580;Weird Fungus;Equipment;;;147,enchantments8x8;ARTIFACT,FORGESTORE;Weird Fungus x6
+36581;Weird Fungus;Equipment;;;147,enchantments8x8;ARTIFACT,FORGESTORE;Weird Fungus x7
+36582;Weird Fungus;Equipment;;;147,enchantments8x8;ARTIFACT,FORGESTORE;Weird Fungus x8
+36583;Weird Fungus;Equipment;;;147,enchantments8x8;ARTIFACT,FORGESTORE;Weird Fungus x9
+36584;Weird Fungus;Equipment;;;147,enchantments8x8;ARTIFACT,FORGESTORE;Weird Fungus x10
+36585;;Projectile;;;140,fungalCavernObjects8x8;;Healing Mushroom Extra Shot
+36586;;Equipment;;;146,fungalCavernObjects8x8;EQUIPMENT,CONSUMABLE,UT,TAB_UT,TRADEABLE,APPLY_STAT_EFF;Warding Fungi
+36587;;Equipment;;;147,fungalCavernObjects8x8;EQUIPMENT,CONSUMABLE,UT,TAB_UT,TRADEABLE,APPLY_STAT_EFF;Frenzy Shroom
+36588;;Equipment;;16,0,0,1;149,fungalCavernObjects8x8;EQUIPMENT,ABILITY,HELM,UT,TAB_UT,POWERTIER_SS,XPBONUS,ORG_FUNGAL,STATMOD;Wormface
+36589;;Equipment;;2,180,230,0;148,fungalCavernObjects8x8;EQUIPMENT,WEAPON,DAGGER,UT,TAB_UT,POWERTIER_SS,XPBONUS,ORG_FUNGAL;Wormtooth Saw
+36590;;Equipment;;;145,fungalCavernObjects8x8;EQUIPMENT,CONSUMABLE,UT,TAB_UT,TRADEABLE;Sporous Toadstool
+36591;Wormface Segment;Summon;;,120,160,0;108,fungalCavernObjects16x16;;Wormface Summon
+36592;;GameObject;;;462,moonlightVillageObjects8x8;;PrC Portal Firefly
+36593;Primordial Cavern Key;Equipment;;;150,fungalCavernObjects8x8;KEY,LEGEND_KEY,COMMUNITY;Primordial Cavern Key
+36594;;Skin;;;205,playerskins16;;Grove Keeper Druid
+36595;;Equipment;;;205,playerskins16;;Grove Keeper Druid Skin
+36596;Playful Mushroom Girl (emote);Emote;;;1365,lofiObj;MISC_EMOTE;Playful Mushroom Girl Emote
+36597;Perfect Gem Alert (emote);Emote;;;1373,lofiObj;MISC_EMOTE;Perfect Gem Alert Emote
+36598;;Equipment;;;1899,d2LofiObjEmbed;MARK,TAB_ALL,FORGESTORE;Mark of the Primordial Worm
+36599;Wormface Blueprint;Equipment;;;436,d3LofiObjEmbed;CONSUMABLE,TAB_ALL,FORGESTORE,UPGRADECORE,ORG_FUNGAL;Wormface Blueprint
+36600;Wormtooth Saw Blueprint;Equipment;;;436,d3LofiObjEmbed;CONSUMABLE,TAB_ALL,FORGESTORE,UPGRADECORE,ORG_FUNGAL;Wormtooth Saw Blueprint
+36601;;Skin;;;1186,playerskins;;Leap Frog Kensei
+36602;;Equipment;;;1186,playerskins;;Leap Frog Kensei Skin
+36603;;GameObject;;;12,fungalCavernObjects8x8;;PrC Druid Note Spawner
+36604;Crystal Worm Husk;Character;;,180,180,0,180,180,0,180,180,0,180,180,0,70,70,1;144,fungalCavernObjects16x16;ENEMY,MINIBOSS,BOSSFIGHT,STASISIMMUNE,QUEST,TRACKLOOT;PrC Crystal Drill Worm
+36605;Crystal Worm Husk;Character;;,100,100,1;145,fungalCavernObjects16x16;;PrC Crystal Drill Worm Body
+36606;Crystal Worm Husk;Character;;;146,fungalCavernObjects16x16;;PrC Crystal Drill Worm Tail
+36607;;GameObject;;;163,lofiEnvironment;;PrC Crystal Drill Worm Target
+36608;Ancient Worm Child;Character;;,120,120,0,80,80,1,110,110,0,120,120,0,80,80,1;106,fungalCavernObjects16x16;ENEMY,BOSS,BOSSFIGHT,BEAST,STASISIMMUNE;Memory Ancient Worm Child
+36609;Ancient Worm Child;Character;;;107,fungalCavernObjects16x16;ENEMY,BOSSFIGHT,BEAST,STASISIMMUNE;Memory Ancient Worm Child Body
+36610;Ancient Worm Child;Character;;;108,fungalCavernObjects16x16;ENEMY,BOSSFIGHT,BEAST,STASISIMMUNE;Memory Ancient Worm Child Tail
+36611;Alpha Prismimic;Character;;,60,60,1,120,120,0,120,120,0,60,60,0,60,60,0,60,60,0,60,60,0,0,0,0,120,120,1,110,110,0,110,110,0,110,110,0,110,110,0,0,0,0,150,150,1,140,140,0,0,0,0;24,fungalCavernChars16x16;ENEMY,BOSS,BOSSFIGHT,CONSTRUCT,STASISIMMUNE,TRACKLOOT,MINION_STRONG;Memory Alpha Prismimic
+36612;;GameObject;;;0,invisible;;Memory Mimicry Controller
+36613;;GameObject;;;0,invisible;;Memory Mimicry Anchor
+36614;;GameObject;;;106,fungalCavernObjects16x16;;Memory Dash Anchor
+36615;Primordial Epic Quest Chest;Equipment;;;151,fungalCavernObjects8x8;EQUIPMENT,CONSUMABLE,UT;Primordial Quest Chest Item
+36616;Memory of Mimicry;Portal;;;31,memoriesObjects8x8;;Memory of Mimicry Portal
+36617;;Equipment;;;29,memoriesObjects8x8;KEY;Mimicry Key
+36618;Primordial Epic Quest Chest;Character;;;152,fungalCavernObjects8x8;CHEST;Primordial Epic Quest Chest
+36624;;Equipment;;22,110,180,0;33,memoriesObjects8x8;EQUIPMENT,ABILITY,PRISM,UT,TAB_UT,POWERTIER_S,XPBONUS,MPCOST,COOLDOWN,STATMOD;Mimic Crystal
+36625;Mimic Crystal Blueprint;Equipment;;;28,memoriesObjects8x8;CONSUMABLE,TAB_ALL,FORGESTORE,UPGRADECORE;Mimic Crystal Blueprint
+36626;Crystal Clone;Undead;;,110,180,0;1,memoriesChars8x8;;Mimic Crystal Clone
+36627;;Projectile;;;34,memoriesObjects8x8;;Crystal Clone Projectile
+36628;;GameObject;;;147,fungalCavernObjects16x16;;Memory Dead Worm Child
+36629;;GameObject;;;107,fungalCavernObjects16x16;;Memory Dead Worm Child Body
+36630;;GameObject;;;108,fungalCavernObjects16x16;;Memory Dead Worm Child Tail
+36631;;GameObject;;;106,fungalCavernObjects16x16;;Memory Mimicry Teleporter
+36632;;GameObject;;;106,fungalCavernObjects16x16;;Memory Mimicry Teleport Anchor
+36633;;GameObject;;;106,fungalCavernObjects16x16;;Memory Mimicry Spawn
+36636;;GameObject;;;126,fungalCavernObjects16x16;ENEMY,STASISIMMUNE;PrC Stalagmite Block
 36884;Fire;Character;;,10,10,1;79,summerNexusObjects16x16;ENEMY,MINION;ic Broken Flame
 37120;Dark Nexus Corrupted Square Broken 1;GameObject;;;;;DN CSq br1
 37121;Dark Nexus Corrupted Square Broken 2;GameObject;;;;;DN CSq br2
@@ -25746,7 +25935,7 @@
 38551;St. Abraham's Wand;Equipment;;8,155,180,0;499,lofiObjShiny;EQUIPMENT,WEAPON,WAND,UT,TAB_UT,POWERTIER_C,TRADEABLE,XPBONUS,ORG_MANOR,SHINY;St. Abraham's Wand Shiny
 38552;;Projectile;;;361,lofiObjShiny;;Cross Bullet Shiny
 38553;Coral Venom Trap;Equipment;;;669,oceanTrenchObjects8x8;EQUIPMENT,ABILITY,TRAP,UT,TAB_UT,POWERTIER_A,XPBONUS,MPCOST,STATMOD,ORG_OTRENCH,SHINY;Coral Venom Trap Shiny
-38554;Fungal Breastplate;Equipment;;;363,lofiObjShiny;EQUIPMENT,ARMOR,HEAVY,UT,TAB_UT,POWERTIER_S,XPBONUS,ORG_FUNGAL,SHINY;Fungal Breastplate Shiny
+38554;Fungal Breastplate;Equipment;;;363,lofiObjShiny;EQUIPMENT,ARMOR,HEAVY,UT,TAB_UT,POWERTIER_S,XPBONUS,ORG_FUNGAL,SHINY,FUNGALBREASTPLATE;Fungal Breastplate Shiny
 38555;Spider's Eye Ring;Equipment;;;364,lofiObjShiny;EQUIPMENT,RING,UT,TAB_UT,POWERTIER_D,TRADEABLE,SPIDERS_EYE_RING,ORG_SPIDER,SHINY;Spider's Eye Ring Shiny
 38556;Pharaoh's Requiem;Equipment;;;365,lofiObjShiny;EQUIPMENT,ABILITY,LUTE,UT,TAB_UT,POWERTIER_A,TRADEABLE,XPBONUS,MPCOST,ORG_TOMB,SHINY;Pharaoh's Requiem Shiny
 38557;;GameObject;;;366,lofiObjShiny;;Lullaby Pharaoh Mask Shiny
@@ -25939,6 +26128,83 @@
 39470;the Leprechaun Hunter;Title;;;;;Title_Leprechaun_Hunter
 39471;the Master of Secrets;Title;;;;;Title_Master_of_Secrets
 39472;the Flower of the Sands;Title;;;;;Title_Flower_of_the_Sands
+39800;Chilling Blow;Equipment;;8,135,150,0,135,150,0,135,150,0;505,sorcEncountersObjects8x8;JOTUNNDROP,EQUIPMENT,WEAPON,WAND,UT,TAB_UT,POWERTIER_A,XPBONUS;Jotunn Wand
+39801;;Equipment;;27,100,100,1;505,sorcEncountersObjects8x8;EQUIPMENT,ABILITY,EFFECT;Jotunn Wand Proc
+39803;;GameObject;;;498,sorcEncountersObjects8x8;;Jotunn Sword Spike
+39806;;Equipment;;27,70,70,1;369,sorcEncountersObjects8x8;EQUIPMENT,ABILITY,EFFECT;Jotunn Staff Proc
+39809;;Equipment;;27,300,500,0;3170,lofiObj3;EQUIPMENT,ABILITY,EFFECT;Jotunn Bow Proc
+39810;Frigid Kris;Equipment;;2,80,105,0,80,105,0,80,105,0;504,sorcEncountersObjects8x8;JOTUNNDROP,EQUIPMENT,WEAPON,DUALBLADE,SUBTYPE,UT,TAB_UT,POWERTIER_SS,XPBONUS,REALMWHITE;Jotunn Dagger
+39811;;Equipment;;27,80,80,1;369,sorcEncountersObjects8x8;EQUIPMENT,ABILITY,EFFECT;Jotunn Dagger Proc
+39812;;Equipment;;27,70,70,1;369,sorcEncountersObjects8x8;EQUIPMENT,ABILITY,EFFECT;Jotunn Staff Proc 2
+39814;Protection Crystal;Character;;,75,75,0;555,sorcEncountersObjects8x8;;Newer Protection Crystal
+39815;Guardian of the Lost Lands;Character;;,50,50,0;68,sorcEncountersChars16x16;;Newer Guardian of the Lost Lands
+39816;Knight of the Lost Lands;Character;;,100,100,0,75,75,0,50,50,1;51,sorcEncountersChars8x8;;Newer Knight of the Lost Lands
+39817;;Projectile;;;496,sorcEncountersObjects8x8;;Whisper Shard
+39818;;Projectile;;;497,sorcEncountersObjects8x8;;Liberal Snowflake
+39819;;Projectile;;;499,sorcEncountersObjects8x8;;Kris Slash
+39820;;Projectile;;;500,sorcEncountersObjects8x8;;Spinning Kris
+39821;;Projectile;;;501,sorcEncountersObjects8x8;;Chilling Spike
+39822;;Projectile;;;502,sorcEncountersObjects8x8;;Chilling Split
+39823;;Projectile;;;503,sorcEncountersObjects8x8;;Elderfrost Ice
+39824;Lord of the Lost Lands;Character;;,100,100,0,85,85,0;560,sorcEncountersObjects8x8;;LotL Circle
+39825;;GameObject;;;19,chars16x16dEncounters;;LotL Protection Break
+39826;The Ice Sculptor;Character;;,95,95,0,60,60,0,95,95,0;65,sorcEncountersChars16x16;ENEMY,MINION,HUMANOID,QUEST,TRACKLOOT,MINION_STRONG;Ice Sculptor Easy
+39827;;Equipment;;;553,sorcEncountersObjects8x8;EQUIPMENT,RING,UT,TAB_UT,POWERTIER_B,XPBONUS;Ice Sculptor's Chisel
+39828;Ice Sculpture;Character;;,45,45,1,45,45,1,45,45,1,110,110,0,90,90,0;439,sorcEncountersObjects16x16;;Easy Ice Sculpture
+39829;;Summon;;,80,80,1,80,80,1,80,80,1;439,sorcEncountersObjects16x16;;Friendly Ice Sculpture
+39831;Frosted Howler;Character;;,50,50,1,70,70,1;82,d3Chars16x16rEmbed;ENEMY,MINION;New Frosted Howler
+39832;Frosted Ogre;Character;;,75,75,0,90,90,0,80,80,0;80,d3Chars16x16rEmbed;ENEMY,MINION;New Frosted Ogre
+39833;Frosted Troll;Character;;,40,40,0;81,d3Chars16x16rEmbed;ENEMY,MINION;New Frosted Troll
+39834;The Cafe Owner;Character;;;0,nexusObjects8x8;;Nexus Cafe Owner
+39835;;GameObject;;;0,nexusObjects8x8;;Nexus Cafe Minigame Target
+39836;;GameObject;;;0,nexusObjects8x8;;Nexus Cafe TP
+39837;;GameObject;;;73,nexusObjects32x32;;Nexus Cafe Puddle
+39838;Lord of the Lost Lands;Character;;;567,sorcEncountersObjects8x8;;LotL Spike
+39839;;GameObject;;;0,nexusObjects8x8;;Nexus Cafe Puddle Telegraph
+39840;Jotunn;Character;;,100,100,0,40,40,0,80,80,0;10,chars8x8rEncounters;;Jotunn Shockwave
+39841;;Character;;;418,sorcEncountersObjects16x16;;Frosted Soul
+39842;;Wall;;;506,nexusObjects8x8;;Nexus Wood Wall
+39843;;Wall;;;508,nexusObjects8x8;;Nexus White Wall
+39844;;GameObject;;;0,invisible;;Howler Ice Map
+39845;The Ice Sculptor;Character;;;0,invisible;;Ice Sculptor Block
+39846;;GameObject;;;449,sorcEncountersObjects16x16;;LotL Target
+39847;;Equipment;;;554,sorcEncountersObjects8x8;EQUIPMENT,RING,UT,TAB_UT,POWERTIER_A,XPBONUS;Ice Sculptor's Pick
+39848;;Summon;;,100,100,1,100,100,1,100,100,1;439,sorcEncountersObjects16x16;;Friendly Ice Sculpture 2
+39849;The Ice Sculptor;Character;;,95,95,0,60,60,0,95,95,0;65,sorcEncountersChars16x16;ENEMY,MINION,HUMANOID,QUEST,TRACKLOOT,MINION_STRONG;Ice Sculptor Hard
+39850;The Ice Sculptor;Character;;;0,invisible;;Ice Sculptor Block Hard
+39851;Fractured Sculpture;Character;;,110,110,0;66,sorcEncountersChars16x16;;Ice Sculpture Minion
+39852;Ice Sculpture;Character;;,45,45,1,45,45,1,45,45,1,110,110,0,90,90,0;439,sorcEncountersObjects16x16;;Hard Ice Sculpture
+39853;;Projectile;;;447,sorcEncountersObjects16x16;;LotL Vortex
+39854;;Projectile;;;448,sorcEncountersObjects16x16;;LotL Explosion
+39855;;Projectile;;;563,sorcEncountersObjects8x8;;LotL Circle Big
+39856;;Projectile;;;564,sorcEncountersObjects8x8;;LotL Circle Small
+39857;;Projectile;;;565,sorcEncountersObjects8x8;;LotL Ice Shard
+39858;;Projectile;;;566,sorcEncountersObjects8x8;;LotL Energy Swirl
+39859;;Projectile;;;568,sorcEncountersObjects8x8;;LotL Ice Blast
+39860;;Projectile;;;569,sorcEncountersObjects8x8;;LotL Triangle
+39861;;Projectile;;;570,sorcEncountersObjects8x8;;LotL Energy Blast
+39862;;Projectile;;;571,sorcEncountersObjects8x8;;LotL Flat Earth Ice Wall
+39863;;Projectile;;;572,sorcEncountersObjects8x8;;LotL Rage Blast
+39864;;Projectile;;;573,sorcEncountersObjects8x8;;LotL Knight Stab
+39865;;Projectile;;;574,sorcEncountersObjects8x8;;LotL Knight Ice
+39866;;Projectile;;;575,sorcEncountersObjects8x8;;LotL Knight Blast
+39868;;GameObject;;;;;Nexus Small Mush
+39869;;GameObject;;;;;Nexus Mush
+39870;;GameObject;;;540,nexusObjects8x8;;Nexus Small Tree
+39871;;GameObject;;;541,nexusObjects8x8;;Nexus Small Bush
+39872;;GameObject;;;;;Nexus Grass Object
+39873;;GameObject;;;422,nexusObjects16x16;;Nexus Tree
+39874;;GameObject;;;423,nexusObjects16x16;;Nexus Bush
+39875;;GameObject;;;;;Nexus Cloud
+39876;;GameObject;;;;;Nexus Small Cloud
+39877;;GameObject;;;0,invisible;;Howler Ice
+39878;;Projectile;;;552,sorcEncountersObjects8x8;;Frosted Ogre Spike
+39881;;GameObject;;;34,nexusObjects32x32;;Nexus Oryxmas Tree
+39882;DPS Guill 0;InteractiveInfoObject;DPSDummies;;151,lofiEnvironment3;;New DPS TG 0
+39883;DPS Guill 15;InteractiveInfoObject;DPSDummies;;151,lofiEnvironment3;;New DPS TG 15
+39884;DPS Guill 50;InteractiveInfoObject;DPSDummies;;151,lofiEnvironment3;;New DPS TG 50
+39885;DPS Tester;Character;;;151,lofiEnvironment3;;New DPS TG Speaker
+39886;Hostess Tiramisu;Character;;;604,playerskins16;;Nexus Tiramisu
 39945;;Summon;;;7,d3LofiObjBigEmbed;;Totem
 39946;;Summon;;;7,d3LofiObjBigEmbed;;Totem A
 39947;;Summon;;;7,d3LofiObjBigEmbed;;Totem B
@@ -28017,11 +28283,11 @@
 42349;;Skin;;;1183,playerskins;;Snow Critter Archer
 42350;;Equipment;;;1184,playerskins;;Ice Bulwark Knight Skin
 42351;;Skin;;;1184,playerskins;;Ice Bulwark Knight
-42352;Elderfrost Heirloom;Equipment;;;3176,lofiObj3;EQUIPMENT,RING,UT,TAB_UT,POWERTIER_C,TRADEABLE,REALMWHITE,XPBONUS;Frosted Great Ring
-42353;Winter's Dire Kiss;Equipment;;24,220,340,1;3172,lofiObj3;EQUIPMENT,WEAPON,KATANA,UT,TAB_UT,POWERTIER_A,REALMWHITE,XPBONUS;Frosted Great Katana
-42354;Frozen Whisper;Equipment;;3,450,550,0;3170,lofiObj3;EQUIPMENT,WEAPON,BOW,UT,TAB_UT,POWERTIER_B,TRADEABLE,REALMWHITE,XPBONUS;Frosted Great Bow
-42355;Icebreaker Maul;Equipment;;1,250,300,1,175,215,1;3167,lofiObj3;EQUIPMENT,WEAPON,SWORD,UT,TAB_UT,REALMWHITE,XPBONUS;Frosted Great Club
-42356;Frostfall Rod;Equipment;;17,200,240,1;3174,lofiObj3;EQUIPMENT,WEAPON,STAFF,UT,TAB_UT,POWERTIER_A,REALMWHITE,XPBONUS;Frosted Great Staff
+42352;Elderfrost Keepsake;Equipment;;9,40,40,1;3176,lofiObj3;JOTUNNDROP,EQUIPMENT,RING,UT,TAB_UT,POWERTIER_A,REALMWHITE,XPBONUS;Frosted Great Ring
+42353;Winter's Dire Kiss;Equipment;;24,45,95,0;3172,lofiObj3;JOTUNNDROP,EQUIPMENT,WEAPON,WAND,UT,TAB_UT,POWERTIER_A,XPBONUS;Frosted Great Katana
+42354;Frozen Whisper;Equipment;;3,90,120,0,90,120,0,90,120,0,90,120,0;3170,lofiObj3;JOTUNNDROP,EQUIPMENT,WEAPON,BOW,UT,TAB_UT,POWERTIER_S,XPBONUS,REALMWHITE;Frosted Great Bow
+42355;Icebreaker Maul;Equipment;;1,280,350,0;3167,lofiObj3;JOTUNNDROP,EQUIPMENT,WEAPON,SWORD,UT,TAB_UT,REALMWHITE,XPBONUS;Frosted Great Club
+42356;Frostfall Rod;Equipment;;17,35,50,0;3174,lofiObj3;JOTUNNDROP,EQUIPMENT,WEAPON,STAFF,UT,TAB_UT,POWERTIER_A,REALMWHITE,XPBONUS;Frosted Great Staff
 42357;;Projectile;;;3173,lofiObj3;;Frosted Katana Slash
 42358;;Projectile;;;3171,lofiObj3;;Frosted Bow Arrow
 42359;;Projectile;;;3168,lofiObj3;;Frosted Club Ball
@@ -28036,7 +28302,7 @@
 42368;;Character;;,120,120,0,140,140,0;81,d3Chars16x16rEmbed;ENEMY,MINION,LEGION;Frosted Troll
 42369;;Projectile;;;3179,lofiObj3;;Frosted Troll Shot
 42370;;Projectile;;;3180,lofiObj3;;Frosted Troll Proj
-42371;;Character;;,140,140,0,110,110,1,100,100,1,170,170,0,150,150,0;83,d3Chars16x16rEmbed;;Jotunn
+42371;Jotunn;Character;;,100,100,0,150,150,0,40,40,0,75,75,0,90,90,0,20,20,1,60,60,0,60,60,0,60,60,0,60,60,0,100,100,0,100,100,0,100,100,1;83,d3Chars16x16rEmbed;;Jotunn
 42372;;Projectile;;;3183,lofiObj3;;Jotunn Shot
 42373;;Projectile;;;3184,lofiObj3;;Jotunn Proj
 42374;;Projectile;;;140,d3LofiObjEmbed16;;Jotunn Ball
@@ -28870,6 +29136,8 @@
 44508;Fire Coral Branch;Equipment;;;649,oceanTrenchObjects8x8;ARTIFACT,FORGESTORE;OT Fire Coral Branch x8
 44509;Fire Coral Branch;Equipment;;;649,oceanTrenchObjects8x8;ARTIFACT,FORGESTORE;OT Fire Coral Branch x9
 44510;Fire Coral Branch;Equipment;;;649,oceanTrenchObjects8x8;ARTIFACT,FORGESTORE;OT Fire Coral Branch x10
+44800;DPS Guill 50;InteractiveInfoObject;DPSDummies;;151,lofiEnvironment3;;New DPS TG Fourth
+44801;DPS Guill 50;InteractiveInfoObject;DPSDummies;;151,lofiEnvironment3;;New DPS TG Half
 44815;;GameObject;;;17,newThirdDimensionObjects8x8;;3D Border TL
 44816;;GameObject;;;18,newThirdDimensionObjects8x8;;3D Border T
 44817;;GameObject;;;19,newThirdDimensionObjects8x8;;3D Border TR
@@ -30013,7 +30281,7 @@
 46009;Furious Lasher;Character;;,140,140,0;2,parasiteDenChars16x16;ENEMY,MINION,GROTESQUE,MINION_STRONG;Infested pD Tongue C
 46010;Painling;Character;;,90,90,0;2,parasiteDenChars8x8;ENEMY,GROTESQUE;Infested pD Painling C
 46011;Parasitic Stalker;Character;;,130,130,0;1,parasiteDenChars8x8;ENEMY,MINION,GROTESQUE,MINION_MID;Infested pD Stalker C
-46012;;Character;;;407,lofiObjBig;ENEMY,MINION,STASISIMMUNE,MINION_STRONG;Infested Suit of Armor
+46012;;Character;;;;ENEMY,MINION,STASISIMMUNE,MINION_STRONG;Infested Suit of Armor
 46013;;GameObject;;;408,lofiObjBig;;RSM Snowman Body
 46014;;GameObject;;;438,d2LofiObjEmbed;ENEMY,MINION,TRACKLOOT,MINION_STRONG;RSM Pirate Mark
 46015;;GameObject;;;454,d2LofiObjEmbed;ENEMY,MINION,TRACKLOOT,MINION_STRONG;RSM Spider Mark
@@ -31387,6 +31655,12 @@
 48894;Memory of the Infected;Portal;;;15,memoriesObjects8x8;;Infected Memory Portal
 48895;;GameObject;;;0,memoriesChars16x16;;Memory Ghost Slurp
 48896;;Character;;;14,memoriesObjects8x8;CHEST;Uninfected Chest
+48897;Guill;Character;;;17,d3Chars8x8rEmbed;;Nexus Guill
+48898;The Tinkerer;Character;;;1270,lofiObj3;;Nexus Tinkerer
+48899;Login Seer;Character;;;1274,lofiObj3;;Nexus Seer
+48900;The Blacksmith;Character;;;21,d3LofiObjBigEmbed;;Nexus Blacksmith
+48901;The Enchanter;Character;;;0,nexusObjects8x8;;Nexus Enchanter
+48902;Yard Caretaker;Character;;;224,lofiObjBig;;Nexus Caretaker
 49152;;Character;;;0,invisible;;EH Bossroom Anchor
 49153;;GameObject;;;3,theShattersObjects8x8;;EH Teleporter
 49154;;Projectile;;;113,epicHiveObjects8x8;;EH Bee Shot
@@ -35592,9 +35866,9 @@
 54898;;Equipment;;21,5,5,0;796,lofiObj6;EQUIPMENT,ABILITY,CLOAK;Hydroflow Cloak Proc
 54899;;Equipment;;15,295,335,0;797,lofiObj6;EQUIPMENT,ABILITY,QUIVER,UT,RESKIN,T6,T6_ABILITY,MPCOST,XPBONUS,STATMOD,HYDROFLOW;Hydroflow Quiver
 54900;;Projectile;;;798,lofiObj6;;Hydroflow Quiver Arrow
-54901;;Equipment;;11,95,200,0;773,lofiObj6;EQUIPMENT,ABILITY,SPELL,UT,RESKIN,T6,T6_ABILITY,MPCOST,XPBONUS,HYDROFLOW;Hydroflow Spell
+54901;;Equipment;;11,95,200,0;773,lofiObj6;EQUIPMENT,ABILITY,SPELL,UT,RESKIN,T6,T6_ABILITY,MPCOST,XPBONUS,STATMOD,HYDROFLOW;Hydroflow Spell
 54902;;Projectile;;;772,lofiObj6;;Hydroflow Spell Bolt
-54903;;Equipment;;;789,lofiObj6;EQUIPMENT,ABILITY,TOME,UT,RESKIN,T6,T6_ABILITY,MPCOST,XPBONUS,APPLY_STAT_EFF,HYDROFLOW;Hydroflow Tome
+54903;;Equipment;;;789,lofiObj6;EQUIPMENT,ABILITY,TOME,UT,RESKIN,T6,T6_ABILITY,MPCOST,XPBONUS,APPLY_STAT_EFF,STATMOD,HYDROFLOW;Hydroflow Tome
 54904;;Equipment;;;785,lofiObj6;EQUIPMENT,ABILITY,HELM,UT,RESKIN,T6,T6_ABILITY,MPCOST,XPBONUS,APPLY_STAT_EFF,HYDROFLOW,STATMOD;Hydroflow Helm
 54905;;Equipment;;5,300,360,0;782,lofiObj6;EQUIPMENT,ABILITY,SHIELD,UT,RESKIN,T6,T6_ABILITY,NUMPROJ_5,MPCOST,XPBONUS,STATMOD,HYDROFLOW;Hydroflow Shield
 54906;;Projectile;;;783,lofiObj6;;Hydroflow Shield Bash
@@ -35610,7 +35884,7 @@
 54916;;Projectile;;;781,lofiObj6;;Hydroflow Sheath Proj
 54917;;Equipment;;;799,lofiObj6;EQUIPMENT,ABILITY,TRAP,UT,RESKIN,T6,T6_ABILITY,MPCOST,XPBONUS,STATMOD,HYDROFLOW;Hydroflow Trap
 54918;;Equipment;;;800,lofiObj6;EQUIPMENT,ABILITY,LUTE,UT,RESKIN,T6,T6_ABILITY,MPCOST,XPBONUS,APPLY_STAT_EFF,TRADEABLE,HYDROFLOW;Hydroflow Singing Glass
-54919;;Equipment;;;774,lofiObj6;EQUIPMENT,ABILITY,ORB,STATMOD,UT,RESKIN,T6,T6_ABILITY,MPCOST,XPBONUS,CAUSE_STAT_EFF,HYDROFLOW;Hydroflow Orb
+54919;;Equipment;;;774,lofiObj6;EQUIPMENT,ABILITY,ORB,STATMOD,UT,RESKIN,T6,T6_ABILITY,MPCOST,XPBONUS,CAUSE_STAT_EFF,STATMOD,HYDROFLOW;Hydroflow Orb
 54920;;Equipment;;;793,lofiObj6;EQUIPMENT,ABILITY,PRISM,UT,RESKIN,T6,T6_ABILITY,MPCOST,XPBONUS,HYDROFLOW;Hydroflow Prism
 54921;;Equipment;;;787,lofiObj6;EQUIPMENT,ABILITY,MACE,STATMOD,UT,RESKIN,T6,T6_ABILITY,NUMPROJ_1,MPCOST,XPBONUS,TRADEABLE,HYDROFLOW;Hydroflow Mace
 54922;;Projectile;;;788,lofiObj6;;Summon Hydroflow Proj
@@ -36756,6 +37030,72 @@
 63902;;Equipment;;2,85,100,0;991,lofiObj6;EQUIPMENT,WEAPON,DAGGER,UT,TAB_UT,POWERTIER_B,RESKIN,XPBONUS,ORG_LIBRARY;Sweettreats Dagger
 63903;;Projectile;;;1088,lofiObj6;;Sweettreats Bow Projectile
 63993;;Skin;;;51,players;;Evolutionary Skeletosaur
+64865;Uncommon Voided Epic Quest Chest;Equipment;;;425,d2LofiObjEmbed;EQUIPMENT,CONSUMABLE,UT;Uncommon Voided Quest Chest Item
+64866;Uncommon Voided Epic Quest Chest;Character;;;426,d2LofiObjEmbed;CHEST;Uncommon Voided Epic Quest Chest
+64867;Rare Voided Epic Quest Chest;Equipment;;;425,d2LofiObjEmbed;EQUIPMENT,CONSUMABLE,UT;Rare Voided Quest Chest Item
+64868;Rare Voided Epic Quest Chest;Character;;;426,d2LofiObjEmbed;CHEST;Rare Voided Epic Quest Chest
+64869;Uncommon Steampunk Epic Quest Chest;Equipment;;;759,steamworksObjects8x8;EQUIPMENT,CONSUMABLE,UT;Uncommon Steampunk Quest Chest Item
+64870;Uncommon Steampunk Epic Quest Chest;Character;;;760,steamworksObjects8x8;CHEST;Uncommon Steampunk Epic Quest Chest
+64871;Rare Steampunk Epic Quest Chest;Equipment;;;759,steamworksObjects8x8;EQUIPMENT,CONSUMABLE,UT;Rare Steampunk Quest Chest Item
+64872;Rare Steampunk Epic Quest Chest;Character;;;760,steamworksObjects8x8;CHEST;Rare Steampunk Epic Quest Chest
+64873;Uncommon Spectral Epic Quest Chest;Equipment;;;118,specPenObjects8x8;EQUIPMENT,CONSUMABLE,UT;Uncommon Spectral Quest Chest Item
+64874;Uncommon Spectral Epic Quest Chest;Character;;;119,specPenObjects8x8;CHEST;Uncommon Spectral Epic Quest Chest
+64875;Rare Spectral Epic Quest Chest;Equipment;;;118,specPenObjects8x8;EQUIPMENT,CONSUMABLE,UT;Rare Spectral Quest Chest Item
+64876;Rare Spectral Epic Quest Chest;Character;;;119,specPenObjects8x8;CHEST;Rare Spectral Epic Quest Chest
+64877;Uncommon Royal Epic Quest Chest;Equipment;;;409,oryxHordeObjects8x8;EQUIPMENT,CONSUMABLE,UT;Uncommon Royal Quest Chest Item
+64878;Uncommon Royal Epic Quest Chest;Character;;;410,oryxHordeObjects8x8;CHEST;Uncommon Royal Epic Quest Chest
+64879;Rare Royal Epic Quest Chest;Equipment;;;409,oryxHordeObjects8x8;EQUIPMENT,CONSUMABLE,UT;Rare Royal Quest Chest Item
+64880;Rare Royal Epic Quest Chest;Character;;;410,oryxHordeObjects8x8;CHEST;Rare Royal Epic Quest Chest
+64881;Uncommon Moonlit Epic Quest Chest;Equipment;;;539,moonlightVillageObjects8x8;;Uncommon Moonlit Quest Chest Item
+64882;Uncommon Moonlit Epic Quest Chest;Character;;;538,moonlightVillageObjects8x8;CHEST;Uncommon Moonlit Epic Quest Chest
+64883;Rare Moonlit Epic Quest Chest;Equipment;;;539,moonlightVillageObjects8x8;;Rare Moonlit Quest Chest Item
+64884;Rare Moonlit Epic Quest Chest;Character;;;538,moonlightVillageObjects8x8;CHEST;Rare Moonlit Epic Quest Chest
+64885;Uncommon Marble Epic Quest Chest;Equipment;;;423,d2LofiObjEmbed;EQUIPMENT,CONSUMABLE,UT;Uncommon Marble Quest Chest Item
+64886;Uncommon Marble Epic Quest Chest;Character;;;424,d2LofiObjEmbed;CHEST;Uncommon Marble Epic Quest Chest
+64887;Rare Marble Epic Quest Chest;Equipment;;;423,d2LofiObjEmbed;EQUIPMENT,CONSUMABLE,UT;Rare Marble Quest Chest Item
+64888;Rare Marble Epic Quest Chest;Character;;;424,d2LofiObjEmbed;CHEST;Rare Marble Epic Quest Chest
+64889;Uncommon Honeyed Epic Quest Chest;Equipment;;;366,d2LofiObjEmbed;EQUIPMENT,CONSUMABLE,UT;Uncommon Honeyed Quest Chest Item
+64890;Uncommon Honeyed Epic Quest Chest;Character;;;367,d2LofiObjEmbed;CHEST;Uncommon Honeyed Epic Quest Chest
+64891;Rare Honeyed Epic Quest Chest;Equipment;;;366,d2LofiObjEmbed;EQUIPMENT,CONSUMABLE,UT;Rare Honeyed Quest Chest Item
+64892;Rare Honeyed Epic Quest Chest;Character;;;367,d2LofiObjEmbed;CHEST;Rare Honeyed Epic Quest Chest
+64893;Uncommon Cultish Epic Quest Chest;Equipment;;;427,d2LofiObjEmbed;EQUIPMENT,CONSUMABLE,UT;Uncommon Cultish Quest Chest Item
+64894;Uncommon Cultish Epic Quest Chest;Character;;;428,d2LofiObjEmbed;CHEST;Uncommon Cultish Epic Quest Chest
+64895;Rare Cultish Epic Quest Chest;Equipment;;;427,d2LofiObjEmbed;EQUIPMENT,CONSUMABLE,UT;Rare Cultish Quest Chest Item
+64896;Rare Cultish Epic Quest Chest;Character;;;428,d2LofiObjEmbed;CHEST;Rare Cultish Epic Quest Chest
+64897;Uncommon Crystallized Epic Quest Chest;Equipment;;;414,d2LofiObjEmbed;EQUIPMENT,CONSUMABLE,UT;Uncommon Crystallized Quest Chest Item
+64898;Uncommon Crystallized Epic Quest Chest;Character;;;415,d2LofiObjEmbed;CHEST;Uncommon Crystallized Epic Quest Chest
+64899;Rare Crystallized Epic Quest Chest;Equipment;;;414,d2LofiObjEmbed;EQUIPMENT,CONSUMABLE,UT;Rare Crystallized Quest Chest Item
+64900;Rare Crystallized Epic Quest Chest;Character;;;415,d2LofiObjEmbed;CHEST;Rare Crystallized Epic Quest Chest
+64901;Uncommon Citadel Epic Quest Chest;Equipment;;;266,iceCitadelObjects8x8;EQUIPMENT,CONSUMABLE,UT;Uncommon Citadel Quest Chest Item
+64902;Uncommon Citadel Epic Quest Chest;Character;;;267,iceCitadelObjects8x8;CHEST;Uncommon Citadel Epic Quest Chest
+64903;Rare Citadel Epic Quest Chest;Equipment;;;266,iceCitadelObjects8x8;EQUIPMENT,CONSUMABLE,UT;Rare Citadel Quest Chest Item
+64904;Rare Citadel Epic Quest Chest;Character;;;267,iceCitadelObjects8x8;CHEST;Rare Citadel Epic Quest Chest
+64905;Uncommon Mighty Quest Chest;Equipment;;;18,d3LofiObjEmbed;EQUIPMENT,CONSUMABLE,UT;Uncommon Epic Quest Chest Item
+64906;Uncommon Mighty Quest Chest;Character;;;19,d3LofiObjEmbed;CHEST;Uncommon Mighty Quest Chest
+64907;;Skin;;;1061,playerskins;;Frost Vial Assassin
+64908;;Equipment;;;1061,playerskins;;Frost Vial Assassin Skin
+64909;;Skin;;;1062,playerskins;;Winter Bell Necromancer
+64910;;Equipment;;;1062,playerskins;;Winter Bell Necromancer Skin
+64911;Rare Mighty Quest Chest;Equipment;;;18,d3LofiObjEmbed;EQUIPMENT,CONSUMABLE,UT;Rare Epic Quest Chest Item
+64912;Rare Mighty Quest Chest;Character;;;19,d3LofiObjEmbed;CHEST;Rare Mighty Quest Chest
+64913;Gloating Bandit Leader (emote);Emote;;;1381,lofiObj;MISC_EMOTE;Gloating Bandit Leader Emote
+64914;Poised Sandsman King (emote);Emote;;;1382,lofiObj;MISC_EMOTE;Poised Sandsman King Emote
+64915;Idling Snake (emote);Emote;;;1383,lofiObj;MISC_EMOTE;Idling Snake Emote
+64916;Happy Cave Pirate Monkey (emote);Emote;;;1384,lofiObj;MISC_EMOTE;Happy Cave Pirate Monkey Emote
+64917;Angry Dreadstump (emote);Emote;;;1385,lofiObj;MISC_EMOTE;Angry Dreadstump Emote
+64918;Snickering Goblin Mage (emote);Emote;;;1386,lofiObj;MISC_EMOTE;Snickering Goblin Mage Emote
+64919;Sleeping Sumo Master (emote);Emote;;;1387,lofiObj;MISC_EMOTE;Sleeping Sumo Master Emote
+64920;Gangster Giant Crab (emote);Emote;;;1388,lofiObj;MISC_EMOTE;Gangster Giant Crab Emote
+64921;Somber Elf Wizard (emote);Emote;;;1389,lofiObj;MISC_EMOTE;Somber Elf Wizard Emote
+64922;Forest Nymph Flower (emote);Emote;;;1390,lofiObj;MISC_EMOTE;Forest Nymph Flower Emote
+64923;Happy Nut Ultimate Squirrel (emote);Emote;;;1391,lofiObj;MISC_EMOTE;Happy Nut Ultimate Squirrel Emote
+64924;Flying Mama Megamoth (emote);Emote;;;1392,lofiObj;MISC_EMOTE;Flying Mama Megamoth Emote
+64925;Christmas Sweater Knight (emote);Emote;;;1375,lofiObj;FESTIVE_EMOTE;Christmas Sweater Knight Emote
+64926;Candy Cane Warrior (emote);Emote;;;1376,lofiObj;FESTIVE_EMOTE;Candy Cane Warrior Emote
+64927;Reindeer Paladin (emote);Emote;;;1377,lofiObj;FESTIVE_EMOTE;Reindeer Paladin Emote
+64928;Cozy Scarf Sorcerer (emote);Emote;;;1378,lofiObj;FESTIVE_EMOTE;Cozy Scarf Sorcerer Emote
+64929;Jolly Mood Sphinx (emote);Emote;;;1379,lofiObj;FESTIVE_EMOTE;Jolly Mood Sphinx Emote
+64930;Shocked Frostaract (emote);Emote;;;1380,lofiObj;FESTIVE_EMOTE;Shocked Frostaract Emote
 64931;;Equipment;;;75,interregnumObjects8x8;TITLE,EQUIPMENT,CONSUMABLE,UT;Snake Charmer Title Unlocker
 64932;the Snake Charmer;Title;;;;;Title_Snake_Charmer
 64933;Comfy Beach Snake (emote);Emote;;;1366,lofiObj;MISC_EMOTE;Comfy Beach Snake Emote

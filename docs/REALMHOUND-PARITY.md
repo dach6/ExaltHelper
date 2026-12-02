@@ -11,6 +11,33 @@ mode suitable for a second monitor, improved presentation, and the RealmHound
 features below. Its existing combat, equipment, party, ability, loot, Moonlight
 Village, overlay lock, and scrolling behavior must remain functional.
 
+## Game 7.3.0.0.0 compatibility update: 2026-12-01
+
+The launcher version file (`ExaltHelper_Data/version.txt`) and compiled
+`Program.GameVersion` fallback now target `7.3.0.0.0`. Game data, sprite
+atlases, sprite coordinates, modifiers, enchantments, and forge properties were
+extracted together from the locally installed official Production client
+(`resources.assets` SHA-256 `7CB6066DD702C88CF557B05308E23F8167436CCE40AC2BE192755C62B8FBC684`).
+The game metadata (`global-metadata.dat`) identifies version `7.3.0.0.0` at
+byte offset 11127399.
+
+The aggregated bundle contains 37,197 distinct source objects (37,678 object rows),
+37,195 runtime uint16 object IDs (preserving the three inherited oversized source
+IDs), 12,943 items, and 10,499 ground definitions. Compared with `7.2.0.1.0`, it
+adds 343 objects (including 100 items such as Wormtooth Saw, Tezutsu Hanabi Shiny,
+and Primordial Cavern Key, plus the Primordial Cavern and Memory of Mimicry
+portals), updates 97 objects (including Tome of the Mushroom Tribes), removes 3
+unused realm objects, and adds 101 ground definitions. `assets/xml/mods.xml`
+adds `WORM_INFESTATION` (250 modifiers), `assets/xml/enchantments.xml` adds 4
+enchantments (1,020 entries), and `assets/xml/forgeProperties.xml` expands to
+2,150 entries. `HudCombatPolicy` and `MissionTargets` also add `Primordial Cavern`
+(8.5), `Memory of Mimicry` (8.0), `Mark of the Primordial Worm`, and `Ancient Worm
+Mother`. `ID3.list` and `ExaltHelper_Data/version.dll` are retained unchanged; all
+16 IL2CPP exports referenced by `version.dll` remain present in `GameAssembly.dll`.
+
+Authenticated gameplay and the native hook's runtime mappings remain unverified
+for `7.3.0.0.0`.
+
 ## Game 7.2.0.1.0 compatibility update: 2026-11-05
 
 ExaltHelper 1.1.1 updates the launcher version file and compiled fallback to

@@ -2499,6 +2499,19 @@
     <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
     <RequireDismantleWithLabel amount="2">ORG_LH,ORG_CULT,ORG_VOID</RequireDismantleWithLabel>
   </ForgeProperties>
+  <ForgeProperties type="0x4D27" id="Ritual Robe Gold">
+    <CanDismantle />
+    <CanCraft />
+    <Description>Requires 2 items [sprite='CollectionIcon' index=15] or [sprite='CollectionIcon' index=16] or [sprite='CollectionIcon' index=17]</Description>
+    <DismantleRequirements common="0" rare="40" legendary="15" mythical="0" />
+    <CraftRequirements common="0" rare="160" legendary="60" mythical="0" />
+    <ForgefireCost>900</ForgefireCost>
+    <ForgefireDismantle>0</ForgefireDismantle>
+    <BlueprintRequired />
+    <ForgeTab>0</ForgeTab>
+    <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
+    <RequireDismantleWithLabel amount="2">ORG_LH,ORG_CULT,ORG_VOID</RequireDismantleWithLabel>
+  </ForgeProperties>
   <ForgeProperties type="0x7F8" id="Ritual Robe Shiny">
     <CanDismantle />
     <DismantleRequirements common="0" rare="40" legendary="15" mythical="0" />
@@ -3758,6 +3771,19 @@
     <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
     <RequireDismantleWithLabel amount="2">ORG_UMI</RequireDismantleWithLabel>
   </ForgeProperties>
+  <ForgeProperties type="0x2B28" id="Tezutsu Hanabi Shiny">
+    <CanDismantle />
+    <CanCraft />
+    <Description>Requires 2 items [sprite='CollectionIcon' index=101]</Description>
+    <DismantleRequirements common="0" rare="40" legendary="15" mythical="0" />
+    <CraftRequirements common="0" rare="160" legendary="60" mythical="0" />
+    <ForgefireCost>900</ForgefireCost>
+    <ForgefireDismantle>0</ForgefireDismantle>
+    <BlueprintRequired />
+    <ForgeTab>0</ForgeTab>
+    <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
+    <RequireDismantleWithLabel amount="2">ORG_UMI</RequireDismantleWithLabel>
+  </ForgeProperties>
   <ForgeProperties type="0x511c" id="Token of Happiness">
     <CanDismantle />
     <CanCraft />
@@ -3993,6 +4019,19 @@
     <RequireDismantleWithLabel amount="2">ORG_SPECTRAL</RequireDismantleWithLabel>
   </ForgeProperties>
   <ForgeProperties type="0x5cb4" id="Damnation">
+    <CanDismantle />
+    <CanCraft />
+    <Description>Requires 2 items [sprite='CollectionIcon' index=103]</Description>
+    <DismantleRequirements common="0" rare="40" legendary="15" mythical="0" />
+    <CraftRequirements common="0" rare="160" legendary="60" mythical="0" />
+    <ForgefireCost>900</ForgefireCost>
+    <ForgefireDismantle>0</ForgefireDismantle>
+    <BlueprintRequired />
+    <ForgeTab>0</ForgeTab>
+    <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
+    <RequireDismantleWithLabel amount="2">ORG_SPECTRAL</RequireDismantleWithLabel>
+  </ForgeProperties>
+  <ForgeProperties type="0x4D26" id="Damnation Gold">
     <CanDismantle />
     <CanCraft />
     <Description>Requires 2 items [sprite='CollectionIcon' index=103]</Description>
@@ -6041,6 +6080,19 @@
     <RequireDismantleWithLabel amount="2">ORG_3D</RequireDismantleWithLabel>
   </ForgeProperties>
   <ForgeProperties type="0x4b6b" id="tD Cloak">
+    <CanDismantle />
+    <CanCraft />
+    <Description>Requires 2 items [sprite='CollectionIcon' index=136]</Description>
+    <DismantleRequirements common="40" rare="30" legendary="0" mythical="0" />
+    <CraftRequirements common="160" rare="120" legendary="0" mythical="0" />
+    <ForgefireCost>700</ForgefireCost>
+    <ForgefireDismantle>0</ForgefireDismantle>
+    <BlueprintRequired />
+    <ForgeTab>0</ForgeTab>
+    <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
+    <RequireDismantleWithLabel amount="2">ORG_3D</RequireDismantleWithLabel>
+  </ForgeProperties>
+  <ForgeProperties type="0x4D2D" id="tD Cloak Gold">
     <CanDismantle />
     <CanCraft />
     <Description>Requires 2 items [sprite='CollectionIcon' index=136]</Description>
@@ -9060,7 +9112,32 @@
     <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
     <RequireDismantleWithLabel amount="2">ORG_DDOCKS</RequireDismantleWithLabel>
   </ForgeProperties>
+  <ForgeProperties type="0x2B21" id="Big Berdtha Shiny">
+    <CanDismantle />
+    <CanCraft />
+    <Description>Requires 2 items [sprite='CollectionIcon' index=141]</Description>
+    <DismantleRequirements common="30" rare="15" legendary="0" mythical="0" />
+    <CraftRequirements common="120" rare="60" legendary="0" mythical="0" />
+    <ForgefireCost>500</ForgefireCost>
+    <ForgefireDismantle>0</ForgefireDismantle>
+    <ForgeTab>0</ForgeTab>
+    <BlueprintRequired />
+    <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
+    <RequireDismantleWithLabel amount="2">ORG_DDOCKS</RequireDismantleWithLabel>
+  </ForgeProperties>
   <ForgeProperties type="0xcdb" id="Pirate King's Cutlass">
+    <CanDismantle />
+    <CanCraft />
+    <Description>Requires 2 items [sprite='CollectionIcon' index=141]</Description>
+    <DismantleRequirements common="30" rare="15" legendary="0" mythical="0" />
+    <CraftRequirements common="120" rare="60" legendary="0" mythical="0" />
+    <ForgefireCost>500</ForgefireCost>
+    <ForgefireDismantle>0</ForgefireDismantle>
+    <ForgeTab>0</ForgeTab>
+    <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
+    <RequireDismantleWithLabel amount="2">ORG_DDOCKS</RequireDismantleWithLabel>
+  </ForgeProperties>
+  <ForgeProperties type="0x4D2C" id="Pirate King's Cutlass Gold">
     <CanDismantle />
     <CanCraft />
     <Description>Requires 2 items [sprite='CollectionIcon' index=141]</Description>
@@ -11751,6 +11828,19 @@
     <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
     <RequireDismantleWithLabel amount="2">ORG_RUINS</RequireDismantleWithLabel>
   </ForgeProperties>
+  <ForgeProperties type="0x2B20" id="Titan's Heart Shiny">
+    <CanDismantle />
+    <CanCraft />
+    <Description>Requires 2 items [sprite='CollectionIcon' index=121]</Description>
+    <DismantleRequirements common="30" rare="15" legendary="0" mythical="0" />
+    <CraftRequirements common="120" rare="60" legendary="0" mythical="0" />
+    <ForgefireCost>500</ForgefireCost>
+    <ForgefireDismantle>0</ForgefireDismantle>
+    <BlueprintRequired />
+    <ForgeTab>0</ForgeTab>
+    <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
+    <RequireDismantleWithLabel amount="2">ORG_RUINS</RequireDismantleWithLabel>
+  </ForgeProperties>
   <ForgeProperties type="0xbc01" id="Kaiju Skull">
     <CanDismantle />
     <CanCraft />
@@ -11803,6 +11893,19 @@
     <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
     <RequireDismantleWithLabel amount="2">REALMWHITE</RequireDismantleWithLabel>
   </ForgeProperties>
+  <ForgeProperties type="0x2B35" id="Rectangular Prism Shiny">
+    <CanDismantle />
+    <CanCraft />
+    <Description>Requires 2 items [sprite='CollectionIcon' index=100]</Description>
+    <DismantleRequirements common="0" rare="40" legendary="15" mythical="0" />
+    <CraftRequirements common="0" rare="160" legendary="60" mythical="0" />
+    <ForgefireCost>900</ForgefireCost>
+    <ForgefireDismantle>0</ForgefireDismantle>
+    <BlueprintRequired />
+    <ForgeTab>0</ForgeTab>
+    <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
+    <RequireDismantleWithLabel amount="2">REALMWHITE</RequireDismantleWithLabel>
+  </ForgeProperties>
   <ForgeProperties type="0xbb83" id="Babel Blocks">
     <CanDismantle />
     <CanCraft />
@@ -11817,6 +11920,19 @@
     <RequireDismantleWithLabel amount="2">REALMWHITE</RequireDismantleWithLabel>
   </ForgeProperties>
   <ForgeProperties type="0xbb7e" id="Obsidian Lyre">
+    <CanDismantle />
+    <CanCraft />
+    <Description>Requires 2 items [sprite='CollectionIcon' index=100]</Description>
+    <DismantleRequirements common="0" rare="40" legendary="15" mythical="0" />
+    <CraftRequirements common="0" rare="160" legendary="60" mythical="0" />
+    <ForgefireCost>900</ForgefireCost>
+    <ForgefireDismantle>0</ForgefireDismantle>
+    <BlueprintRequired />
+    <ForgeTab>0</ForgeTab>
+    <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
+    <RequireDismantleWithLabel amount="2">REALMWHITE</RequireDismantleWithLabel>
+  </ForgeProperties>
+  <ForgeProperties type="0x2B24" id="Obsidian Lyre Shiny">
     <CanDismantle />
     <CanCraft />
     <Description>Requires 2 items [sprite='CollectionIcon' index=100]</Description>
@@ -11895,6 +12011,19 @@
     <RequireDismantleWithLabel amount="2">REALMWHITE</RequireDismantleWithLabel>
   </ForgeProperties>
   <ForgeProperties type="0xbb53" id="Cold Front">
+    <CanDismantle />
+    <CanCraft />
+    <Description>Requires 2 items [sprite='CollectionIcon' index=100]</Description>
+    <DismantleRequirements common="0" rare="40" legendary="15" mythical="0" />
+    <CraftRequirements common="0" rare="160" legendary="60" mythical="0" />
+    <ForgefireCost>900</ForgefireCost>
+    <ForgefireDismantle>0</ForgefireDismantle>
+    <BlueprintRequired />
+    <ForgeTab>0</ForgeTab>
+    <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
+    <RequireDismantleWithLabel amount="2">REALMWHITE</RequireDismantleWithLabel>
+  </ForgeProperties>
+  <ForgeProperties type="0x2B26" id="Cold Front Shiny">
     <CanDismantle />
     <CanCraft />
     <Description>Requires 2 items [sprite='CollectionIcon' index=100]</Description>
@@ -12199,7 +12328,7 @@
     <ForgefireCost>100</ForgefireCost>
     <ForgefireDismantle>0</ForgefireDismantle>
     <ForgeTab>0</ForgeTab>
-    <HideItemsWithLabels>TAB_ST,TAB_UT,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
+    <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
   </ForgeProperties>
   <ForgeProperties type="0x65f0" id="Tyrant's Wand">
     <CanDismantle />
@@ -12211,7 +12340,7 @@
     <ForgefireCost>100</ForgefireCost>
     <ForgefireDismantle>0</ForgefireDismantle>
     <ForgeTab>0</ForgeTab>
-    <HideItemsWithLabels>TAB_ST,TAB_UT,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
+    <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
   </ForgeProperties>
   <ForgeProperties type="0x65f1" id="Predator Bow">
     <CanDismantle />
@@ -12223,7 +12352,7 @@
     <ForgefireCost>100</ForgefireCost>
     <ForgefireDismantle>0</ForgefireDismantle>
     <ForgeTab>0</ForgeTab>
-    <HideItemsWithLabels>TAB_ST,TAB_UT,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
+    <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
   </ForgeProperties>
   <ForgeProperties type="0x65f2" id="Bounty Hunter's Dagger">
     <CanDismantle />
@@ -12235,7 +12364,7 @@
     <ForgefireCost>100</ForgefireCost>
     <ForgefireDismantle>0</ForgefireDismantle>
     <ForgeTab>0</ForgeTab>
-    <HideItemsWithLabels>TAB_ST,TAB_UT,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
+    <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
   </ForgeProperties>
   <ForgeProperties type="0x65f3" id="Oppressor's Staff">
     <CanDismantle />
@@ -12247,7 +12376,7 @@
     <ForgefireCost>100</ForgefireCost>
     <ForgefireDismantle>0</ForgefireDismantle>
     <ForgeTab>0</ForgeTab>
-    <HideItemsWithLabels>TAB_ST,TAB_UT,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
+    <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
   </ForgeProperties>
   <ForgeProperties type="0x65f4" id="Blade of the Assailant">
     <CanDismantle />
@@ -12259,7 +12388,7 @@
     <ForgefireCost>100</ForgefireCost>
     <ForgefireDismantle>0</ForgefireDismantle>
     <ForgeTab>0</ForgeTab>
-    <HideItemsWithLabels>TAB_ST,TAB_UT,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
+    <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
   </ForgeProperties>
   <ForgeProperties type="0x4b62" id="AoOScepter">
     <CanDismantle />
@@ -12271,7 +12400,7 @@
     <ForgefireCost>100</ForgefireCost>
     <ForgefireDismantle>0</ForgefireDismantle>
     <ForgeTab>0</ForgeTab>
-    <HideItemsWithLabels>TAB_ST,TAB_UT,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
+    <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
   </ForgeProperties>
   <ForgeProperties type="0x4b5b" id="AoOStar">
     <CanDismantle />
@@ -12283,7 +12412,7 @@
     <ForgefireCost>100</ForgefireCost>
     <ForgefireDismantle>0</ForgefireDismantle>
     <ForgeTab>0</ForgeTab>
-    <HideItemsWithLabels>TAB_ST,TAB_UT,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
+    <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
   </ForgeProperties>
   <ForgeProperties type="0x4b52" id="AoOSpell">
     <CanDismantle />
@@ -12295,7 +12424,7 @@
     <ForgefireCost>100</ForgefireCost>
     <ForgefireDismantle>0</ForgefireDismantle>
     <ForgeTab>0</ForgeTab>
-    <HideItemsWithLabels>TAB_ST,TAB_UT,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
+    <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
   </ForgeProperties>
   <ForgeProperties type="0x520a" id="AoOWaki">
     <CanDismantle />
@@ -12307,7 +12436,7 @@
     <ForgefireCost>100</ForgefireCost>
     <ForgefireDismantle>0</ForgefireDismantle>
     <ForgeTab>0</ForgeTab>
-    <HideItemsWithLabels>TAB_ST,TAB_UT,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
+    <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
   </ForgeProperties>
   <ForgeProperties type="0x51e2" id="AoOTrap">
     <CanDismantle />
@@ -12319,7 +12448,7 @@
     <ForgefireCost>100</ForgefireCost>
     <ForgefireDismantle>0</ForgefireDismantle>
     <ForgeTab>0</ForgeTab>
-    <HideItemsWithLabels>TAB_ST,TAB_UT,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
+    <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
   </ForgeProperties>
   <ForgeProperties type="0x5212" id="AoOSkull">
     <CanDismantle />
@@ -12331,7 +12460,7 @@
     <ForgefireCost>100</ForgefireCost>
     <ForgefireDismantle>0</ForgefireDismantle>
     <ForgeTab>0</ForgeTab>
-    <HideItemsWithLabels>TAB_ST,TAB_UT,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
+    <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
   </ForgeProperties>
   <ForgeProperties type="0x52da" id="AoOPrism">
     <CanDismantle />
@@ -12343,7 +12472,7 @@
     <ForgefireCost>100</ForgefireCost>
     <ForgefireDismantle>0</ForgefireDismantle>
     <ForgeTab>0</ForgeTab>
-    <HideItemsWithLabels>TAB_ST,TAB_UT,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
+    <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
   </ForgeProperties>
   <ForgeProperties type="0x52eb" id="AoOTome">
     <CanDismantle />
@@ -12355,7 +12484,7 @@
     <ForgefireCost>100</ForgefireCost>
     <ForgefireDismantle>0</ForgefireDismantle>
     <ForgeTab>0</ForgeTab>
-    <HideItemsWithLabels>TAB_ST,TAB_UT,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
+    <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
   </ForgeProperties>
   <ForgeProperties type="0x52ec" id="AoOCloak">
     <CanDismantle />
@@ -12367,7 +12496,7 @@
     <ForgefireCost>100</ForgefireCost>
     <ForgefireDismantle>0</ForgefireDismantle>
     <ForgeTab>0</ForgeTab>
-    <HideItemsWithLabels>TAB_ST,TAB_UT,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
+    <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
   </ForgeProperties>
   <ForgeProperties type="0x4e01" id="AoOOrb">
     <CanDismantle />
@@ -12379,7 +12508,7 @@
     <ForgefireCost>100</ForgefireCost>
     <ForgefireDismantle>0</ForgefireDismantle>
     <ForgeTab>0</ForgeTab>
-    <HideItemsWithLabels>TAB_ST,TAB_UT,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
+    <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
   </ForgeProperties>
   <ForgeProperties type="0x4e03" id="AoOLute">
     <CanDismantle />
@@ -12391,7 +12520,7 @@
     <ForgefireCost>100</ForgefireCost>
     <ForgefireDismantle>0</ForgefireDismantle>
     <ForgeTab>0</ForgeTab>
-    <HideItemsWithLabels>TAB_ST,TAB_UT,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
+    <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
   </ForgeProperties>
   <ForgeProperties type="0x4e05" id="AoOSeal">
     <CanDismantle />
@@ -12403,7 +12532,7 @@
     <ForgefireCost>100</ForgefireCost>
     <ForgefireDismantle>0</ForgefireDismantle>
     <ForgeTab>0</ForgeTab>
-    <HideItemsWithLabels>TAB_ST,TAB_UT,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
+    <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
   </ForgeProperties>
   <ForgeProperties type="0x1b1a" id="AoOHelm">
     <CanDismantle />
@@ -12415,7 +12544,7 @@
     <ForgefireCost>100</ForgefireCost>
     <ForgefireDismantle>0</ForgefireDismantle>
     <ForgeTab>0</ForgeTab>
-    <HideItemsWithLabels>TAB_ST,TAB_UT,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
+    <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
   </ForgeProperties>
   <ForgeProperties type="0x4f33" id="AoOShield">
     <CanDismantle />
@@ -12427,7 +12556,7 @@
     <ForgefireCost>100</ForgefireCost>
     <ForgefireDismantle>0</ForgefireDismantle>
     <ForgeTab>0</ForgeTab>
-    <HideItemsWithLabels>TAB_ST,TAB_UT,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
+    <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
   </ForgeProperties>
   <ForgeProperties type="0x4f34" id="AoOQuiver">
     <CanDismantle />
@@ -12439,7 +12568,7 @@
     <ForgefireCost>100</ForgefireCost>
     <ForgefireDismantle>0</ForgefireDismantle>
     <ForgeTab>0</ForgeTab>
-    <HideItemsWithLabels>TAB_ST,TAB_UT,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
+    <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
   </ForgeProperties>
   <ForgeProperties type="0x1b19" id="AoOPoison">
     <CanDismantle />
@@ -12451,7 +12580,7 @@
     <ForgefireCost>100</ForgefireCost>
     <ForgefireDismantle>0</ForgefireDismantle>
     <ForgeTab>0</ForgeTab>
-    <HideItemsWithLabels>TAB_ST,TAB_UT,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
+    <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
   </ForgeProperties>
   <ForgeProperties type="0x37a5" id="AoOMace">
     <CanDismantle />
@@ -12463,7 +12592,7 @@
     <ForgefireCost>100</ForgefireCost>
     <ForgefireDismantle>0</ForgefireDismantle>
     <ForgeTab>0</ForgeTab>
-    <HideItemsWithLabels>TAB_ST,TAB_UT,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
+    <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
   </ForgeProperties>
   <ForgeProperties type="0x3944" id="AoOSheath">
     <CanDismantle />
@@ -12475,7 +12604,7 @@
     <ForgefireCost>100</ForgefireCost>
     <ForgefireDismantle>0</ForgefireDismantle>
     <ForgeTab>0</ForgeTab>
-    <HideItemsWithLabels>TAB_ST,TAB_UT,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
+    <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
   </ForgeProperties>
   <ForgeProperties type="0x7ba2" id="AoO Sigil">
     <CanDismantle />
@@ -12487,7 +12616,7 @@
     <ForgefireCost>100</ForgefireCost>
     <ForgefireDismantle>0</ForgefireDismantle>
     <ForgeTab>0</ForgeTab>
-    <HideItemsWithLabels>TAB_ST,TAB_UT,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
+    <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
   </ForgeProperties>
   <ForgeProperties type="0x6ec" id="Judge's Robe">
     <CanDismantle />
@@ -12499,7 +12628,7 @@
     <ForgefireCost>100</ForgefireCost>
     <ForgefireDismantle>0</ForgefireDismantle>
     <ForgeTab>0</ForgeTab>
-    <HideItemsWithLabels>TAB_ST,TAB_UT,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
+    <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
   </ForgeProperties>
   <ForgeProperties type="0x6eb" id="Squadron Sheathing">
     <CanDismantle />
@@ -12511,7 +12640,7 @@
     <ForgefireCost>100</ForgefireCost>
     <ForgefireDismantle>0</ForgefireDismantle>
     <ForgeTab>0</ForgeTab>
-    <HideItemsWithLabels>TAB_ST,TAB_UT,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
+    <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
   </ForgeProperties>
   <ForgeProperties type="0x6ea" id="Aegis Armor">
     <CanDismantle />
@@ -12523,7 +12652,7 @@
     <ForgefireCost>100</ForgefireCost>
     <ForgefireDismantle>0</ForgefireDismantle>
     <ForgeTab>0</ForgeTab>
-    <HideItemsWithLabels>TAB_ST,TAB_UT,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
+    <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
   </ForgeProperties>
   <ForgeProperties type="0x7ea2" id="Autarch Amulet">
     <CanDismantle />
@@ -12535,7 +12664,7 @@
     <ForgefireCost>100</ForgefireCost>
     <ForgefireDismantle>0</ForgefireDismantle>
     <ForgeTab>0</ForgeTab>
-    <HideItemsWithLabels>TAB_ST,TAB_UT,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
+    <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
   </ForgeProperties>
   <ForgeProperties type="0x7ea1" id="Ring of Wrath">
     <CanDismantle />
@@ -12547,7 +12676,7 @@
     <ForgefireCost>100</ForgefireCost>
     <ForgefireDismantle>0</ForgefireDismantle>
     <ForgeTab>0</ForgeTab>
-    <HideItemsWithLabels>TAB_ST,TAB_UT,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
+    <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
   </ForgeProperties>
   <ForgeProperties type="0x7ea0" id="Mayhem Medallion">
     <CanDismantle />
@@ -12559,7 +12688,7 @@
     <ForgefireCost>100</ForgefireCost>
     <ForgefireDismantle>0</ForgefireDismantle>
     <ForgeTab>0</ForgeTab>
-    <HideItemsWithLabels>TAB_ST,TAB_UT,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
+    <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
   </ForgeProperties>
   <ForgeProperties type="0x914" id="Useless Katana">
     <CanDismantle />
@@ -22857,5 +22986,73 @@
     <ForgefireDismantle>0</ForgefireDismantle>
     <ForgeTab>0</ForgeTab>
     <HideItemsWithLabels>TAB_ST,TIERED</HideItemsWithLabels>
+  </ForgeProperties>
+  <ForgeProperties type="0x8eec" id="Wormface">
+    <CanDismantle />
+    <CanCraft />
+    <Description>Requires 2 items [sprite='CollectionIcon' index=11]</Description>
+    <DismantleRequirements common="0" rare="40" legendary="15" mythical="0" />
+    <CraftRequirements common="0" rare="160" legendary="60" mythical="0" />
+    <ForgefireCost>900</ForgefireCost>
+    <ForgefireDismantle>0</ForgefireDismantle>
+    <BlueprintRequired />
+    <ForgeTab>0</ForgeTab>
+    <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
+    <RequireDismantleWithLabel amount="2">ORG_FUNGAL</RequireDismantleWithLabel>
+  </ForgeProperties>
+  <ForgeProperties type="0x8eed" id="Wormtooth Saw">
+    <CanDismantle />
+    <CanCraft />
+    <Description>Requires 2 items [sprite='CollectionIcon' index=11]</Description>
+    <DismantleRequirements common="0" rare="40" legendary="15" mythical="0" />
+    <CraftRequirements common="0" rare="160" legendary="60" mythical="0" />
+    <ForgefireCost>900</ForgefireCost>
+    <ForgefireDismantle>0</ForgefireDismantle>
+    <BlueprintRequired />
+    <ForgeTab>0</ForgeTab>
+    <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
+    <RequireDismantleWithLabel amount="2">ORG_FUNGAL</RequireDismantleWithLabel>
+  </ForgeProperties>
+  <ForgeProperties type="0x8ef7" id="Wormface Blueprint">
+    <CanDismantle />
+    <Description />
+    <DismantleRequirements common="0" rare="0" legendary="0" mythical="0" />
+    <CraftRequirements common="0" rare="0" legendary="0" mythical="0" />
+    <ForgefireCost>0</ForgefireCost>
+    <ForgefireDismantle>-120</ForgefireDismantle>
+    <Ingredient />
+  </ForgeProperties>
+  <ForgeProperties type="0x8ef8" id="Wormtooth Saw Blueprint">
+    <CanDismantle />
+    <Description />
+    <DismantleRequirements common="0" rare="0" legendary="0" mythical="0" />
+    <CraftRequirements common="0" rare="0" legendary="0" mythical="0" />
+    <ForgefireCost>0</ForgefireCost>
+    <ForgefireDismantle>-120</ForgefireDismantle>
+    <Ingredient />
+  </ForgeProperties>
+  <ForgeProperties type="0x8f10" id="Mimic Crystal">
+    <CanDismantle />
+    <CanCraft />
+    <BlueprintRequired />
+    <Description>Requires 1 Echoes Prism, 1 Prism of Dancing Swords, and 1 Prism of Dire Instability</Description>
+    <DismantleRequirements common="0" rare="40" legendary="15" mythical="0" />
+    <CraftRequirements common="0" rare="0" legendary="0" mythical="0" />
+    <RequiredItem quantity="1">0x04b6</RequiredItem>
+    <RequiredItem quantity="1">0x912</RequiredItem>
+    <RequiredItem quantity="1">0x0d42</RequiredItem>
+    <ForgefireCost>700</ForgefireCost>
+    <ForgefireDismantle>0</ForgefireDismantle>
+    <ForgeTab>0</ForgeTab>
+    <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
+  </ForgeProperties>
+  <ForgeProperties type="0x8f11" id="Mimic Crystal Blueprint">
+    <CanDismantle />
+    <Description />
+    <DismantleRequirements common="0" rare="0" legendary="0" mythical="0" />
+    <CraftRequirements common="0" rare="0" legendary="0" mythical="0" />
+    <ForgefireCost>0</ForgefireCost>
+    <ForgefireDismantle>-120</ForgefireDismantle>
+    <Ingredient />
   </ForgeProperties>
 </Objects>

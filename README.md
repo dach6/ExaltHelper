@@ -2,13 +2,13 @@
 
 **Version 1.1.3**
 
-Launcher game version: **7.2.0.1.0**.
+Launcher game version: **7.3.0.0.0**.
 
 The bundled game data and item atlases were extracted together from the installed
-7.2.0.1.0 client. [The asset manifest](assets/game-assets.json) records the source
+7.3.0.0.0 client. [The asset manifest](assets/game-assets.json) records the source
 fingerprints, packaged checksums, catalog counts and representative release changes.
 
-Version 1.1.3 adds dungeon visit navigation to the expanded combat tracker and history for game 7.2.0.1.0. It retains the updated launcher handshake and bundled data, including the corrected Ocean Trench Key definition. Restart ExaltHelper after updating.
+Updated launcher handshake, bundled game data, sprite atlases, modifiers, enchantments, forge properties, and dungeon difficulty/mission mappings for game 7.3.0.0.0, building on Version 1.1.3's combat tracker and dungeon visit navigation. Restart ExaltHelper after updating.
 
 ExaltHelper is a Windows companion for Realm of the Mad God Exalt. It combines an integrated combat HUD, launcher and account tools, and configurable gameplay utilities in one application.
 

@@ -600,6 +600,7 @@
 809;106,hemomancerObjects8x8;;Hemomancer Floor 66
 810;107,hemomancerObjects8x8;;Hemomancer Floor 67
 811;119,hemomancerObjects8x8;;Hemomancer Floor 68
+812;240,abyssOfDemonsObjects8x8;;Video Editor Floor
 1305;28,lofiEnvironment;;SpiderDirt Unwalkable
 1306;2,lofiEnvironment2;;Spider Dirt Hole Unwalkable
 1307;10,secludedThicketObjects8x8;;Jungle Temple Floor TL
@@ -5356,6 +5357,18 @@
 16463;21,deadwaterDocksObjects8x8;;Realm Fishing Plank
 16469;14,UGCSetpieceObjects8x8,14,UGCSetpieceObjects8x8,15,UGCSetpieceObjects8x8,20,UGCSetpieceObjects8x8;;Realm Fishing Water Shallow
 16470;18,UGCSetpieceObjects8x8,18,UGCSetpieceObjects8x8,19,UGCSetpieceObjects8x8,22,UGCSetpieceObjects8x8;;Realm Fishing Water Carp Emperor
+16770;96,fungalCavernObjects8x8,96,fungalCavernObjects8x8,97,fungalCavernObjects8x8,98,fungalCavernObjects8x8;;PrC Moss
+16771;92,fungalCavernObjects8x8,92,fungalCavernObjects8x8,93,fungalCavernObjects8x8,94,fungalCavernObjects8x8,95,fungalCavernObjects8x8;;PrC Light Moss
+16772;99,fungalCavernObjects8x8,99,fungalCavernObjects8x8,100,fungalCavernObjects8x8,101,fungalCavernObjects8x8,102,fungalCavernObjects8x8;;PrC Dark Moss
+16773;103,fungalCavernObjects8x8;;PrC Dirt Hallway
+16774;103,fungalCavernObjects8x8,103,fungalCavernObjects8x8,103,fungalCavernObjects8x8,103,fungalCavernObjects8x8,96,fungalCavernObjects8x8,97,fungalCavernObjects8x8,98,fungalCavernObjects8x8;;PrC Dirt Grass
+16775;121,fungalCavernObjects8x8;;PrC Cave Water
+16776;103,fungalCavernObjects8x8;;PrC Dirt
+16777;103,fungalCavernObjects8x8;;PrC Dirt Hallway Middle
+16778;122,fungalCavernObjects8x8;100,100;PrC Primordial Soup
+16779;122,fungalCavernObjects8x8;;PrC Primordial Soup Blocked
+16780;99,fungalCavernObjects8x8,99,fungalCavernObjects8x8,100,fungalCavernObjects8x8,101,fungalCavernObjects8x8,102,fungalCavernObjects8x8;;PrC Dark Moss Blocked
+16781;103,fungalCavernObjects8x8;;PrC Dirt Blocked
 17154;1266,specPenObjects8x8,1267,specPenObjects8x8,1268,specPenObjects8x8,1269,specPenObjects8x8;30,30;SpecPen Ectoplasm Hor
 17155;1266,specPenObjects8x8,1267,specPenObjects8x8,1268,specPenObjects8x8,1269,specPenObjects8x8;30,30;SpecPen Ectoplasm Ver
 17156;1668,specPenObjects8x8;;SpecPen Torture Padded Tile Sm Light
@@ -7924,6 +7937,94 @@
 33654;1020,memoriesObjects8x8;;Defiant Memory Pit
 33655;220,lofiEnvironment3;;NoBlend Black
 33656;220,lofiEnvironment3;;NoBlend Black Outer
+33657;1243,nexusObjects8x8;;Nexus BG
+33658;1243,nexusObjects8x8;;Nexus BG Walkable
+33659;1244,nexusObjects8x8;;Nexus Dirt
+33660;1245,nexusObjects8x8;;Nexus Grass
+33661;1246,nexusObjects8x8;;Nexus Stone
+33662;1247,nexusObjects8x8;;Nexus Planks
+33663;1248,nexusObjects8x8;;Nexus Board Left
+33664;1249,nexusObjects8x8;;Nexus Board Horz
+33665;1250,nexusObjects8x8;;Nexus Board Right
+33666;1251,nexusObjects8x8;;Nexus Board Bottom
+33667;1252,nexusObjects8x8;;Nexus Board Vert
+33668;1253,nexusObjects8x8;;Nexus Board Top
+33669;1254,nexusObjects8x8;;Nexus Water
+33670;1255,nexusObjects8x8;;Nexus Water T
+33671;1256,nexusObjects8x8;;Nexus Water R
+33672;1257,nexusObjects8x8;;Nexus Water B
+33673;1258,nexusObjects8x8;;Nexus Water L
+33674;1259,nexusObjects8x8;;Nexus Water IBR
+33675;1260,nexusObjects8x8;;Nexus Water IBL
+33676;1261,nexusObjects8x8;;Nexus Water ITR
+33677;1262,nexusObjects8x8;;Nexus Water ITL
+33678;1263,nexusObjects8x8;;Nexus Water TL
+33679;1264,nexusObjects8x8;;Nexus Water TR
+33680;1265,nexusObjects8x8;;Nexus Water BR
+33681;1266,nexusObjects8x8;;Nexus Water BL
+33682;1267,nexusObjects8x8;;Nexus Rug TL
+33683;1268,nexusObjects8x8;;Nexus Rug TR
+33684;1269,nexusObjects8x8;;Nexus Rug BR
+33685;1270,nexusObjects8x8;;Nexus Rug BL
+33686;1271,nexusObjects8x8;;Nexus Rug T
+33687;1272,nexusObjects8x8;;Nexus Rug R
+33688;1273,nexusObjects8x8;;Nexus Rug B
+33689;1274,nexusObjects8x8;;Nexus Rug L
+33690;1275,nexusObjects8x8;;Nexus Rug IBR
+33691;1276,nexusObjects8x8;;Nexus Rug IBL
+33692;1277,nexusObjects8x8;;Nexus Rug ITL
+33693;1278,nexusObjects8x8;;Nexus Rug ITR
+33694;1279,nexusObjects8x8;;Nexus Rug
+33695;1280,nexusObjects8x8;;Nexus Rug Art 1
+33696;1281,nexusObjects8x8;;Nexus Rug Art 2
+33697;1282,nexusObjects8x8;;Nexus Rug Art 3
+33698;1283,nexusObjects8x8;;Nexus Rug Art 4
+33699;1284,nexusObjects8x8;;Nexus Rug Art 5
+33700;1285,nexusObjects8x8;;Nexus Rug Art 6
+33701;1286,nexusObjects8x8;;Nexus Rug Art 7
+33702;1287,nexusObjects8x8;;Nexus Rug Art 8
+33703;1288,nexusObjects8x8;;Nexus Rug Art 9
+33704;1289,nexusObjects8x8;;Nexus Rug Art 10
+33705;1290,nexusObjects8x8;;Nexus Rug Art 11
+33706;1291,nexusObjects8x8;;Nexus White
+33707;1292,nexusObjects8x8;;Nexus White Left
+33708;1293,nexusObjects8x8;;Nexus White Right
+33709;1294,nexusObjects8x8;;Nexus Grey
+33710;1295,nexusObjects8x8;;Nexus Grey TL
+33711;1296,nexusObjects8x8;;Nexus Grey TR
+33712;1297,nexusObjects8x8;;Nexus Grey BR
+33713;1298,nexusObjects8x8;;Nexus Grey BL
+33714;1299,nexusObjects8x8;;Nexus White TL
+33715;1300,nexusObjects8x8;;Nexus White TR
+33716;1301,nexusObjects8x8;;Nexus White BR
+33717;1302,nexusObjects8x8;;Nexus White BL
+33718;1303,nexusObjects8x8;;Nexus Wood Alt
+33719;1304,nexusObjects8x8;;Nexus GRug
+33720;1305,nexusObjects8x8;;Nexus GRug TL
+33721;1306,nexusObjects8x8;;Nexus GRug TR
+33722;1307,nexusObjects8x8;;Nexus GRug BR
+33723;1308,nexusObjects8x8;;Nexus GRug BL
+33724;1309,nexusObjects8x8;;Nexus GRug T
+33725;1310,nexusObjects8x8;;Nexus GRug R
+33726;1311,nexusObjects8x8;;Nexus GRug B
+33727;1312,nexusObjects8x8;;Nexus GRug L
+33728;1313,nexusObjects8x8;;Nexus GRug IBL
+33729;1314,nexusObjects8x8;;Nexus GRug ITL
+33730;1315,nexusObjects8x8;;Nexus GRug ITR
+33731;1316,nexusObjects8x8;;Nexus GRug IBR
+33732;1317,nexusObjects8x8;;Nexus Dark Water
+33733;1318,nexusObjects8x8;;Nexus Dark Water TL
+33734;1319,nexusObjects8x8;;Nexus Dark Water TR
+33735;1320,nexusObjects8x8;;Nexus Dark Water BR
+33736;1321,nexusObjects8x8;;Nexus Dark Water BL
+33737;1322,nexusObjects8x8;;Nexus Dark Water ITL
+33738;1323,nexusObjects8x8;;Nexus Dark Water ITR
+33739;1324,nexusObjects8x8;;Nexus Dark Water IBR
+33740;1325,nexusObjects8x8;;Nexus Dark Water IBL
+33741;1347,sorcEncountersObjects8x8;60,60;Jotunn Frost
+33742;1344,sorcEncountersObjects8x8,1345,sorcEncountersObjects8x8,1346,sorcEncountersObjects8x8;;Jotunn Rock
+33743;1348,nexusObjects8x8;;Nexus Black
+33752;1344,nexusObjects8x8;;Nexus Oryxmas Rug
 35203;268,epicHiveObjects8x8;;EH UnderBossPartialFloor Venom
 35204;235,epicHiveObjects8x8;70,70;EH Plague Venom
 35205;235,epicHiveObjects8x8;;EH UnderPartialFloor Plague Venom

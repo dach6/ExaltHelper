@@ -35,8 +35,8 @@ using System.Xml.Linq;
 public sealed class GameAssetBundleRegression : MarshalByRefObject
 {
     const BindingFlags F = BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Static | BindingFlags.Instance;
-    const string ExpectedVersion = "7.2.0.1.0";
-    const string PreviousObjectsSha256 = "FC9151DEEB7FBF1B3EF9788833C8296E1C16C2D5664A9394421914C8E79570CD";
+    const string ExpectedVersion = "7.3.0.0.0";
+    const string PreviousObjectsSha256 = "87833A6B1CE541971E5EA5127AB8CDC4F17908E01493BFB89B6AFF6F96BD78AC";
     const string NativeHookSha256 = "AE58C5FEBD1A773A3DE0BC3A4F6908298A08B94453D937E70C1AF5252854F750";
     static Assembly app;
     static string bundleRoot;
@@ -100,7 +100,7 @@ public sealed class GameAssetBundleRegression : MarshalByRefObject
         {
             string relative = Text(versionSource, "relativePath", Text(versionSource, "fileName")); byte[] actual = new byte[marker.Length];
             using (var stream = File.OpenRead(Inside(sourceDirectory, relative))) { stream.Position = offset; Check(stream.Read(actual, 0, actual.Length) == actual.Length, "Version marker is readable at its recorded offset"); }
-            Check(actual.SequenceEqual(marker), "Original game metadata contains 7.2.0.1.0 at the recorded offset");
+            Check(actual.SequenceEqual(marker), "Original game metadata contains " + ExpectedVersion + " at the recorded offset");
         }
         else report.Add("LIMIT Original source files were not supplied; their provenance is recorded, while packaged asset fingerprints are independently verified below.");
     }
@@ -158,9 +158,9 @@ public sealed class GameAssetBundleRegression : MarshalByRefObject
         var itemIds = new HashSet<int>(); var runtimeDefinitions = new Dictionary<ushort, XElement>();
         objects = ReadDefinitions("ExaltHelper_Data/Objects.xml", "Object", itemIds, runtimeDefinitions);
         var grounds = ReadDefinitions("ExaltHelper_Data/GroundTypes.xml", "Ground", null); var counts = Map(manifest["counts"]);
-        Check(objects.Count == Number(counts, "objects") && objects.Count > 10000, "Unique source object count matches the 7.2 manifest");
-        Check(itemIds.Count == Number(counts, "items") && itemIds.Count > 1000, "Unique source equipment/item count matches the 7.2 manifest");
-        Check(grounds.Count == Number(counts, "grounds") && grounds.Count > 100, "Unique source ground count matches the 7.2 manifest");
+        Check(objects.Count == Number(counts, "objects") && objects.Count > 10000, "Unique source object count matches the 7.3 manifest");
+        Check(itemIds.Count == Number(counts, "items") && itemIds.Count > 1000, "Unique source equipment/item count matches the 7.3 manifest");
+        Check(grounds.Count == Number(counts, "grounds") && grounds.Count > 100, "Unique source ground count matches the 7.3 manifest");
         Check(itemIds.All(id => id >= 0 && id <= ushort.MaxValue), "All source equipment/item IDs fit the protocol uint16 range");
         Check(grounds.Keys.All(id => id >= 0 && id <= ushort.MaxValue), "All source ground IDs fit the protocol uint16 range");
         if (counts.ContainsKey("runtimeObjects")) Check(runtimeDefinitions.Count == Number(counts, "runtimeObjects"), "Runtime object count accounts for documented source aliases");
@@ -208,8 +208,8 @@ public sealed class GameAssetBundleRegression : MarshalByRefObject
         foreach (var sentinel in sentinels)
         {
             int id = (int)Number(sentinel, "id"); var expected = Map(sentinel["after"]); XElement definition;
-            Check(objects.TryGetValue(id, out definition), "7.2 sentinel object is present: " + id);
-            Check((string)definition.Attribute("id") == Text(expected, "objectName"), "7.2 sentinel XML name matches: " + id + " " + Text(expected, "objectName"));
+            Check(objects.TryGetValue(id, out definition), "7.3 sentinel object is present: " + id);
+            Check((string)definition.Attribute("id") == Text(expected, "objectName"), "7.3 sentinel XML name matches: " + id + " " + Text(expected, "objectName"));
             if (expected.ContainsKey("dungeonDifficulty"))
                 Check((string)definition.Element("DungeonDifficulty") == Text(expected, "dungeonDifficulty"), "Updated key has the source dungeon difficulty: " + id);
             if (expected.ContainsKey("tooltipEffects"))
@@ -224,19 +224,19 @@ public sealed class GameAssetBundleRegression : MarshalByRefObject
                 Check(before.Keys.Any(key => expected.ContainsKey(key) && json.Serialize(before[key]) != json.Serialize(expected[key])), "Changed sentinel records a concrete before/after difference: " + id);
             }
             var meta = Call(T("ItemSpriteManager"), "GetItemMetadata", id);
-            Check((int)Get(meta, "ItemId") == id && !((string)Get(meta, "Name")).StartsWith("Item #", StringComparison.Ordinal), "7.2 sentinel metadata is embedded and named: " + id);
-            if (expected.ContainsKey("displayName")) Check((string)Get(meta, "Name") == Text(expected, "displayName"), "7.2 sentinel display name matches: " + id);
-            if (expected.ContainsKey("slotType")) Check((int)Get(meta, "SlotType") == Number(expected, "slotType") && Id((string)definition.Element("SlotType")) == Number(expected, "slotType"), "7.2 sentinel slot agrees across XML and embedded metadata: " + id);
-            if (expected.ContainsKey("labels")) Check(ArrayValue(expected, "labels").Cast<string>().All(label => ((string[])Get(meta, "Labels")).Contains(label)), "7.2 sentinel labels survive the embedded catalog: " + id);
+            Check((int)Get(meta, "ItemId") == id && !((string)Get(meta, "Name")).StartsWith("Item #", StringComparison.Ordinal), "7.3 sentinel metadata is embedded and named: " + id);
+            if (expected.ContainsKey("displayName")) Check((string)Get(meta, "Name") == Text(expected, "displayName"), "7.3 sentinel display name matches: " + id);
+            if (expected.ContainsKey("slotType")) Check((int)Get(meta, "SlotType") == Number(expected, "slotType") && Id((string)definition.Element("SlotType")) == Number(expected, "slotType"), "7.3 sentinel slot agrees across XML and embedded metadata: " + id);
+            if (expected.ContainsKey("labels")) Check(ArrayValue(expected, "labels").Cast<string>().All(label => ((string[])Get(meta, "Labels")).Contains(label)), "7.3 sentinel labels survive the embedded catalog: " + id);
             if (expected.ContainsKey("projectiles"))
             {
                 var bullets = ((IEnumerable)Get(meta, "Projectiles")).Cast<object>().ToArray(); var expectedBullets = ArrayValue(expected, "projectiles").Select(Map).ToArray();
-                Check(bullets.Length == expectedBullets.Length, "7.2 sentinel projectile count matches: " + id);
+                Check(bullets.Length == expectedBullets.Length, "7.3 sentinel projectile count matches: " + id);
                 foreach (var bullet in expectedBullets)
                 {
                     int bulletId = (int)Number(bullet, "id"); object actual = bullets.Single(value => (int)Get(value, "Id") == bulletId);
-                    Check((int)Get(actual, "MinDamage") == Number(bullet, "minDamage") && (int)Get(actual, "MaxDamage") == Number(bullet, "maxDamage"), "7.2 sentinel projectile damage matches: " + id + "/" + bulletId);
-                    if (bullet.ContainsKey("rateOfFire")) Close(Convert.ToDouble(Get(actual, "RateOfFire")), Convert.ToDouble(bullet["rateOfFire"], CultureInfo.InvariantCulture), "7.2 sentinel projectile rate matches: " + id + "/" + bulletId);
+                    Check((int)Get(actual, "MinDamage") == Number(bullet, "minDamage") && (int)Get(actual, "MaxDamage") == Number(bullet, "maxDamage"), "7.3 sentinel projectile damage matches: " + id + "/" + bulletId);
+                    if (bullet.ContainsKey("rateOfFire")) Close(Convert.ToDouble(Get(actual, "RateOfFire")), Convert.ToDouble(bullet["rateOfFire"], CultureInfo.InvariantCulture), "7.3 sentinel projectile rate matches: " + id + "/" + bulletId);
                 }
             }
             if (Convert.ToBoolean(Value(expected, "sprite", false), CultureInfo.InvariantCulture)) { Sprite(meta, expected, output); spriteCount++; }
@@ -253,7 +253,7 @@ public sealed class GameAssetBundleRegression : MarshalByRefObject
     }
     static void Versions(string output)
     {
-        Check(File.ReadAllText(Inside(bundleRoot, "ExaltHelper_Data/version.txt")).Trim() == ExpectedVersion, "Packaged launcher version is 7.2.0.1.0");
+        Check(File.ReadAllText(Inside(bundleRoot, "ExaltHelper_Data/version.txt")).Trim() == ExpectedVersion, "Packaged launcher version is " + ExpectedVersion);
         Check((string)Get(T("Program"), "GameVersion") == ExpectedVersion, "Runtime launcher reads the packaged game version");
         string previous = Environment.CurrentDirectory, empty = Path.Combine(output, "missing-version-fixture"); Directory.CreateDirectory(empty);
         var cached = T("Program").GetField("_gameVersion", F);
@@ -266,7 +266,7 @@ public sealed class GameAssetBundleRegression : MarshalByRefObject
         try
         {
             var manifest = Map(json.DeserializeObject(File.ReadAllText(manifestPath)));
-            Check(Number(manifest, "schemaVersion") == 1 && Text(manifest, "gameVersion") == ExpectedVersion, "Bundle manifest identifies the supported 7.2.0.1.0 schema");
+            Check(Number(manifest, "schemaVersion") == 1 && Text(manifest, "gameVersion") == ExpectedVersion, "Bundle manifest identifies the supported " + ExpectedVersion + " schema");
             SourceEvidence(manifest, sourceDirectory); Files(manifest); Versions(output);
             Dictionary<int, XElement> objects; DefinitionCounts(manifest, out objects); Sentinels(manifest, objects, output);
             Console.WriteLine("PASS: " + checks + " game-asset bundle assertions.");

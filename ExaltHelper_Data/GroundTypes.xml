@@ -16434,6 +16434,201 @@
     <BlendPriority>3</BlendPriority>
     <NoWalk />
   </Ground>
+  <Ground type="0x4182" id="PrC Moss">
+    <Texture>
+      <File>fungalCavernObjects8x8</File>
+      <Index>96</Index>
+    </Texture>
+    <RandomTexture>
+      <Texture>
+        <File>fungalCavernObjects8x8</File>
+        <Index>96</Index>
+      </Texture>
+      <Texture>
+        <File>fungalCavernObjects8x8</File>
+        <Index>97</Index>
+      </Texture>
+      <Texture>
+        <File>fungalCavernObjects8x8</File>
+        <Index>98</Index>
+      </Texture>
+    </RandomTexture>
+    <RandomOffset />
+    <BlendPriority>5</BlendPriority>
+  </Ground>
+  <Ground type="0x4183" id="PrC Light Moss">
+    <Texture>
+      <File>fungalCavernObjects8x8</File>
+      <Index>92</Index>
+    </Texture>
+    <RandomTexture>
+      <Texture>
+        <File>fungalCavernObjects8x8</File>
+        <Index>92</Index>
+      </Texture>
+      <Texture>
+        <File>fungalCavernObjects8x8</File>
+        <Index>93</Index>
+      </Texture>
+      <Texture>
+        <File>fungalCavernObjects8x8</File>
+        <Index>94</Index>
+      </Texture>
+      <Texture>
+        <File>fungalCavernObjects8x8</File>
+        <Index>95</Index>
+      </Texture>
+    </RandomTexture>
+    <RandomOffset />
+    <BlendPriority>6</BlendPriority>
+  </Ground>
+  <Ground type="0x4184" id="PrC Dark Moss">
+    <Texture>
+      <File>fungalCavernObjects8x8</File>
+      <Index>99</Index>
+    </Texture>
+    <RandomTexture>
+      <Texture>
+        <File>fungalCavernObjects8x8</File>
+        <Index>99</Index>
+      </Texture>
+      <Texture>
+        <File>fungalCavernObjects8x8</File>
+        <Index>100</Index>
+      </Texture>
+      <Texture>
+        <File>fungalCavernObjects8x8</File>
+        <Index>101</Index>
+      </Texture>
+      <Texture>
+        <File>fungalCavernObjects8x8</File>
+        <Index>102</Index>
+      </Texture>
+    </RandomTexture>
+    <RandomOffset />
+    <BlendPriority>7</BlendPriority>
+  </Ground>
+  <Ground type="0x4188" id="PrC Dirt">
+    <Texture>
+      <File>fungalCavernObjects8x8</File>
+      <Index>103</Index>
+    </Texture>
+  </Ground>
+  <Ground type="0x4185" id="PrC Dirt Hallway">
+    <Texture>
+      <File>fungalCavernObjects8x8</File>
+      <Index>103</Index>
+    </Texture>
+  </Ground>
+  <Ground type="0x4189" id="PrC Dirt Hallway Middle">
+    <Texture>
+      <File>fungalCavernObjects8x8</File>
+      <Index>103</Index>
+    </Texture>
+  </Ground>
+  <Ground type="0x4186" id="PrC Dirt Grass">
+    <Texture>
+      <File>fungalCavernObjects8x8</File>
+      <Index>103</Index>
+    </Texture>
+    <RandomTexture>
+      <Texture>
+        <File>fungalCavernObjects8x8</File>
+        <Index>103</Index>
+      </Texture>
+      <Texture>
+        <File>fungalCavernObjects8x8</File>
+        <Index>103</Index>
+      </Texture>
+      <Texture>
+        <File>fungalCavernObjects8x8</File>
+        <Index>103</Index>
+      </Texture>
+      <Texture>
+        <File>fungalCavernObjects8x8</File>
+        <Index>96</Index>
+      </Texture>
+      <Texture>
+        <File>fungalCavernObjects8x8</File>
+        <Index>97</Index>
+      </Texture>
+      <Texture>
+        <File>fungalCavernObjects8x8</File>
+        <Index>98</Index>
+      </Texture>
+    </RandomTexture>
+    <RandomOffset />
+  </Ground>
+  <Ground type="0x4187" id="PrC Cave Water">
+    <Texture>
+      <File>fungalCavernObjects8x8</File>
+      <Index>121</Index>
+    </Texture>
+    <Animate dx=".33" dy="0">Flow</Animate>
+    <Sink />
+    <Speed>.8</Speed>
+    <BlendPriority>1</BlendPriority>
+  </Ground>
+  <Ground type="0x418a" id="PrC Primordial Soup">
+    <DisplayId>Primordial Soup</DisplayId>
+    <Texture>
+      <File>fungalCavernObjects8x8</File>
+      <Index>122</Index>
+    </Texture>
+    <MinDamage>100</MinDamage>
+    <MaxDamage>100</MaxDamage>
+    <Animate dx=".33" dy=".33">Wave</Animate>
+    <Sink />
+    <Speed>.666</Speed>
+    <ConditionEffect duration="1">Sick</ConditionEffect>
+    <ConditionEffect duration="1">Silenced</ConditionEffect>
+    <PersistentOnTile />
+    <BlendPriority>0</BlendPriority>
+  </Ground>
+  <Ground type="0x418b" id="PrC Primordial Soup Blocked">
+    <DisplayId>Primordial Soup</DisplayId>
+    <Texture>
+      <File>fungalCavernObjects8x8</File>
+      <Index>122</Index>
+    </Texture>
+    <Animate dx=".33" dy=".33">Wave</Animate>
+    <NoWalk />
+    <BlendPriority>0</BlendPriority>
+  </Ground>
+  <Ground type="0x418c" id="PrC Dark Moss Blocked">
+    <Texture>
+      <File>fungalCavernObjects8x8</File>
+      <Index>99</Index>
+    </Texture>
+    <RandomTexture>
+      <Texture>
+        <File>fungalCavernObjects8x8</File>
+        <Index>99</Index>
+      </Texture>
+      <Texture>
+        <File>fungalCavernObjects8x8</File>
+        <Index>100</Index>
+      </Texture>
+      <Texture>
+        <File>fungalCavernObjects8x8</File>
+        <Index>101</Index>
+      </Texture>
+      <Texture>
+        <File>fungalCavernObjects8x8</File>
+        <Index>102</Index>
+      </Texture>
+    </RandomTexture>
+    <RandomOffset />
+    <NoWalk />
+    <BlendPriority>7</BlendPriority>
+  </Ground>
+  <Ground type="0x418d" id="PrC Dirt Blocked">
+    <Texture>
+      <File>fungalCavernObjects8x8</File>
+      <Index>103</Index>
+    </Texture>
+    <NoWalk />
+  </Ground>
   <Ground type="0xD600" id="NB Gr">
     <DisplayId>New Bazaar Grass</DisplayId>
     <RandomTexture>
@@ -24733,6 +24928,761 @@
       <File>hemomancerObjects8x8</File>
       <Index>119</Index>
     </Texture>
+  </Ground>
+  <Ground type="0x32C" id="Video Editor Floor">
+    <Texture>
+      <File>abyssOfDemonsObjects8x8</File>
+      <Index>240</Index>
+    </Texture>
+  </Ground>
+  <Ground id="Jotunn Frost" type="0x83cd">
+    <DisplayId>Ancient Frost</DisplayId>
+    <MinDamage>60</MinDamage>
+    <MaxDamage>60</MaxDamage>
+    <Texture>
+      <File>sorcEncountersObjects8x8</File>
+      <Index>1347</Index>
+    </Texture>
+    <BlendPriority>14</BlendPriority>
+    <Sink />
+    <Speed>0.8</Speed>
+  </Ground>
+  <Ground id="Jotunn Rock" type="0x83ce">
+    <RandomTexture>
+      <Texture>
+        <File>sorcEncountersObjects8x8</File>
+        <Index>1344</Index>
+      </Texture>
+      <Texture>
+        <File>sorcEncountersObjects8x8</File>
+        <Index>1345</Index>
+      </Texture>
+      <Texture>
+        <File>sorcEncountersObjects8x8</File>
+        <Index>1346</Index>
+      </Texture>
+    </RandomTexture>
+    <BlendPriority>13</BlendPriority>
+  </Ground>
+  <Ground id="Nexus Black" type="0x83cf">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1348</Index>
+    </Texture>
+    <NoBlend />
+    <NoWalk />
+  </Ground>
+  <Ground id="Nexus BG" type="0x8379">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1243</Index>
+    </Texture>
+    <BlendPriority>9</BlendPriority>
+    <NoWalk />
+  </Ground>
+  <Ground id="Nexus BG Walkable" type="0x837a">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1243</Index>
+    </Texture>
+    <BlendPriority>9</BlendPriority>
+  </Ground>
+  <Ground id="Nexus Dirt" type="0x837b">
+    <SameTypeEdgeMode />
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1244</Index>
+    </Texture>
+    <Edge>
+      <Texture>
+        <File>nexusObjects8x8</File>
+        <Index>1327</Index>
+      </Texture>
+    </Edge>
+    <InnerCorner>
+      <Texture>
+        <File>nexusObjects8x8</File>
+        <Index>1326</Index>
+      </Texture>
+    </InnerCorner>
+    <Corner>
+      <Texture>
+        <File>nexusObjects8x8</File>
+        <Index>1328</Index>
+      </Texture>
+    </Corner>
+    <BlendPriority>10</BlendPriority>
+  </Ground>
+  <Ground id="Nexus Grass" type="0x837c">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1245</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+  </Ground>
+  <Ground id="Nexus Stone" type="0x837d">
+    <SameTypeEdgeMode />
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1246</Index>
+    </Texture>
+    <Edge>
+      <Texture>
+        <File>nexusObjects8x8</File>
+        <Index>1341</Index>
+      </Texture>
+    </Edge>
+    <InnerCorner>
+      <Texture>
+        <File>nexusObjects8x8</File>
+        <Index>1342</Index>
+      </Texture>
+    </InnerCorner>
+    <Corner>
+      <Texture>
+        <File>nexusObjects8x8</File>
+        <Index>1343</Index>
+      </Texture>
+    </Corner>
+    <BlendPriority>10</BlendPriority>
+  </Ground>
+  <Ground id="Nexus Planks" type="0x837e">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1247</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+  </Ground>
+  <Ground id="Nexus Board Left" type="0x837f">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1248</Index>
+    </Texture>
+    <NoBlend />
+  </Ground>
+  <Ground id="Nexus Board Horz" type="0x8380">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1249</Index>
+    </Texture>
+    <NoBlend />
+  </Ground>
+  <Ground id="Nexus Board Right" type="0x8381">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1250</Index>
+    </Texture>
+    <NoBlend />
+  </Ground>
+  <Ground id="Nexus Board Bottom" type="0x8382">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1251</Index>
+    </Texture>
+    <NoBlend />
+  </Ground>
+  <Ground id="Nexus Board Vert" type="0x8383">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1252</Index>
+    </Texture>
+    <NoBlend />
+  </Ground>
+  <Ground id="Nexus Board Top" type="0x8384">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1253</Index>
+    </Texture>
+    <NoBlend />
+  </Ground>
+  <Ground id="Nexus Water" type="0x8385">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1254</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+    <Sink />
+    <Speed>0.666</Speed>
+  </Ground>
+  <Ground id="Nexus Water T" type="0x8386">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1255</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+    <Sink />
+    <Speed>0.666</Speed>
+  </Ground>
+  <Ground id="Nexus Water R" type="0x8387">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1256</Index>
+    </Texture>
+    <Sink />
+    <BlendPriority>10</BlendPriority>
+  </Ground>
+  <Ground id="Nexus Water B" type="0x8388">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1257</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+    <Sink />
+    <Speed>0.666</Speed>
+  </Ground>
+  <Ground id="Nexus Water L" type="0x8389">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1258</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+    <Sink />
+    <Speed>0.666</Speed>
+  </Ground>
+  <Ground id="Nexus Water IBR" type="0x838a">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1259</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+    <Sink />
+    <Speed>0.666</Speed>
+  </Ground>
+  <Ground id="Nexus Water IBL" type="0x838b">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1260</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+    <Sink />
+    <Speed>0.666</Speed>
+  </Ground>
+  <Ground id="Nexus Water ITR" type="0x838c">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1261</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+    <Sink />
+    <Speed>0.666</Speed>
+  </Ground>
+  <Ground id="Nexus Water ITL" type="0x838d">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1262</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+    <Sink />
+    <Speed>0.666</Speed>
+  </Ground>
+  <Ground id="Nexus Water TL" type="0x838e">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1263</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+    <Sink />
+    <Speed>0.666</Speed>
+  </Ground>
+  <Ground id="Nexus Water TR" type="0x838f">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1264</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+    <Sink />
+    <Speed>0.666</Speed>
+  </Ground>
+  <Ground id="Nexus Water BR" type="0x8390">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1265</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+    <Sink />
+    <Speed>0.666</Speed>
+  </Ground>
+  <Ground id="Nexus Water BL" type="0x8391">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1266</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+    <Sink />
+    <Speed>0.666</Speed>
+  </Ground>
+  <Ground id="Nexus Rug TL" type="0x8392">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1267</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+  </Ground>
+  <Ground id="Nexus Rug TR" type="0x8393">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1268</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+  </Ground>
+  <Ground id="Nexus Rug BR" type="0x8394">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1269</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+  </Ground>
+  <Ground id="Nexus Rug BL" type="0x8395">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1270</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+  </Ground>
+  <Ground id="Nexus Rug T" type="0x8396">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1271</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+  </Ground>
+  <Ground id="Nexus Rug R" type="0x8397">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1272</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+  </Ground>
+  <Ground id="Nexus Rug B" type="0x8398">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1273</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+  </Ground>
+  <Ground id="Nexus Rug L" type="0x8399">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1274</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+  </Ground>
+  <Ground id="Nexus Rug IBR" type="0x839a">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1275</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+  </Ground>
+  <Ground id="Nexus Rug IBL" type="0x839b">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1276</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+  </Ground>
+  <Ground id="Nexus Rug ITL" type="0x839c">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1277</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+  </Ground>
+  <Ground id="Nexus Rug ITR" type="0x839d">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1278</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+  </Ground>
+  <Ground id="Nexus Rug" type="0x839e">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1279</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+  </Ground>
+  <Ground id="Nexus Rug Art 1" type="0x839f">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1280</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+  </Ground>
+  <Ground id="Nexus Rug Art 2" type="0x83a0">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1281</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+  </Ground>
+  <Ground id="Nexus Rug Art 3" type="0x83a1">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1282</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+  </Ground>
+  <Ground id="Nexus Rug Art 4" type="0x83a2">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1283</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+  </Ground>
+  <Ground id="Nexus Rug Art 5" type="0x83a3">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1284</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+  </Ground>
+  <Ground id="Nexus Rug Art 6" type="0x83a4">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1285</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+  </Ground>
+  <Ground id="Nexus Rug Art 7" type="0x83a5">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1286</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+  </Ground>
+  <Ground id="Nexus Rug Art 8" type="0x83a6">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1287</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+  </Ground>
+  <Ground id="Nexus Rug Art 9" type="0x83a7">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1288</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+  </Ground>
+  <Ground id="Nexus Rug Art 10" type="0x83a8">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1289</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+  </Ground>
+  <Ground id="Nexus Rug Art 11" type="0x83a9">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1290</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+  </Ground>
+  <Ground id="Nexus White" type="0x83aa">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1291</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+  </Ground>
+  <Ground id="Nexus White Left" type="0x83ab">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1292</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+  </Ground>
+  <Ground id="Nexus White Right" type="0x83ac">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1293</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+  </Ground>
+  <Ground id="Nexus Grey" type="0x83ad">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1294</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+  </Ground>
+  <Ground id="Nexus Grey TL" type="0x83ae">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1295</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+    <Sink />
+    <Speed>0.666</Speed>
+  </Ground>
+  <Ground id="Nexus Grey TR" type="0x83af">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1296</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+    <Sink />
+    <Speed>0.666</Speed>
+  </Ground>
+  <Ground id="Nexus Grey BR" type="0x83b0">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1297</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+    <Sink />
+    <Speed>0.666</Speed>
+  </Ground>
+  <Ground id="Nexus Grey BL" type="0x83b1">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1298</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+    <Sink />
+    <Speed>0.666</Speed>
+  </Ground>
+  <Ground id="Nexus White TL" type="0x83b2">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1299</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+    <Sink />
+    <Speed>0.666</Speed>
+  </Ground>
+  <Ground id="Nexus White TR" type="0x83b3">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1300</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+    <Sink />
+    <Speed>0.666</Speed>
+  </Ground>
+  <Ground id="Nexus White BR" type="0x83b4">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1301</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+    <Sink />
+    <Speed>0.666</Speed>
+  </Ground>
+  <Ground id="Nexus White BL" type="0x83b5">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1302</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+    <Sink />
+    <Speed>0.666</Speed>
+  </Ground>
+  <Ground id="Nexus Wood Alt" type="0x83b6">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1303</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+  </Ground>
+  <Ground id="Nexus GRug" type="0x83b7">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1304</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+  </Ground>
+  <Ground id="Nexus GRug TL" type="0x83b8">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1305</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+  </Ground>
+  <Ground id="Nexus GRug TR" type="0x83b9">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1306</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+  </Ground>
+  <Ground id="Nexus GRug BR" type="0x83ba">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1307</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+  </Ground>
+  <Ground id="Nexus GRug BL" type="0x83bb">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1308</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+  </Ground>
+  <Ground id="Nexus GRug T" type="0x83bc">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1309</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+  </Ground>
+  <Ground id="Nexus GRug R" type="0x83bd">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1310</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+  </Ground>
+  <Ground id="Nexus GRug B" type="0x83be">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1311</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+  </Ground>
+  <Ground id="Nexus GRug L" type="0x83bf">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1312</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+  </Ground>
+  <Ground id="Nexus GRug IBL" type="0x83c0">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1313</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+  </Ground>
+  <Ground id="Nexus GRug ITL" type="0x83c1">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1314</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+  </Ground>
+  <Ground id="Nexus GRug ITR" type="0x83c2">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1315</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+  </Ground>
+  <Ground id="Nexus GRug IBR" type="0x83c3">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1316</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+  </Ground>
+  <Ground id="Nexus Dark Water" type="0x83c4">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1317</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+    <Sink />
+    <Speed>0.666</Speed>
+  </Ground>
+  <Ground id="Nexus Dark Water TL" type="0x83c5">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1318</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+    <Sink />
+    <Speed>0.666</Speed>
+  </Ground>
+  <Ground id="Nexus Dark Water TR" type="0x83c6">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1319</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+    <Sink />
+    <Speed>0.666</Speed>
+  </Ground>
+  <Ground id="Nexus Dark Water BR" type="0x83c7">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1320</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+    <Sink />
+    <Speed>0.666</Speed>
+  </Ground>
+  <Ground id="Nexus Dark Water BL" type="0x83c8">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1321</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+    <Sink />
+    <Speed>0.666</Speed>
+  </Ground>
+  <Ground id="Nexus Dark Water ITL" type="0x83c9">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1322</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+    <Sink />
+    <Speed>0.666</Speed>
+  </Ground>
+  <Ground id="Nexus Dark Water ITR" type="0x83ca">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1323</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+    <Sink />
+    <Speed>0.666</Speed>
+  </Ground>
+  <Ground id="Nexus Dark Water IBR" type="0x83cb">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1324</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+    <Sink />
+    <Speed>0.666</Speed>
+  </Ground>
+  <Ground id="Nexus Dark Water IBL" type="0x83cc">
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1325</Index>
+    </Texture>
+    <BlendPriority>10</BlendPriority>
+    <Sink />
+    <Speed>0.666</Speed>
+  </Ground>
+  <Ground id="Nexus Oryxmas Rug" type="0x83d8">
+    <SameTypeEdgeMode />
+    <Texture>
+      <File>nexusObjects8x8</File>
+      <Index>1344</Index>
+    </Texture>
+    <Edge>
+      <Texture>
+        <File>nexusObjects8x8</File>
+        <Index>1347</Index>
+      </Texture>
+    </Edge>
+    <InnerCorner>
+      <Texture>
+        <File>nexusObjects8x8</File>
+        <Index>1345</Index>
+      </Texture>
+    </InnerCorner>
+    <Corner>
+      <Texture>
+        <File>nexusObjects8x8</File>
+        <Index>1346</Index>
+      </Texture>
+    </Corner>
+    <NoBlend />
   </Ground>
   <Ground type="0x0fd0" id="Sakura Petals Pile">
     <RandomTexture>
