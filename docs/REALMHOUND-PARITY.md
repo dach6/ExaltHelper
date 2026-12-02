@@ -11,10 +11,10 @@ mode suitable for a second monitor, improved presentation, and the RealmHound
 features below. Its existing combat, equipment, party, ability, loot, Moonlight
 Village, overlay lock, and scrolling behavior must remain functional.
 
-## Game 7.3.0.0.0 compatibility update: 2026-12-01
+## Game 7.3.0.0.0 compatibility update (ExaltHelper 1.1.4): 2026-12-01
 
-The launcher version file (`ExaltHelper_Data/version.txt`) and compiled
-`Program.GameVersion` fallback now target `7.3.0.0.0`. Game data, sprite
+ExaltHelper 1.1.4 updates the launcher version file (`ExaltHelper_Data/version.txt`)
+and compiled `Program.GameVersion` fallback to `7.3.0.0.0`. Game data, sprite
 atlases, sprite coordinates, modifiers, enchantments, and forge properties were
 extracted together from the locally installed official Production client
 (`resources.assets` SHA-256 `7CB6066DD702C88CF557B05308E23F8167436CCE40AC2BE192755C62B8FBC684`).
@@ -35,8 +35,17 @@ enchantments (1,020 entries), and `assets/xml/forgeProperties.xml` expands to
 Mother`. `ID3.list` and `ExaltHelper_Data/version.dll` are retained unchanged; all
 16 IL2CPP exports referenced by `version.dll` remain present in `GameAssembly.dll`.
 
-Authenticated gameplay and the native hook's runtime mappings remain unverified
-for `7.3.0.0.0`.
+The clean Release build (`dotnet build ExaltHelper.csproj -c Release --no-incremental`)
+completed with 0 errors and 49 existing warnings. Thirty-four offline regression
+suites (35 runs) passed on the `1.1.4` binary, including `Test-GameAssetBundle.ps1`
+(197 assertions with `-SourceDirectory`), `Test-PackagedAssets.ps1` (24 assertions
+plus `-NamesOnly`), `Test-CombatTrackerView.ps1` (34), `Test-CombatRunNavigation.ps1`
+(45), `Test-ExpandedCalculator.ps1` (79 across 1,129 ability modes), `Test-CombatPolicy.ps1`
+(118), `Test-Missions.ps1` (133), `Test-AccountWorkspace.ps1` (162), `Test-LethalStrikeReplay.ps1`
+(264), and the HUD/history/repaint/performance suites. `Test-ExpandedDashboard.ps1`
+could not complete in the non-interactive session because `Clipboard.GetDataObject()`
+requires an unlocked interactive clipboard. Authenticated gameplay and the native
+hook's runtime mappings remain unverified for `7.3.0.0.0`.
 
 ## Game 7.2.0.1.0 compatibility update: 2026-11-05
 

@@ -1,6 +1,6 @@
 # ExaltHelper
 
-**Version 1.1.3**
+**Version 1.1.4**
 
 Launcher game version: **7.3.0.0.0**.
 
@@ -8,7 +8,7 @@ The bundled game data and item atlases were extracted together from the installe
 7.3.0.0.0 client. [The asset manifest](assets/game-assets.json) records the source
 fingerprints, packaged checksums, catalog counts and representative release changes.
 
-Updated launcher handshake, bundled game data, sprite atlases, modifiers, enchantments, forge properties, and dungeon difficulty/mission mappings for game 7.3.0.0.0, building on Version 1.1.3's combat tracker and dungeon visit navigation. Restart ExaltHelper after updating.
+Version 1.1.4 updates the launcher handshake and bundled data for game 7.3.0.0.0, building on Version 1.1.3's combat tracker and dungeon visit navigation. Restart ExaltHelper after updating.
 
 ExaltHelper is a Windows companion for Realm of the Mad God Exalt. It combines an integrated combat HUD, launcher and account tools, and configurable gameplay utilities in one application.
 
@@ -34,7 +34,7 @@ ExaltHelper is a Windows companion for Realm of the Mad God Exalt. It combines a
 
 Requirements: Windows, .NET Framework 4.8, and an installed Realm of the Mad God Exalt client.
 
-1. Download `ExaltHelper-1.1.3-Release.zip`.
+1. Download `ExaltHelper-1.1.4-Release.zip`.
 2. Extract the entire ZIP to a writable folder.
 3. Open `ExaltHelper.exe` and accept the administrator prompt.
 4. Select your Exalt launcher in the application and locate it when prompted.

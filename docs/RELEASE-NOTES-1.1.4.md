@@ -1,0 +1,15 @@
+ExaltHelper 1.1.4 updates the launcher and bundled game data for **RotMG Exalt 7.3.0.0.0**, building on the expanded combat tracker and dungeon visit navigation from 1.1.3.
+
+Download **ExaltHelper-1.1.4-Release.zip**, extract the entire ZIP to a writable folder, and run **ExaltHelper.exe**. Restart ExaltHelper after updating. Requires Windows, .NET Framework 4.8, and an installed RotMG Exalt client. Keep the assets, data folders, configuration, and DLLs beside the executable.
+
+- Updates the launcher handshake (`ExaltHelper_Data/version.txt`) and compiled `Program.GameVersion` fallback to `7.3.0.0.0`.
+- Refreshes bundled game catalogs (`Objects.xml`, `GroundTypes.xml`, `ObjectID.list`, `TileID.list`), flatbuffer sprite coordinates (`spritesheetf`), sprite atlases (`mapObjects.png`, `characters.png`), dungeon modifiers (`mods.xml`), enchantments (`enchantments.xml`), and forge properties (`forgeProperties.xml`) from the installed `7.3.0.0.0` client.
+- Covers `37,197` unique objects (`+343` added including `100` new items such as `Wormtooth Saw`, `Tezutsu Hanabi Shiny`, and `Primordial Cavern Key`; `97` changed; `3` removed), `10,499` ground definitions (`+101`), `250` modifiers (`+WORM_INFESTATION`), `1,020` enchantments (`+4`), and `2,150` forge entries (`+16`).
+- Adds `Primordial Cavern` (`8.5`), `Memory of Mimicry` (`8.0`), `Mark of the Primordial Worm`, and `Ancient Worm Mother` to combat difficulty policy and mission target mappings.
+- Retains `ID3.list` and `ExaltHelper_Data/version.dll` unchanged (all 16 referenced IL2CPP exports remain present in `GameAssembly.dll`).
+
+**Source:** ExaltHelper-1.1.4-Source.zip contains this release's source, required build inputs, documentation, and tests. SHA256SUMS.txt provides checksums for both ZIP downloads.
+
+**Validation:** Clean Release build (`dotnet build ExaltHelper.csproj -c Release --no-incremental`) succeeded with `0` errors and `49` existing warnings. Thirty-four offline regression suites (35 runs) passed against the `1.1.4` binary, including `Test-GameAssetBundle.ps1` (`197` assertions against the installed `7.3.0.0.0` game sources), `Test-PackagedAssets.ps1` (`24` assertions plus `-NamesOnly`), `Test-CombatTrackerView.ps1` (`34` assertions), `Test-CombatRunNavigation.ps1` (`45` assertions), `Test-ExpandedCalculator.ps1` (`79` assertions across `1,129` ability modes), `Test-CombatPolicy.ps1` (`118` checks), `Test-Missions.ps1` (`133` checks), `Test-AccountWorkspace.ps1` (`162` checks), `Test-LethalStrikeReplay.ps1` (`264` assertions), and the HUD/history/repaint/performance suites. `Test-ExpandedDashboard.ps1` requires an unlocked interactive clipboard (`Clipboard.GetDataObject()` fails in non-interactive headless sessions). Live authenticated gameplay and the native hook's runtime mappings remain unverified for `7.3.0.0.0`.
+
+See the [HUD guide](https://github.com/dach6/ExaltHelper/blob/v1.1.4/docs/HUD-GUIDE.md) and [source changes](https://github.com/dach6/ExaltHelper/compare/v1.1.3...v1.1.4).
