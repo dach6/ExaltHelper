@@ -28355,6 +28355,7 @@
 42516;;Projectile;;;278,gen3SetObjects;;Critter Cannon
 42517;;Projectile;;;279,gen3SetObjects;;Critter Cannon Plus
 42518;;Projectile;;;138,d3LofiObjEmbed16;;Snowflake Flail Ball Plus
+42893;;GameObject;;;148,fungalCavernObjects16x16;;Memory Dead Alpha Prismimic
 43144;;Container;;;210,lofiObj4;;Material Soulbound Bag
 43363;;Equipment;;;140,oryxHordeObjects8x8;EQUIPMENT,CONSUMABLE,UT;Guill 1 Rune
 43364;;Equipment;;;141,oryxHordeObjects8x8;EQUIPMENT,CONSUMABLE,UT;Guill 2 Rune
@@ -31337,6 +31338,8 @@
 47921;;Projectile;;;206,sorcEncountersObjects8x8;;Tower Yellow 1
 47922;;Projectile;;;297,sorcEncountersObjects16x16;;Tower Yellow 2
 47923;Towering Perfection;Character;;,0,0,0,140,140,0,140,140,0;0,invisible;;Tower Pattern
+47924;Tiramisu's Gift;Character;;;2106,d2LofiObjEmbed;CHEST;Nexus Tiramisu Food Dropper
+47925;Tiramisu's Gift;Character;;;91,santaWorkshopObjects8x8;CHEST;Nexus Tiramisu Skin Dropper
 47927;;Character;;,140,140,0,140,140,0,40,40,1,100,100,0,40,40,1,100,100,0,100,100,0,100,100,0,100,100,0,100,100,0,50,50,1,50,50,1,50,50,1,40,40,1,140,140,0,110,110,0,90,90,0,80,80,0,130,130,0,130,130,0,130,130,0,130,130,0,130,130,0,130,130,0,130,130,0,130,130,0,130,130,0,130,130,0;298,sorcEncountersObjects16x16,49,sorcEncountersChars16x16;ENEMY,ENCOUNTER,QUEST,VETERAN_ENCOUNTER;Cube Deity
 47928;Deity Overseer;Character;;;50,sorcEncountersChars16x16;;Deity Overseer
 47929;Deity Defender;Character;;,80,80,1;51,sorcEncountersChars16x16;;Deity Defender
@@ -37030,6 +37033,8 @@
 63902;;Equipment;;2,85,100,0;991,lofiObj6;EQUIPMENT,WEAPON,DAGGER,UT,TAB_UT,POWERTIER_B,RESKIN,XPBONUS,ORG_LIBRARY;Sweettreats Dagger
 63903;;Projectile;;;1088,lofiObj6;;Sweettreats Bow Projectile
 63993;;Skin;;;51,players;;Evolutionary Skeletosaur
+64863;;Skin;;;1041,playerskins;;Desert Wind Druid
+64864;;Equipment;;;1041,playerskins;;Desert Wind Druid Skin
 64865;Uncommon Voided Epic Quest Chest;Equipment;;;425,d2LofiObjEmbed;EQUIPMENT,CONSUMABLE,UT;Uncommon Voided Quest Chest Item
 64866;Uncommon Voided Epic Quest Chest;Character;;;426,d2LofiObjEmbed;CHEST;Uncommon Voided Epic Quest Chest
 64867;Rare Voided Epic Quest Chest;Equipment;;;425,d2LofiObjEmbed;EQUIPMENT,CONSUMABLE,UT;Rare Voided Quest Chest Item

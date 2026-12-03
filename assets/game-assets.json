@@ -1,27 +1,27 @@
 {
     "schemaVersion":  1,
-    "gameVersion":  "7.3.0.0.0",
+    "gameVersion":  "7.3.0.1.0",
     "provenance":  {
                        "origin":  "Locally installed official Production client",
-                       "extractedUtc":  "2026-12-01T22:25:45.0000000Z",
+                       "extractedUtc":  "2026-12-03T20:38:27.0000000Z",
                        "sources":  [
                                        {
                                            "fileName":  "resources.assets",
                                            "relativePath":  "resources.assets",
-                                           "sha256":  "7CB6066DD702C88CF557B05308E23F8167436CCE40AC2BE192755C62B8FBC684",
-                                           "bytes":  430739680
+                                           "sha256":  "D9FE7B8D9BC5FD2D985AE00202E2F1B72A6C88FE26BA073796B10A0C078F074A",
+                                           "bytes":  430784480
                                        },
                                        {
                                            "fileName":  "global-metadata.dat",
                                            "relativePath":  "il2cpp_data/Metadata/global-metadata.dat",
-                                           "sha256":  "E5DD51A985ED2EC952524BDB6DC38FD762B76E9C34A6A7F7C3CB78170F6564BD",
-                                           "bytes":  17664784
+                                           "sha256":  "289F58993921F4642D3986AAD9A150C0F8E61B2B3CA0D61778A177CDA9A871B3",
+                                           "bytes":  17552596
                                        }
                                    ],
                        "versionEvidence":  {
-                                               "byteOffset":  11127399,
+                                               "byteOffset":  10811764,
                                                "fileName":  "global-metadata.dat",
-                                               "value":  "7.3.0.0.0"
+                                               "value":  "7.3.0.1.0"
                                            },
                        "extractor":  {
                                          "fileName":  "Tomato-v1.9.2.jar",
@@ -37,21 +37,21 @@
                                                     ]
                    },
     "counts":  {
-                   "objects":  37197,
-                   "runtimeObjects":  37195,
-                   "items":  12943,
+                   "objects":  37202,
+                   "runtimeObjects":  37200,
+                   "items":  12944,
                    "grounds":  10499,
-                   "objectRows":  37678,
+                   "objectRows":  37683,
                    "groundRows":  10499
                },
     "changes":  {
-                    "previousGameVersion":  "7.2.0.1.0",
-                    "previousObjectsSha256":  "87833A6B1CE541971E5EA5127AB8CDC4F17908E01493BFB89B6AFF6F96BD78AC",
-                    "addedObjects":  343,
-                    "changedObjects":  97,
-                    "removedObjects":  3,
-                    "addedItems":  100,
-                    "addedGrounds":  101
+                    "previousGameVersion":  "7.3.0.0.0",
+                    "previousObjectsSha256":  "1A99188DB2AB3939FE1CE86451127E54C70CE4B9B0F7DF6FCE11ABCA33A9878A",
+                    "addedObjects":  5,
+                    "changedObjects":  3,
+                    "removedObjects":  0,
+                    "addedItems":  1,
+                    "addedGrounds":  0
                 },
     "sourceIdExceptions":  [
                                {
@@ -91,14 +91,14 @@
                        },
     "nativeHook":  {
                        "file":  "ExaltHelper_Data/version.dll",
-                       "status":  "Retained unchanged. Required 16 IL2CPP exports present in current GameAssembly.dll; game-specific mappings and authenticated gameplay remain unverified for 7.3.0.0.0.",
-                       "gameAssemblySha256":  "F8BB840DF6442DDD7DDCAA3D2F3A4643F63A4D775821078495BDA14DC70D5453"
+                       "status":  "Retained unchanged. Required 16 IL2CPP exports present in current GameAssembly.dll; game-specific mappings and authenticated gameplay remain unverified for 7.3.0.1.0.",
+                       "gameAssemblySha256":  "12214201CC00A936C193366F76A56EA13000D7C48552214DC15E24E48E640355"
                    },
     "files":  [
                   {
                       "relativePath":  "ExaltHelper_Data/Objects.xml",
-                      "sha256":  "1A99188DB2AB3939FE1CE86451127E54C70CE4B9B0F7DF6FCE11ABCA33A9878A",
-                      "bytes":  30777216
+                      "sha256":  "317EE86B4E02D5F88023B317B18E7719917D0198668ED6C8F8EA6B0006BB2820",
+                      "bytes":  30779505
                   },
                   {
                       "relativePath":  "ExaltHelper_Data/GroundTypes.xml",
@@ -107,8 +107,8 @@
                   },
                   {
                       "relativePath":  "ObjectID.list",
-                      "sha256":  "2B553D40C05CE6E98676BD1B24486FCED2AE70BFAA6FA8E94F7D66D2AF8E2C1F",
-                      "bytes":  3041417,
+                      "sha256":  "A747C7383346DD8CE1FF124F364972E76F62B7D7FB3A2E0A1C4050E40F65B987",
+                      "bytes":  3041788,
                       "embeddedResource":  "ObjectID.list"
                   },
                   {
@@ -118,8 +118,8 @@
                   },
                   {
                       "relativePath":  "assets/flatbuffer/spritesheetf",
-                      "sha256":  "9DF3073396C295F6D41B321EEAA1D31B33A1361ABF94A2ACD50A5CD9C0FFB515",
-                      "bytes":  13983472
+                      "sha256":  "711C6CF3EF65AF49D05572BE5287BE1569478B0B71C4ECD847262E3B2010CA19",
+                      "bytes":  13985400
                   },
                   {
                       "relativePath":  "assets/sprites/mapObjects.png",
@@ -128,8 +128,8 @@
                   },
                   {
                       "relativePath":  "assets/sprites/characters.png",
-                      "sha256":  "5FF99D7F869EBD7177390EA29F6CDE51B30DDABD270CB10B9826D4120843B989",
-                      "bytes":  8331688
+                      "sha256":  "21819994D91E40C012B811A17CA74FC95B53B9E36A2C923F0BD6D97D455713E5",
+                      "bytes":  8311005
                   },
                   {
                       "relativePath":  "assets/xml/mods.xml",
@@ -143,8 +143,8 @@
                   },
                   {
                       "relativePath":  "assets/xml/forgeProperties.xml",
-                      "sha256":  "AA1F16BDF6AAB17C40FC00A46CD83239E4039ADC34A7989750B1E711EDC517DD",
-                      "bytes":  1138176
+                      "sha256":  "BF08BFD57E01349A2D2D678242CF0ADD3381169EC74787A1A81B3ABDF97274C9",
+                      "bytes":  1138203
                   },
                   {
                       "relativePath":  "ID3.list",
@@ -154,7 +154,7 @@
                   },
                   {
                       "relativePath":  "ExaltHelper_Data/version.txt",
-                      "sha256":  "2556EE46FA521E2B6B7EACC3DE07C05179E8EE4CBAC9515584677C7A6500867E",
+                      "sha256":  "9455B123F1D061986F1780130EDEBC5F3FDF3C4E170D2A015253C785C60E4A37",
                       "bytes":  9
                   },
                   {
@@ -273,7 +273,7 @@
                       },
                       {
                           "id":  36589,
-                          "kind":  "added",
+                          "kind":  "existing",
                           "after":  {
                                         "objectName":  "Wormtooth Saw",
                                         "displayName":  "Wormtooth Saw",
@@ -308,7 +308,7 @@
                       },
                       {
                           "id":  11048,
-                          "kind":  "added",
+                          "kind":  "existing",
                           "after":  {
                                         "objectName":  "Tezutsu Hanabi Shiny",
                                         "displayName":  "Tezutsu Hanabi (Shiny)",
@@ -340,7 +340,7 @@
                       },
                       {
                           "id":  36593,
-                          "kind":  "added",
+                          "kind":  "existing",
                           "after":  {
                                         "objectName":  "Primordial Cavern Key",
                                         "displayName":  "Primordial Cavern Key",
@@ -369,21 +369,7 @@
                       },
                       {
                           "id":  1151,
-                          "kind":  "changed",
-                          "before":  {
-                                         "objectName":  "Tome of the Mushroom Tribes",
-                                         "labels":  [
-                                                        "EQUIPMENT",
-                                                        "ABILITY",
-                                                        "TOME",
-                                                        "UT",
-                                                        "TAB_UT",
-                                                        "POWERTIER_S",
-                                                        "XPBONUS",
-                                                        "MPCOST",
-                                                        "ORG_FUNGAL"
-                                                    ]
-                                     },
+                          "kind":  "existing",
                           "after":  {
                                         "objectName":  "Tome of the Mushroom Tribes",
                                         "displayName":  "Tome of the Mushroom Tribes",
@@ -408,6 +394,16 @@
                                                            "height":  8,
                                                            "atlasRelativePath":  "assets/sprites/mapObjects.png"
                                                        }
+                                    }
+                      },
+                      {
+                          "id":  64864,
+                          "kind":  "added",
+                          "after":  {
+                                        "objectName":  "Desert Wind Druid Skin",
+                                        "displayName":  "Desert Wind Druid Skin",
+                                        "slotType":  10,
+                                        "sprite":  false
                                     }
                       }
                   ]

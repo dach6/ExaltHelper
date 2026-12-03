@@ -329503,6 +329503,24 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <UniqueID />
     <Track />
   </Object>
+  <Object type="0xFD60" id="Desert Wind Druid Skin">
+    <Class>Equipment</Class>
+    <ItemTier>3</ItemTier>
+    <Item />
+    <AnimatedTexture>
+      <File>playerskins</File>
+      <Index>1041</Index>
+    </AnimatedTexture>
+    <SlotType>10</SlotType>
+    <Description>This Druid is properly dressed and ready to traverse into the desert in search for treasure!\n\nSkin Class: Druid</Description>
+    <Activate skinType="64863">UnlockSkin</Activate>
+    <Consumable />
+    <BagType>7</BagType>
+    <Soulbound />
+    <feedPower>1000</feedPower>
+    <UniqueID />
+    <Track />
+  </Object>
   <Object type="0x1d88" id="Sword Subattack Item">
     <Class>Equipment</Class>
     <Item />
@@ -364511,7 +364529,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <HitSound>monster/lizard_god_hit</HitSound>
     <DeathSound>monster/ogres_death</DeathSound>
     <Sound id="0" loop="true" isMusic="true">Primordial Loop</Sound>
-    <Sound id="1">primordial_rumble</Sound>
+    <Sound id="1" volume="0.75">primordial_rumble</Sound>
     <Sound id="2" volume="1.75">primordial_roar</Sound>
     <Sound id="3" loop="false" isMusic="true" fadeDuration="1">Primordial Finale</Sound>
     <Size>140</Size>
@@ -471316,11 +471334,20 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
         <StyleStep id="AwakeAnimation">SetAnimation</StyleStep>
       </Style>
       <Style id="Inactive">
+        <StyleStep visible="false">SetHud</StyleStep>
         <StyleStep id="InactiveAnimation">SetAnimation</StyleStep>
       </Style>
     </Presentation>
     <KillStat stat="ConstructKills" />
     <Labels>ENEMY,BOSS,BOSSFIGHT,CONSTRUCT,STASISIMMUNE,TRACKLOOT,MINION_STRONG</Labels>
+  </Object>
+  <Object type="0xa78d" id="Memory Dead Alpha Prismimic">
+    <Class>GameObject</Class>
+    <Texture>
+      <File>fungalCavernObjects16x16</File>
+      <Index>148</Index>
+    </Texture>
+    <Size>140</Size>
   </Object>
   <Object type="0x8f14" id="Memory Dead Worm Child">
     <Class>GameObject</Class>
@@ -533611,6 +533638,45 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     </AnimatedTexture>
     <NoMiniMap />
     <Size>100</Size>
+    <Block />
+  </Object>
+  <Object type="0xbb34" id="Nexus Tiramisu Food Dropper">
+    <DisplayId>Tiramisu's Gift</DisplayId>
+    <Class>Character</Class>
+    <Enemy />
+    <AlwaysPositiveHealth />
+    <Texture>
+      <File>d2LofiObjEmbed</File>
+      <Index>0x83a</Index>
+    </Texture>
+    <MaxHitPoints>2500</MaxHitPoints>
+    <HitSound>monster/rocks_hit</HitSound>
+    <DeathSound>monster/rocks_death</DeathSound>
+    <Defense>0</Defense>
+    <Size>1</Size>
+    <Exp>0</Exp>
+    <TrackLoot />
+    <KillStat stat="StructureKills" />
+    <Labels>CHEST</Labels>
+  </Object>
+  <Object type="0xbb35" id="Nexus Tiramisu Skin Dropper">
+    <DisplayId>Tiramisu's Gift</DisplayId>
+    <Class>Character</Class>
+    <Enemy />
+    <AlwaysPositiveHealth />
+    <Texture>
+      <File>santaWorkshopObjects8x8</File>
+      <Index>0x5b</Index>
+    </Texture>
+    <MaxHitPoints>2500</MaxHitPoints>
+    <HitSound>monster/rocks_hit</HitSound>
+    <DeathSound>monster/rocks_death</DeathSound>
+    <Defense>0</Defense>
+    <Size>1</Size>
+    <Exp>0</Exp>
+    <TrackLoot />
+    <KillStat stat="StructureKills" />
+    <Labels>CHEST</Labels>
   </Object>
   <Object type="0x22f2" id="Beginner Quest Chest">
     <DisplayId>Beginner Quest Chest</DisplayId>
@@ -701144,6 +701210,17 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
       <Index>1062</Index>
     </AnimatedTexture>
     <PlayerClassType>0x0321</PlayerClassType>
+    <NoSkinSelect />
+  </Object>
+  <Object type="0xFD5F" id="Desert Wind Druid">
+    <Skin />
+    <Class>Skin</Class>
+    <ItemTier>3</ItemTier>
+    <AnimatedTexture>
+      <File>playerskins</File>
+      <Index>1041</Index>
+    </AnimatedTexture>
+    <PlayerClassType>0x0333</PlayerClassType>
     <NoSkinSelect />
   </Object>
   <Object type="0x1731" id="Stheno Summoner">

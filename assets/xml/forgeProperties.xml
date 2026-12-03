@@ -9146,6 +9146,7 @@
     <ForgefireCost>500</ForgefireCost>
     <ForgefireDismantle>0</ForgefireDismantle>
     <ForgeTab>0</ForgeTab>
+    <BlueprintRequired />
     <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
     <RequireDismantleWithLabel amount="2">ORG_DDOCKS</RequireDismantleWithLabel>
   </ForgeProperties>
