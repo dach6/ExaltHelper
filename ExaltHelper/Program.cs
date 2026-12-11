@@ -18,7 +18,7 @@ namespace ExaltHelper;
 
 internal static class Program
 {
-	public const string ToolVersion = "1.1.5";
+	public const string ToolVersion = "1.1.6";
 
 	private static string _gameVersion;
 
@@ -46,7 +46,7 @@ internal static class Program
 			catch
 			{
 			}
-			_gameVersion = "7.3.0.1.0";
+			_gameVersion = "7.3.0.2.0";
 			return _gameVersion;
 		}
 	}

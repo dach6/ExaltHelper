@@ -1,27 +1,27 @@
 {
     "schemaVersion":  1,
-    "gameVersion":  "7.3.0.1.0",
+    "gameVersion":  "7.3.0.2.0",
     "provenance":  {
                        "origin":  "Locally installed official Production client",
-                       "extractedUtc":  "2026-12-03T20:38:27.0000000Z",
+                       "extractedUtc":  "2026-12-11T04:01:51.0000000Z",
                        "sources":  [
                                        {
                                            "fileName":  "resources.assets",
                                            "relativePath":  "resources.assets",
-                                           "sha256":  "D9FE7B8D9BC5FD2D985AE00202E2F1B72A6C88FE26BA073796B10A0C078F074A",
-                                           "bytes":  430784480
+                                           "sha256":  "82324B875C8C0002C91EE38628D0B86D479AE95332A2BB9F628A6422AA311BF3",
+                                           "bytes":  430784544
                                        },
                                        {
                                            "fileName":  "global-metadata.dat",
                                            "relativePath":  "il2cpp_data/Metadata/global-metadata.dat",
-                                           "sha256":  "289F58993921F4642D3986AAD9A150C0F8E61B2B3CA0D61778A177CDA9A871B3",
-                                           "bytes":  17552596
+                                           "sha256":  "77D9EFDF8B103E5B8AAB248127D595C94C042965722EEE6832B15D41579F6D27",
+                                           "bytes":  17806056
                                        }
                                    ],
                        "versionEvidence":  {
-                                               "byteOffset":  10811764,
+                                               "byteOffset":  11286306,
                                                "fileName":  "global-metadata.dat",
-                                               "value":  "7.3.0.1.0"
+                                               "value":  "7.3.0.2.0"
                                            },
                        "extractor":  {
                                          "fileName":  "Tomato-v1.9.2.jar",
@@ -45,13 +45,14 @@
                    "groundRows":  10499
                },
     "changes":  {
-                    "previousGameVersion":  "7.3.0.0.0",
-                    "previousObjectsSha256":  "1A99188DB2AB3939FE1CE86451127E54C70CE4B9B0F7DF6FCE11ABCA33A9878A",
-                    "addedObjects":  5,
-                    "changedObjects":  3,
+                    "previousGameVersion":  "7.3.0.1.0",
+                    "previousObjectsSha256":  "317EE86B4E02D5F88023B317B18E7719917D0198668ED6C8F8EA6B0006BB2820",
+                    "addedObjects":  0,
+                    "changedObjects":  0,
                     "removedObjects":  0,
-                    "addedItems":  1,
-                    "addedGrounds":  0
+                    "addedItems":  0,
+                    "addedGrounds":  0,
+                    "note":  "Client binary and metadata hotfix (GameAssembly.dll, global-metadata.dat, and 64-byte resources.assets update); all 257 extracted XML, sprite, and flatbuffer assets are byte-identical to 7.3.0.1.0."
                 },
     "sourceIdExceptions":  [
                                {
@@ -91,8 +92,8 @@
                        },
     "nativeHook":  {
                        "file":  "ExaltHelper_Data/version.dll",
-                       "status":  "Retained unchanged. Required 16 IL2CPP exports present in current GameAssembly.dll; game-specific mappings and authenticated gameplay remain unverified for 7.3.0.1.0.",
-                       "gameAssemblySha256":  "12214201CC00A936C193366F76A56EA13000D7C48552214DC15E24E48E640355"
+                       "status":  "Retained unchanged. Required 16 IL2CPP exports present in current GameAssembly.dll; game-specific mappings and authenticated gameplay remain unverified for 7.3.0.2.0.",
+                       "gameAssemblySha256":  "4DD1A3EED345701AED160267DCC185DAD55972316B700E841D15D0F6560ACD43"
                    },
     "files":  [
                   {
@@ -154,7 +155,7 @@
                   },
                   {
                       "relativePath":  "ExaltHelper_Data/version.txt",
-                      "sha256":  "9455B123F1D061986F1780130EDEBC5F3FDF3C4E170D2A015253C785C60E4A37",
+                      "sha256":  "401987C0BF40611AB4E2967649454D028BD7BAA228D84EE5BF08F6E5CB6F1FEA",
                       "bytes":  9
                   },
                   {

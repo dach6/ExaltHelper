@@ -11,6 +11,39 @@ mode suitable for a second monitor, improved presentation, and the RealmHound
 features below. Its existing combat, equipment, party, ability, loot, Moonlight
 Village, overlay lock, and scrolling behavior must remain functional.
 
+## Game 7.3.0.2.0 compatibility update (ExaltHelper 1.1.6): 2026-12-10
+
+ExaltHelper 1.1.6 updates the launcher version file (`ExaltHelper_Data/version.txt`)
+and compiled `Program.GameVersion` fallback to `7.3.0.2.0`. Assets were freshly
+extracted from the locally installed official Production client
+(`resources.assets` SHA-256 `82324B875C8C0002C91EE38628D0B86D479AE95332A2BB9F628A6422AA311BF3`).
+The game metadata (`global-metadata.dat`, SHA-256
+`77D9EFDF8B103E5B8AAB248127D595C94C042965722EEE6832B15D41579F6D27`) identifies
+version `7.3.0.2.0` at byte offset 11286306.
+
+All 257 extracted XML, sprite atlas, and flatbuffer files are byte-identical to
+`7.3.0.1.0` (0 added, changed, or removed objects or grounds; 37,202 distinct
+source objects, 37,200 runtime uint16 object IDs, 12,944 items, and 10,499
+ground definitions). `7.3.0.2.0` is a client binary and metadata update
+(`GameAssembly.dll`, `global-metadata.dat`, and a 64-byte `resources.assets`
+change). `ID3.list` and `ExaltHelper_Data/version.dll` are retained unchanged;
+all 16 IL2CPP exports referenced by `version.dll` remain present in
+`GameAssembly.dll`.
+
+The clean Release build (`dotnet build ExaltHelper.csproj -c Release --no-incremental`)
+completed with 0 errors and 49 existing warnings. Ten offline regression suites
+(11 runs) passed against the `1.1.6` binary, including `Test-GameAssetBundle.ps1`
+(201 assertions with `-SourceDirectory` verifying the installed `7.3.0.2.0`
+sources, all 12,921 slotted items, sentinel sprites/pixels, and manifest hashes),
+`Test-PackagedAssets.ps1` (24 assertions plus `-NamesOnly`),
+`Test-CombatTrackerView.ps1` (34 assertions),
+`Test-CombatRunNavigation.ps1` (45 assertions),
+`Test-ExpandedCalculator.ps1` (79 assertions across 1,129 ability modes),
+`Test-CombatPolicy.ps1` (118 checks), `Test-Callouts.ps1` (89 checks),
+`Test-PlayerRoster.ps1`, `Test-Missions.ps1` (133 checks), and
+`Test-LethalStrikeReplay.ps1` (264 assertions). Authenticated gameplay and the
+native hook's runtime mappings remain unverified for `7.3.0.2.0`.
+
 ## Game 7.3.0.1.0 compatibility update (ExaltHelper 1.1.5): 2026-12-03
 
 ExaltHelper 1.1.5 updates the launcher version file (`ExaltHelper_Data/version.txt`)

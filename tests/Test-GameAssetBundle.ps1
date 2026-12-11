@@ -35,7 +35,7 @@ using System.Xml.Linq;
 public sealed class GameAssetBundleRegression : MarshalByRefObject
 {
     const BindingFlags F = BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Static | BindingFlags.Instance;
-    const string ExpectedVersion = "7.3.0.1.0";
+    const string ExpectedVersion = "7.3.0.2.0";
     const string PreviousObjectsSha256 = "1A99188DB2AB3939FE1CE86451127E54C70CE4B9B0F7DF6FCE11ABCA33A9878A";
     const string NativeHookSha256 = "AE58C5FEBD1A773A3DE0BC3A4F6908298A08B94453D937E70C1AF5252854F750";
     static Assembly app;
