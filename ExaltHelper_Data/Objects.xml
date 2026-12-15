@@ -58572,6 +58572,57 @@
       <MultiHit />
     </Projectile>
   </Object>
+  <Object id="Frozen Golem Shard Summon" type="0xF9B6">
+    <DisplayId>Shard Golem</DisplayId>
+    <Class>Summon</Class>
+    <AnimatedTexture>
+      <File>oryxHordeChars16x16</File>
+      <Index>197</Index>
+    </AnimatedTexture>
+    <ShadowSize>35</ShadowSize>
+    <Projectile id="0">
+      <ObjectId>Frozen Golem Shard Projectile</ObjectId>
+      <Speed>140</Speed>
+      <MinDamage>130</MinDamage>
+      <MaxDamage>150</MaxDamage>
+      <ArmorPiercing />
+      <LifetimeMS>400</LifetimeMS>
+      <MultiHit />
+      <PassesCover />
+    </Projectile>
+    <Size>50</Size>
+    <NoMiniMap />
+    <FollowMouse speed="1.15" />
+  </Object>
+  <Object id="Frozen Golem Frost Summon" type="0xF9B3">
+    <DisplayId>Frost Golem</DisplayId>
+    <Class>Summon</Class>
+    <AnimatedTexture>
+      <File>oryxHordeChars16x16</File>
+      <Index>198</Index>
+    </AnimatedTexture>
+    <ShadowSize>35</ShadowSize>
+    <Projectile id="0">
+      <ObjectId>Frozen Golem Frost Projectile</ObjectId>
+      <Speed>140</Speed>
+      <MinDamage>90</MinDamage>
+      <MaxDamage>100</MaxDamage>
+      <Size>50</Size>
+      <Amplitude>0.5</Amplitude>
+      <Frequency>2</Frequency>
+      <ConditionEffect duration="3">Slowed</ConditionEffect>
+      <Acceleration>-2000</Acceleration>
+      <AccelerationDelay>100</AccelerationDelay>
+      <SpeedClamp>15</SpeedClamp>
+      <LifetimeMS>3500</LifetimeMS>
+      <MultiHit />
+      <PassesCover />
+      <Wavy />
+    </Projectile>
+    <Size>50</Size>
+    <NoMiniMap />
+    <FollowMouse speed="1.15" />
+  </Object>
   <Object type="0x25b1" id="Arcane Blade">
     <Class>Projectile</Class>
     <Texture>
@@ -98335,7 +98386,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Enemy />
     <AnimatedTexture>
       <File>Rookie_8x8</File>
-      <Index>64</Index>
+      <Index>95</Index>
     </AnimatedTexture>
     <Color>0xD50065</Color>
     <MinimapIcon piece="Miniboss" />
@@ -98371,7 +98422,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Enemy />
     <AnimatedTexture>
       <File>Rookie_8x8</File>
-      <Index>64</Index>
+      <Index>95</Index>
     </AnimatedTexture>
     <Color>0xD50065</Color>
     <MinimapIcon piece="Miniboss" />
@@ -98400,7 +98451,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Enemy />
     <AnimatedTexture>
       <File>Rookie_8x8</File>
-      <Index>65</Index>
+      <Index>96</Index>
     </AnimatedTexture>
     <Color>0xD50065</Color>
     <MinimapIcon piece="Miniboss" />
@@ -98437,7 +98488,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Enemy />
     <AnimatedTexture>
       <File>Rookie_8x8</File>
-      <Index>66</Index>
+      <Index>97</Index>
     </AnimatedTexture>
     <Color>0xD50065</Color>
     <MinimapIcon piece="Miniboss" />
@@ -98466,7 +98517,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Enemy />
     <AnimatedTexture>
       <File>Rookie_16x16</File>
-      <Index>46</Index>
+      <Index>96</Index>
     </AnimatedTexture>
     <Color>0xD50065</Color>
     <MinimapIcon piece="Miniboss" />
@@ -98572,7 +98623,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Enemy />
     <AnimatedTexture>
       <File>Rookie_16x16</File>
-      <Index>39</Index>
+      <Index>97</Index>
     </AnimatedTexture>
     <Color>0xD50065</Color>
     <MinimapIcon piece="Miniboss" />
@@ -98613,7 +98664,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Enemy />
     <AnimatedTexture>
       <File>Rookie_8x8</File>
-      <Index>70</Index>
+      <Index>98</Index>
     </AnimatedTexture>
     <Size>100</Size>
     <HitSound>monster/mummies_hit</HitSound>
@@ -98636,7 +98687,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Enemy />
     <AnimatedTexture>
       <File>Rookie_16x16</File>
-      <Index>44</Index>
+      <Index>98</Index>
     </AnimatedTexture>
     <Color>0xD50065</Color>
     <MinimapIcon piece="Miniboss" />
@@ -98676,7 +98727,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Enemy />
     <AnimatedTexture>
       <File>Rookie_16x16</File>
-      <Index>38</Index>
+      <Index>99</Index>
     </AnimatedTexture>
     <Color>0xD50065</Color>
     <MinimapIcon piece="Miniboss" />
@@ -98722,14 +98773,8 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Enemy />
     <AnimatedTexture>
       <File>Rookie_16x16</File>
-      <Index>43</Index>
+      <Index>100</Index>
     </AnimatedTexture>
-    <AltTexture id="1">
-      <AnimatedTexture>
-        <File>Rookie_16x16</File>
-        <Index>41</Index>
-      </AnimatedTexture>
-    </AltTexture>
     <Presentation>
       <Style id="gun">
         <StyleStep altTextureId="0">SetAltTexture</StyleStep>
@@ -98775,7 +98820,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Enemy />
     <AnimatedTexture>
       <File>Rookie_16x16</File>
-      <Index>42</Index>
+      <Index>102</Index>
     </AnimatedTexture>
     <Color>0xD50065</Color>
     <MinimapIcon piece="Miniboss" />
@@ -98840,12 +98885,12 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Enemy />
     <AnimatedTexture>
       <File>Rookie_16x16</File>
-      <Index>33</Index>
+      <Index>103</Index>
     </AnimatedTexture>
     <AltTexture id="1">
       <AnimatedTexture>
         <File>Rookie_16x16</File>
-        <Index>35</Index>
+        <Index>104</Index>
       </AnimatedTexture>
     </AltTexture>
     <Presentation>
@@ -99070,7 +99115,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Enemy />
     <AnimatedTexture>
       <File>Rookie_16x16</File>
-      <Index>37</Index>
+      <Index>105</Index>
     </AnimatedTexture>
     <AltTexture id="1">
       <Texture>
@@ -99239,7 +99284,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Enemy />
     <AnimatedTexture>
       <File>Rookie_16x16</File>
-      <Index>37</Index>
+      <Index>105</Index>
     </AnimatedTexture>
     <Size>110</Size>
     <HitSound>monster/minion_of_oryx_hit</HitSound>
@@ -99266,7 +99311,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Enemy />
     <AnimatedTexture>
       <File>Rookie_16x16</File>
-      <Index>34</Index>
+      <Index>106</Index>
     </AnimatedTexture>
     <Color>0xD50065</Color>
     <MinimapIcon piece="Miniboss" />
@@ -99411,56 +99456,44 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Class>Character</Class>
     <Enemy />
     <Texture>
-      <File>archbishopObjects16x16</File>
-      <Index>0x50</Index>
+      <File>Rookie_24x24</File>
+      <Index>12</Index>
     </Texture>
-    <Animation prob="1" period="1.6">
+    <Animation prob="1" period="0">
       <Frame time="0.2">
         <Texture>
-          <File>archbishopObjects16x16</File>
-          <Index>0x50</Index>
+          <File>Rookie_16x16</File>
+          <Index>12</Index>
         </Texture>
       </Frame>
       <Frame time="0.2">
         <Texture>
-          <File>archbishopObjects16x16</File>
-          <Index>0x51</Index>
+          <File>Rookie_16x16</File>
+          <Index>13</Index>
         </Texture>
       </Frame>
       <Frame time="0.2">
         <Texture>
-          <File>archbishopObjects16x16</File>
-          <Index>0x52</Index>
+          <File>Rookie_16x16</File>
+          <Index>14</Index>
         </Texture>
       </Frame>
       <Frame time="0.2">
         <Texture>
-          <File>archbishopObjects16x16</File>
-          <Index>0x53</Index>
+          <File>Rookie_16x16</File>
+          <Index>15</Index>
         </Texture>
       </Frame>
       <Frame time="0.2">
         <Texture>
-          <File>archbishopObjects16x16</File>
-          <Index>0x54</Index>
+          <File>Rookie_16x16</File>
+          <Index>16</Index>
         </Texture>
       </Frame>
       <Frame time="0.2">
         <Texture>
-          <File>archbishopObjects16x16</File>
-          <Index>0x55</Index>
-        </Texture>
-      </Frame>
-      <Frame time="0.2">
-        <Texture>
-          <File>archbishopObjects16x16</File>
-          <Index>0x56</Index>
-        </Texture>
-      </Frame>
-      <Frame time="0.2">
-        <Texture>
-          <File>archbishopObjects16x16</File>
-          <Index>0x57</Index>
+          <File>Rookie_16x16</File>
+          <Index>17</Index>
         </Texture>
       </Frame>
     </Animation>
@@ -99491,56 +99524,44 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Class>Character</Class>
     <Enemy />
     <Texture>
-      <File>archbishopObjects16x16</File>
-      <Index>0x60</Index>
+      <File>Rookie_16x16</File>
+      <Index>12</Index>
     </Texture>
-    <Animation prob="1" period="1.6">
+    <Animation prob="1" period="0">
       <Frame time="0.2">
         <Texture>
-          <File>archbishopObjects16x16</File>
-          <Index>0x60</Index>
+          <File>Rookie_16x16</File>
+          <Index>18</Index>
         </Texture>
       </Frame>
       <Frame time="0.2">
         <Texture>
-          <File>archbishopObjects16x16</File>
-          <Index>0x61</Index>
+          <File>Rookie_16x16</File>
+          <Index>19</Index>
         </Texture>
       </Frame>
       <Frame time="0.2">
         <Texture>
-          <File>archbishopObjects16x16</File>
-          <Index>0x62</Index>
+          <File>Rookie_16x16</File>
+          <Index>20</Index>
         </Texture>
       </Frame>
       <Frame time="0.2">
         <Texture>
-          <File>archbishopObjects16x16</File>
-          <Index>0x63</Index>
+          <File>Rookie_16x16</File>
+          <Index>21</Index>
         </Texture>
       </Frame>
       <Frame time="0.2">
         <Texture>
-          <File>archbishopObjects16x16</File>
-          <Index>0x64</Index>
+          <File>Rookie_16x16</File>
+          <Index>22</Index>
         </Texture>
       </Frame>
       <Frame time="0.2">
         <Texture>
-          <File>archbishopObjects16x16</File>
-          <Index>0x65</Index>
-        </Texture>
-      </Frame>
-      <Frame time="0.2">
-        <Texture>
-          <File>archbishopObjects16x16</File>
-          <Index>0x66</Index>
-        </Texture>
-      </Frame>
-      <Frame time="0.2">
-        <Texture>
-          <File>archbishopObjects16x16</File>
-          <Index>0x67</Index>
+          <File>Rookie_16x16</File>
+          <Index>23</Index>
         </Texture>
       </Frame>
     </Animation>
@@ -99602,7 +99623,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Enemy />
     <AnimatedTexture>
       <File>Rookie_16x16</File>
-      <Index>47</Index>
+      <Index>107</Index>
     </AnimatedTexture>
     <Color>0xD50065</Color>
     <MinimapIcon piece="Miniboss" />
@@ -134685,16 +134706,16 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
   <Object type="0x55df" id="New LOD Rock Dragon Head">
     <Enemy />
     <Class>Character</Class>
-    <DisplayId>Rock Dragon</DisplayId>
+    <DisplayId>Wrapped Dragon</DisplayId>
     <Portrait>
       <Texture>
-        <File>lairOfDraconisObjects16x16</File>
-        <Index>0x78</Index>
+        <File>oryxHordeObjects16x16</File>
+        <Index>0x29</Index>
       </Texture>
     </Portrait>
     <AnimatedTexture>
-      <File>lairOfDraconisChars16x16</File>
-      <Index>9</Index>
+      <File>oryxHordeChars16x16</File>
+      <Index>14</Index>
     </AnimatedTexture>
     <HitSound>monster/bats_hit</HitSound>
     <DeathSound>monster/bats_death</DeathSound>
@@ -134724,38 +134745,37 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <TrackLoot />
     <AltTexture id="1">
       <Texture>
-        <File>lairOfDraconisObjects16x16</File>
-        <Index>0x78</Index>
+        <File>oryxHordeObjects16x16</File>
+        <Index>0x29</Index>
       </Texture>
     </AltTexture>
     <AltTexture id="2">
       <Texture>
-        <File>lairOfDraconisObjects16x16</File>
-        <Index>0x79</Index>
+        <File>oryxHordeObjects16x16</File>
+        <Index>0x2a</Index>
       </Texture>
     </AltTexture>
-    <AltTexture id="3">
-      <Texture>
-        <File>lairOfDraconisObjects16x16</File>
-        <Index>0x7a</Index>
-      </Texture>
-    </AltTexture>
+    <AltTexture id="3" />
     <AltTexture id="4">
       <Texture>
         <File>lairOfDraconisObjects16x16</File>
         <Index>0x7b</Index>
       </Texture>
+      <Texture>
+        <File>oryxHordeObjects16x16</File>
+        <Index>0x2c</Index>
+      </Texture>
     </AltTexture>
     <AltTexture id="5">
       <Texture>
-        <File>lairOfDraconisObjects16x16</File>
-        <Index>0x7c</Index>
+        <File>oryxHordeObjects16x16</File>
+        <Index>0x27</Index>
       </Texture>
     </AltTexture>
     <AltTexture id="6">
       <Texture>
-        <File>lairOfDraconisObjects16x16</File>
-        <Index>0x7d</Index>
+        <File>oryxHordeObjects16x16</File>
+        <Index>0x28</Index>
       </Texture>
     </AltTexture>
     <Projectile id="0">
@@ -134847,32 +134867,32 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Group>New LOD Rock Dragon Body Segments</Group>
     <DisplayId>Rock Dragon</DisplayId>
     <Texture>
-      <File>lairOfDraconisObjects16x16</File>
-      <Index>0x75</Index>
+      <File>oryxHordeObjects16x16</File>
+      <Index>0x21</Index>
     </Texture>
     <Animation prob="1" period="1.2">
       <Frame time="0.4">
         <Texture>
-          <File>lairOfDraconisObjects16x16</File>
-          <Index>0x74</Index>
+          <File>oryxHordeObjects16x16</File>
+          <Index>0x20</Index>
         </Texture>
       </Frame>
       <Frame time="0.2">
         <Texture>
-          <File>lairOfDraconisObjects16x16</File>
-          <Index>0x75</Index>
+          <File>oryxHordeObjects16x16</File>
+          <Index>0x21</Index>
         </Texture>
       </Frame>
       <Frame time="0.4">
         <Texture>
-          <File>lairOfDraconisObjects16x16</File>
-          <Index>0x76</Index>
+          <File>oryxHordeObjects16x16</File>
+          <Index>0x22</Index>
         </Texture>
       </Frame>
       <Frame time="0.2">
         <Texture>
-          <File>lairOfDraconisObjects16x16</File>
-          <Index>0x74</Index>
+          <File>oryxHordeObjects16x16</File>
+          <Index>0x21</Index>
         </Texture>
       </Frame>
     </Animation>
@@ -134906,37 +134926,37 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Group>New LOD Rock Dragon Body Segments</Group>
     <DisplayId>Rock Dragon</DisplayId>
     <Texture>
-      <File>lairOfDraconisObjects16x16</File>
-      <Index>0x6a</Index>
+      <File>oryxHordeObjects16x16</File>
+      <Index>0x51</Index>
     </Texture>
     <AltTexture id="1">
       <Texture>
-        <File>lairOfDraconisObjects16x16</File>
-        <Index>0x72</Index>
+        <File>oryxHordeObjects16x16</File>
+        <Index>0x52</Index>
       </Texture>
     </AltTexture>
     <AltTexture id="2">
       <Texture>
-        <File>lairOfDraconisObjects16x16</File>
-        <Index>0x73</Index>
+        <File>oryxHordeObjects16x16</File>
+        <Index>0x51</Index>
       </Texture>
     </AltTexture>
     <AltTexture id="3">
       <Texture>
-        <File>lairOfDraconisObjects16x16</File>
-        <Index>0x71</Index>
+        <File>oryxHordeObjects16x16</File>
+        <Index>0x50</Index>
       </Texture>
     </AltTexture>
     <AltTexture id="4">
       <Texture>
-        <File>lairOfDraconisObjects16x16</File>
-        <Index>0x70</Index>
+        <File>oryxHordeObjects16x16</File>
+        <Index>0x52</Index>
       </Texture>
     </AltTexture>
     <AltTexture id="5">
       <Texture>
-        <File>lofiObjBig</File>
-        <Index>0xb0</Index>
+        <File>oryxHordeObjects16x16</File>
+        <Index>0x51</Index>
       </Texture>
     </AltTexture>
     <HitSound>monster/bats_hit</HitSound>
@@ -134992,22 +135012,22 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <DisplayId>Rock Dragon</DisplayId>
     <Class>Character</Class>
     <Texture>
-      <File>lairOfDraconisObjects16x16</File>
-      <Index>0x77</Index>
+      <File>oryxHordeObjects16x16</File>
+      <Index>0x23</Index>
     </Texture>
     <Exp>0</Exp>
     <Size>120</Size>
     <Animation prob="1.0" period="0.4">
       <Frame time="0.2">
         <Texture>
-          <File>lairOfDraconisObjects16x16</File>
-          <Index>0x75</Index>
+          <File>oryxHordeObjects16x16</File>
+          <Index>0x20</Index>
         </Texture>
       </Frame>
       <Frame time="0.2">
         <Texture>
-          <File>lairOfDraconisObjects16x16</File>
-          <Index>0x77</Index>
+          <File>oryxHordeObjects16x16</File>
+          <Index>0x23</Index>
         </Texture>
       </Frame>
     </Animation>
@@ -135026,22 +135046,22 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <DisplayId>Rock Dragon</DisplayId>
     <Class>Character</Class>
     <Texture>
-      <File>lairOfDraconisObjects16x16</File>
-      <Index>0x6f</Index>
+      <File>oryxHordeObjects16x16</File>
+      <Index>0x53</Index>
     </Texture>
     <Exp>0</Exp>
     <Size>120</Size>
     <Animation prob="1.0" period="0.4">
       <Frame time="0.2">
         <Texture>
-          <File>lairOfDraconisObjects16x16</File>
-          <Index>0x71</Index>
+          <File>oryxHordeObjects16x16</File>
+          <Index>0x50</Index>
         </Texture>
       </Frame>
       <Frame time="0.2">
         <Texture>
-          <File>lairOfDraconisObjects16x16</File>
-          <Index>0x6f</Index>
+          <File>oryxHordeObjects16x16</File>
+          <Index>0x53</Index>
         </Texture>
       </Frame>
     </Animation>
@@ -135060,8 +135080,8 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Enemy />
     <Class>Character</Class>
     <AnimatedTexture>
-      <File>lairOfDraconisChars16x16</File>
-      <Index>10</Index>
+      <File>oryxHordeChars16x16</File>
+      <Index>15</Index>
     </AnimatedTexture>
     <HitSound>monster/bats_hit</HitSound>
     <DeathSound>monster/bats_death</DeathSound>
@@ -135077,8 +135097,8 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Class>Character</Class>
     <DisplayId>Rock Dragon Bat</DisplayId>
     <Texture>
-      <File>lairOfDraconisObjects16x16</File>
-      <Index>0x7e</Index>
+      <File>oryxHordeObjects16x16</File>
+      <Index>0x1a</Index>
     </Texture>
     <HitSound>monster/bats_hit</HitSound>
     <DeathSound>monster/bats_death</DeathSound>
@@ -135092,14 +135112,14 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Animation prob="1.0" period="0.4">
       <Frame time="0.2">
         <Texture>
-          <File>lairOfDraconisObjects16x16</File>
-          <Index>0x7e</Index>
+          <File>oryxHordeObjects16x16</File>
+          <Index>0x1a</Index>
         </Texture>
       </Frame>
       <Frame time="0.2">
         <Texture>
-          <File>lairOfDraconisObjects16x16</File>
-          <Index>0x7f</Index>
+          <File>oryxHordeObjects16x16</File>
+          <Index>0x1b</Index>
         </Texture>
       </Frame>
     </Animation>
@@ -135853,10 +135873,10 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
   <Object type="0x55f0" id="New Grand Sphinx">
     <Enemy />
     <Class>Character</Class>
-    <DisplayId>Grand Sphinx</DisplayId>
+    <DisplayId>Jolly Sphinx</DisplayId>
     <AnimatedTexture>
-      <File>Rookie_24x24</File>
-      <Index>10</Index>
+      <File>oryxHordeChars16x16</File>
+      <Index>29</Index>
     </AnimatedTexture>
     <HitSound>monster/ghost_god_hit</HitSound>
     <DeathSound>monster/ghost_god_death</DeathSound>
@@ -135870,7 +135890,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Quest />
     <KeepDamageRecord />
     <HealthBarBoss />
-    <Encounter terrain="Abandoned" aliveMax="1" />
+    <Encounter terrain="Abandoned,EternalFrost" aliveMax="1" />
     <Color>0x8F04A8</Color>
     <MinimapIcon piece="Boss" />
     <TrackLoot />
@@ -135926,9 +135946,10 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <DisplayId>Horrid Reaper</DisplayId>
     <Enemy />
     <Class>Character</Class>
+    <DisplayId>Winter Reaper</DisplayId>
     <AnimatedTexture>
-      <File>charsRookie8x8</File>
-      <Index>74</Index>
+      <File>oryxHordeChars8x8</File>
+      <Index>20</Index>
     </AnimatedTexture>
     <HitSound>monster/trees_hit</HitSound>
     <DeathSound>monster/trees_death</DeathSound>
@@ -135956,11 +135977,11 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
   </Object>
   <Object type="0x55f3" id="New Skull Shrine">
     <Class>Character</Class>
-    <DisplayId>Skull Shrine</DisplayId>
-    <AnimatedTexture>
-      <File>risenHellChars16x16</File>
-      <Index>6</Index>
-    </AnimatedTexture>
+    <Texture>
+      <File>oryxHordeObjects16x16</File>
+      <Index>0x6a</Index>
+    </Texture>
+    <DisplayId>Snow Shrine</DisplayId>
     <HitSound>monster/skull_shrine_hit</HitSound>
     <DeathSound>monster/skull_shrine_death</DeathSound>
     <CustomHitbox x="0" y="0" scale="2.0" />
@@ -135976,7 +135997,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Quest />
     <HealthBarBoss />
     <God />
-    <Encounter aliveMax="1" terrain="RisenHell" />
+    <Encounter aliveMax="1" terrain="RisenHell,EternalFrost" />
     <Color>0x8F04A8</Color>
     <MinimapIcon piece="Boss" />
     <TrackLoot />
@@ -136000,11 +136021,11 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Group>New Flaming Skulls</Group>
     <Class>Character</Class>
     <Enemy />
-    <DisplayId>Red Flaming Skull</DisplayId>
-    <AnimatedTexture>
-      <File>risenHellChars8x8</File>
-      <Index>0</Index>
-    </AnimatedTexture>
+    <DisplayId>Red Hat Snowball</DisplayId>
+    <Texture>
+      <File>oryxHordeObjects8x8</File>
+      <Index>0x106</Index>
+    </Texture>
     <HitSound>monster/flaming_skulls_hit</HitSound>
     <DeathSound>monster/flaming_skulls_death</DeathSound>
     <MaxHitPoints>1000</MaxHitPoints>
@@ -136025,11 +136046,11 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Group>New Flaming Skulls</Group>
     <Class>Character</Class>
     <Enemy />
-    <DisplayId>Blue Flaming Skull</DisplayId>
-    <AnimatedTexture>
-      <File>risenHellChars8x8</File>
-      <Index>1</Index>
-    </AnimatedTexture>
+    <DisplayId>Blue Hat Snow</DisplayId>
+    <Texture>
+      <File>oryxHordeObjects8x8</File>
+      <Index>0x107</Index>
+    </Texture>
     <HitSound>monster/flaming_skulls_hit</HitSound>
     <DeathSound>monster/flaming_skulls_death</DeathSound>
     <MaxHitPoints>750</MaxHitPoints>
@@ -136138,11 +136159,11 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
   </Object>
   <Object type="0x55f9" id="New Cube God">
     <Class>Character</Class>
-    <DisplayId>Cube God</DisplayId>
-    <AnimatedTexture>
-      <File>Rookie_16x16</File>
-      <Index>10</Index>
-    </AnimatedTexture>
+    <DisplayId>Ice Cube God</DisplayId>
+    <Texture>
+      <File>oryxHordeObjects16x16</File>
+      <Index>0x0f</Index>
+    </Texture>
     <HitSound>monster/cubes_hit</HitSound>
     <DeathSound>monster/cubes_death</DeathSound>
     <CustomHitbox x="0" y="0" scale="2.0" />
@@ -136156,7 +136177,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <HealthBarBoss />
     <God />
     <KeepDamageRecord />
-    <Encounter terrain="SpriteForest" aliveMax="1" />
+    <Encounter terrain="SpriteForest,EternalFrost" aliveMax="1" />
     <Color>0x8F04A8</Color>
     <MinimapIcon piece="Boss" />
     <TrackLoot />
@@ -136188,11 +136209,11 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
   <Object type="0x55fa" id="New Cube Overseer">
     <Class>Character</Class>
     <Enemy />
-    <DisplayId>Cube Overseer</DisplayId>
-    <AnimatedTexture>
-      <File>Rookie_8x8</File>
-      <Index>54</Index>
-    </AnimatedTexture>
+    <DisplayId>Ice Cube Overseer</DisplayId>
+    <Texture>
+      <File>oryxHordeObjects8x8</File>
+      <Index>0x59</Index>
+    </Texture>
     <HitSound>monster/cubes_hit</HitSound>
     <DeathSound>monster/cubes_death</DeathSound>
     <MaxHitPoints>1500</MaxHitPoints>
@@ -136218,11 +136239,11 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Group>New Cube Minions</Group>
     <Class>Character</Class>
     <Enemy />
-    <DisplayId>Cube Defender</DisplayId>
-    <AnimatedTexture>
-      <File>Rookie_8x8</File>
-      <Index>51</Index>
-    </AnimatedTexture>
+    <DisplayId>Ice Cube Defender</DisplayId>
+    <Texture>
+      <File>oryxHordeObjects8x8</File>
+      <Index>0x5a</Index>
+    </Texture>
     <HitSound>monster/cubes_hit</HitSound>
     <DeathSound>monster/cubes_death</DeathSound>
     <MaxHitPoints>1000</MaxHitPoints>
@@ -136243,11 +136264,11 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Group>New Cube Minions</Group>
     <Class>Character</Class>
     <Enemy />
-    <DisplayId>Cube Blaster</DisplayId>
-    <AnimatedTexture>
-      <File>Rookie_8x8</File>
-      <Index>52</Index>
-    </AnimatedTexture>
+    <DisplayId>Ice Cube Blaster</DisplayId>
+    <Texture>
+      <File>oryxHordeObjects8x8</File>
+      <Index>0x5b</Index>
+    </Texture>
     <HitSound>monster/cubes_hit</HitSound>
     <DeathSound>monster/cubes_death</DeathSound>
     <MaxHitPoints>500</MaxHitPoints>
@@ -136400,85 +136421,20 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
   <Object type="0x5601" id="New Pentaract Eye">
     <Enemy />
     <Class>Character</Class>
-    <DisplayId>Pentaract Eye</DisplayId>
-    <AnimatedTexture>
-      <File>Rookie_8x8</File>
-      <Index>53</Index>
-    </AnimatedTexture>
-    <MaxHitPoints>650</MaxHitPoints>
-    <Size>80</Size>
-    <Exp>40</Exp>
-    <BXP>200</BXP>
-    <Projectile id="0">
-      <ObjectId>White Bolt</ObjectId>
-      <Speed>150</Speed>
-      <Damage>80</Damage>
-      <LifetimeMS>500</LifetimeMS>
-      <MultiHit />
-    </Projectile>
-    <KillStat stat="GrotesqueKills" />
-  </Object>
+      XMAS 2017
+      <DisplayId>Frostaract Eye</DisplayId><Texture><File>oryxHordeObjects8x8</File><Index>0x2c</Index></Texture><MaxHitPoints>650</MaxHitPoints><Size>80</Size><Exp>40</Exp><BXP>200</BXP><Projectile id="0"><ObjectId>White Bolt</ObjectId><Speed>150</Speed><Damage>80</Damage><LifetimeMS>500</LifetimeMS><MultiHit /></Projectile><KillStat stat="GrotesqueKills" /></Object>
   <Object type="0x5602" id="New Pentaract Tower">
     <Enemy />
     <Class>Character</Class>
     <TrackLoot />
-    <DisplayId>Pentaract Tower</DisplayId>
-    <Texture>
-      <File>risenHellObjects16x16</File>
-      <Index>150</Index>
-    </Texture>
-    <Animation prob="1" period="0.4">
-      <Frame time="0.1">
-        <Texture>
-          <File>risenHellObjects16x16</File>
-          <Index>150</Index>
-        </Texture>
-      </Frame>
-      <Frame time="0.1">
-        <Texture>
-          <File>risenHellObjects16x16</File>
-          <Index>151</Index>
-        </Texture>
-      </Frame>
-      <Frame time="0.1">
-        <Texture>
-          <File>risenHellObjects16x16</File>
-          <Index>152</Index>
-        </Texture>
-      </Frame>
-      <Frame time="0.1">
-        <Texture>
-          <File>risenHellObjects16x16</File>
-          <Index>153</Index>
-        </Texture>
-      </Frame>
-    </Animation>
-    <Projectile id="0">
-      <ObjectId>Silver Shield</ObjectId>
-      <Damage>150</Damage>
-      <Speed>60</Speed>
-      <LifetimeMS>600</LifetimeMS>
-      <ConditionEffect duration="2">Stunned</ConditionEffect>
-      <Size>160</Size>
-    </Projectile>
-    <MaxHitPoints>15000</MaxHitPoints>
-    <CustomHitbox x="0" y="0" scale="2.0" />
-    <Size>120</Size>
-    <Exp>40</Exp>
-    <BXP>200</BXP>
-    <God />
-    <StasisImmune />
-    <KeepDamageRecord />
-    <HealthBarBoss radius="30" />
-    <KillStat stat="StructureKills" />
-    <DamageBasedXP />
-  </Object>
+      XMAS 2017
+      <DisplayId>Frostaract</DisplayId><Texture><File>oryxHordeObjects16x16</File><Index>0x38</Index></Texture><Animation prob="1.0" period="0.0"><Frame time="0.2"><Texture><File>oryxHordeObjects16x16</File><Index>0x38</Index></Texture></Frame><Frame time="0.4"><Texture><File>oryxHordeObjects16x16</File><Index>0x3b</Index></Texture></Frame><Frame time="0.2"><Texture><File>oryxHordeObjects16x16</File><Index>0x38</Index></Texture></Frame><Frame time="0.1"><Texture><File>oryxHordeObjects16x16</File><Index>0x39</Index></Texture></Frame><Frame time="0.2"><Texture><File>oryxHordeObjects16x16</File><Index>0x3a</Index></Texture></Frame><Frame time="0.4"><Texture><File>oryxHordeObjects16x16</File><Index>0x3b</Index></Texture></Frame><Frame time="0.2"><Texture><File>oryxHordeObjects16x16</File><Index>0x3a</Index></Texture></Frame><Frame time="0.1"><Texture><File>oryxHordeObjects16x16</File><Index>0x39</Index></Texture></Frame></Animation><Projectile id="0"><ObjectId>Silver Shield</ObjectId><Damage>150</Damage><Speed>60</Speed><LifetimeMS>600</LifetimeMS><ConditionEffect duration="2">Stunned</ConditionEffect><Size>160</Size></Projectile><MaxHitPoints>15000</MaxHitPoints><CustomHitbox x="0" y="0" scale="2.0" /><Size>120</Size><Exp>40</Exp><BXP>200</BXP><God /><StasisImmune /><KeepDamageRecord /><HealthBarBoss radius="30" /><KillStat stat="StructureKills" /><DamageBasedXP /></Object>
   <Object type="0x5603" id="New Pentaract">
     <Enemy />
-    <DisplayId>Pentaract</DisplayId>
+    <DisplayId>Frostaract</DisplayId>
     <Texture>
-      <File>lofiChar8x8</File>
-      <Index>0xb5</Index>
+      <File>oryxHordeObjects16x16</File>
+      <Index>0x38</Index>
     </Texture>
     <Class>Character</Class>
     <Size>0</Size>
@@ -136597,17 +136553,113 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Size>0</Size>
   </Object>
   <Object type="0x5607" id="New Hermit God">
-    <DisplayId>Hermit God</DisplayId>
-      NORMAL angry, shadow rising, invis, angry
-      <AnimatedTexture><File>charsVeteran16x16</File><Index>9</Index></AnimatedTexture><Portrait><AnimatedTexture><File>charsVeteran16x16</File><Index>9</Index></AnimatedTexture></Portrait><AltTexture id="1"><AnimatedTexture><File>chars16x16dEncounters2</File><Index>12</Index></AnimatedTexture></AltTexture><AltTexture id="2"><AnimatedTexture><File>charsVeteran16x16</File><Index>10</Index></AnimatedTexture></AltTexture><AltTexture id="3"><Texture><File>invisible</File><Index>0</Index></Texture></AltTexture><AltTexture id="4"><AnimatedTexture><File>charsVeteran16x16</File><Index>9</Index></AnimatedTexture></AltTexture>
-      --&gt;
-      <Group>New Hermit God Encounter</Group><Enemy /><Class>Character</Class><Hero /><RealmScore>2000</RealmScore><Quest /><HealthBarBoss /><God /><Encounter terrain="CoralReefs,EternalFrost" aliveMax="1" /><Color>0x8F04A8</Color><MinimapIcon piece="Boss" /><TrackLoot /><StasisImmune /><Level>20</Level><PerRealmMax>2</PerRealmMax><KeepDamageRecord /><HitSound>monster/skeletons_hit</HitSound><DeathSound>monster/dwarves_death</DeathSound><MaxHitPoints>55000</MaxHitPoints><Exp>25000</Exp><BXP>75000</BXP><CustomHitbox x="0" y="0" scale="2.0" /><Size>140</Size><Defense>35</Defense><Projectile id="0"><ObjectId>InkBubbles</ObjectId><Speed>55</Speed><Damage>45</Damage><Size>90</Size><LifetimeMS>3000</LifetimeMS></Projectile><Projectile id="1"><ObjectId>OctoBlast</ObjectId><Speed>55</Speed><Damage>65</Damage><Size>110</Size><LifetimeMS>3000</LifetimeMS></Projectile><Projectile id="2"><ObjectId>Deep Sea Blast</ObjectId><Speed>55</Speed><Damage>100</Damage><Size>210</Size><LifetimeMS>3200</LifetimeMS><MultiHit /></Projectile><Projectile id="3"><ObjectId>Deep Sea Blast Yellow</ObjectId><Speed>55</Speed><Damage>100</Damage><Size>210</Size><LifetimeMS>3200</LifetimeMS><MultiHit /></Projectile><KillStat stat="BeastKills" /><KillStat stat="EncounterKills" /><KillStat stat="GodKills" /><DamageBasedXP /><Presentation><Style id="SetAlt4"><StyleStep altTextureId="4">SetAltTexture</StyleStep></Style><Style id="SetAlt2"><StyleStep altTextureId="2">SetAltTexture</StyleStep></Style><Style id="SetAlt1"><StyleStep altTextureId="1">SetAltTexture</StyleStep></Style></Presentation><Labels>Hermit God,ADEPT_ENCOUNTER</Labels></Object>
-  <Object type="0x5608" id="New Hermit Minion">
-    <DisplayId>Hermit Minion</DisplayId>
+    <Group>New Hermit God Encounter</Group>
+    <Enemy />
+    <Class>Character</Class>
+    <Hero />
+    <RealmScore>2000</RealmScore>
+    <Quest />
+    <HealthBarBoss />
+    <God />
+    <Encounter terrain="CoralReefs,EternalFrost" aliveMax="1" />
+    <Color>0x8F04A8</Color>
+    <MinimapIcon piece="Boss" />
+    <TrackLoot />
+    <StasisImmune />
+    <Level>20</Level>
+    <PerRealmMax>2</PerRealmMax>
+    <KeepDamageRecord />
+    <DisplayId>Hat God</DisplayId>
     <AnimatedTexture>
-      <File>chars8x8rEncounters</File>
-      <Index>21</Index>
+      <File>oryxHordeChars16x16</File>
+      <Index>22</Index>
     </AnimatedTexture>
+    <Portrait>
+      <AnimatedTexture>
+        <File>oryxHordeChars16x16</File>
+        <Index>22</Index>
+      </AnimatedTexture>
+    </Portrait>
+    <AltTexture id="1">
+      <AnimatedTexture>
+        <File>oryxHordeChars16x16</File>
+        <Index>24</Index>
+      </AnimatedTexture>
+    </AltTexture>
+    <AltTexture id="2">
+      <AnimatedTexture>
+        <File>oryxHordeChars16x16</File>
+        <Index>25</Index>
+      </AnimatedTexture>
+    </AltTexture>
+    <AltTexture id="3">
+      <Texture>
+        <File>invisible</File>
+        <Index>0</Index>
+      </Texture>
+    </AltTexture>
+    <AltTexture id="4">
+      <AnimatedTexture>
+        <File>oryxHordeChars16x16</File>
+        <Index>23</Index>
+      </AnimatedTexture>
+    </AltTexture>
+    <HitSound>monster/skeletons_hit</HitSound>
+    <DeathSound>monster/dwarves_death</DeathSound>
+    <MaxHitPoints>55000</MaxHitPoints>
+    <Exp>25000</Exp>
+    <BXP>75000</BXP>
+    <CustomHitbox x="0" y="0" scale="2.0" />
+    <Size>140</Size>
+    <Defense>35</Defense>
+    <Projectile id="0">
+      <ObjectId>InkBubbles</ObjectId>
+      <Speed>55</Speed>
+      <Damage>45</Damage>
+      <Size>90</Size>
+      <LifetimeMS>3000</LifetimeMS>
+    </Projectile>
+    <Projectile id="1">
+      <ObjectId>OctoBlast</ObjectId>
+      <Speed>55</Speed>
+      <Damage>65</Damage>
+      <Size>110</Size>
+      <LifetimeMS>3000</LifetimeMS>
+    </Projectile>
+    <Projectile id="2">
+      <ObjectId>Deep Sea Blast</ObjectId>
+      <Speed>55</Speed>
+      <Damage>100</Damage>
+      <Size>210</Size>
+      <LifetimeMS>3200</LifetimeMS>
+      <MultiHit />
+    </Projectile>
+    <Projectile id="3">
+      <ObjectId>Deep Sea Blast Yellow</ObjectId>
+      <Speed>55</Speed>
+      <Damage>100</Damage>
+      <Size>210</Size>
+      <LifetimeMS>3200</LifetimeMS>
+      <MultiHit />
+    </Projectile>
+    <KillStat stat="BeastKills" />
+    <KillStat stat="EncounterKills" />
+    <KillStat stat="GodKills" />
+    <DamageBasedXP />
+    <Presentation>
+      <Style id="SetAlt4">
+        <StyleStep altTextureId="4">SetAltTexture</StyleStep>
+      </Style>
+      <Style id="SetAlt2">
+        <StyleStep altTextureId="2">SetAltTexture</StyleStep>
+      </Style>
+      <Style id="SetAlt1">
+        <StyleStep altTextureId="1">SetAltTexture</StyleStep>
+      </Style>
+    </Presentation>
+    <Labels>Hermit God,ADEPT_ENCOUNTER</Labels>
+  </Object>
+  <Object type="0x5608" id="New Hermit Minion">
     <Class>Character</Class>
     <Group>New Hermit God Encounter</Group>
     <Enemy />
@@ -136619,6 +136671,11 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <BXP>4</BXP>
     <HitSound>monster/wooden_walls_hit</HitSound>
     <DeathSound>monster/stone_walls_death</DeathSound>
+    <DisplayId>Hat Minion</DisplayId>
+    <AnimatedTexture>
+      <File>oryxHordeChars8x8</File>
+      <Index>10</Index>
+    </AnimatedTexture>
     <Projectile id="0">
       <ObjectId>Snake Shot Yellow</ObjectId>
       <Damage>50</Damage>
@@ -136664,22 +136721,22 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <KillStat stat="NatureKills" />
   </Object>
   <Object type="0x560a" id="New Hermit God Tentacle">
-    <DisplayId>Hermit God Tentacle</DisplayId>
-    <AnimatedTexture>
-      <File>charsVeteran16x16</File>
-      <Index>11</Index>
-    </AnimatedTexture>
-    <AltTexture id="1">
-      <AnimatedTexture>
-        <File>charsVeteran16x16</File>
-        <Index>11</Index>
-      </AnimatedTexture>
-    </AltTexture>
     <Group>New Hermit God Encounter</Group>
     <Enemy />
     <Class>Character</Class>
     <ShadowSize>100</ShadowSize>
     <TrackLoot />
+    <DisplayId>Hat God Tentacle</DisplayId>
+    <AnimatedTexture>
+      <File>oryxHordeChars16x16</File>
+      <Index>26</Index>
+    </AnimatedTexture>
+    <AltTexture id="1">
+      <AnimatedTexture>
+        <File>oryxHordeChars16x16</File>
+        <Index>27</Index>
+      </AnimatedTexture>
+    </AltTexture>
     <HitSound>monster/dwarves_death</HitSound>
     <DeathSound>monster/flayers_hit</DeathSound>
     <MaxHitPoints>7500</MaxHitPoints>
@@ -136864,10 +136921,10 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
   <Object type="0x5613" id="New Water Mine">
     <Enemy />
     <Class>Character</Class>
-    <DisplayId>Water Mine</DisplayId>
+    <DisplayId>Ice Mine</DisplayId>
     <AnimatedTexture>
-      <File>charsVeteran16x16</File>
-      <Index>8</Index>
+      <File>oryxHordeChars16x16</File>
+      <Index>18</Index>
     </AnimatedTexture>
     <HitSound>monster/traps_hit</HitSound>
     <DeathSound>monster/traps_death</DeathSound>
@@ -136914,10 +136971,10 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
   <Object type="0x5615" id="New Beach Spectre">
     <Enemy />
     <Class>Character</Class>
-    <DisplayId>Beach Spectre</DisplayId>
+    <DisplayId>Ice Spectre</DisplayId>
     <AnimatedTexture>
-      <File>charsRookie8x8</File>
-      <Index>73</Index>
+      <File>oryxHordeChars8x8</File>
+      <Index>9</Index>
     </AnimatedTexture>
     <HitSound>monster/dragons_hit</HitSound>
     <DeathSound>monster/dragons_death</DeathSound>
@@ -136956,59 +137013,59 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
       <File>invisible</File>
       <Index>0</Index>
     </Texture>
-    <DisplayId>Tempest Cloud</DisplayId>
+    <DisplayId>Blizzard Cloud</DisplayId>
     <AltTexture id="1">
       <Texture>
-        <File>lofiObjBig</File>
-        <Index>0x33</Index>
+        <File>oryxHordeObjects16x16</File>
+        <Index>0x30</Index>
       </Texture>
     </AltTexture>
     <AltTexture id="2">
       <Texture>
-        <File>lofiObjBig</File>
-        <Index>0x33</Index>
+        <File>oryxHordeObjects16x16</File>
+        <Index>0x30</Index>
       </Texture>
     </AltTexture>
     <AltTexture id="3">
       <Texture>
-        <File>lofiObjBig</File>
-        <Index>0x34</Index>
+        <File>oryxHordeObjects16x16</File>
+        <Index>0x31</Index>
       </Texture>
     </AltTexture>
     <AltTexture id="4">
       <Texture>
-        <File>lofiObjBig</File>
-        <Index>0x35</Index>
+        <File>oryxHordeObjects16x16</File>
+        <Index>0x32</Index>
       </Texture>
     </AltTexture>
     <AltTexture id="5">
       <Texture>
-        <File>lofiObjBig</File>
-        <Index>0x36</Index>
+        <File>oryxHordeObjects16x16</File>
+        <Index>0x33</Index>
       </Texture>
     </AltTexture>
     <AltTexture id="6">
       <Texture>
-        <File>lofiObjBig</File>
-        <Index>0x37</Index>
+        <File>oryxHordeObjects16x16</File>
+        <Index>0x34</Index>
       </Texture>
     </AltTexture>
     <AltTexture id="7">
       <Texture>
-        <File>lofiObjBig</File>
-        <Index>0x38</Index>
+        <File>oryxHordeObjects16x16</File>
+        <Index>0x35</Index>
       </Texture>
     </AltTexture>
     <AltTexture id="8">
       <Texture>
-        <File>lofiObjBig</File>
-        <Index>0x39</Index>
+        <File>oryxHordeObjects16x16</File>
+        <Index>0x36</Index>
       </Texture>
     </AltTexture>
     <AltTexture id="9">
       <Texture>
-        <File>lofiObjBig</File>
-        <Index>0x3a</Index>
+        <File>oryxHordeObjects16x16</File>
+        <Index>0x37</Index>
       </Texture>
     </AltTexture>
     <Invincible />
@@ -137056,10 +137113,10 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
   </Object>
   <Object type="0x5618" id="New Vengeful Spirit">
     <Class>Character</Class>
-    <DisplayId>Vengeful Spirit</DisplayId>
+    <DisplayId>Glacial Spirit</DisplayId>
     <AnimatedTexture>
-      <File>charsVeteran16x16</File>
-      <Index>12</Index>
+      <File>oryxHordeChars16x16</File>
+      <Index>19</Index>
     </AnimatedTexture>
     <HitSound>monster/flaming_skulls_hit</HitSound>
     <DeathSound>monster/beholder_death</DeathSound>
@@ -137110,21 +137167,21 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
   <Object type="0x561a" id="New Ghost Ship">
     <Enemy />
     <Class>Character</Class>
-    <DisplayId>Ghost Ship</DisplayId>
+    <DisplayId>Frozen Ship</DisplayId>
     <AnimatedTexture>
-      <File>charsVeteran16x16</File>
-      <Index>7</Index>
+      <File>oryxHordeChars16x16</File>
+      <Index>16</Index>
     </AnimatedTexture>
     <AltTexture id="1">
       <AnimatedTexture>
-        <File>charsVeteran16x16</File>
-        <Index>6</Index>
+        <File>oryxHordeChars16x16</File>
+        <Index>17</Index>
       </AnimatedTexture>
     </AltTexture>
     <AltTexture id="2">
       <AnimatedTexture>
-        <File>charsVeteran16x16</File>
-        <Index>7</Index>
+        <File>oryxHordeChars16x16</File>
+        <Index>16</Index>
       </AnimatedTexture>
       <Effect particle="SwirlingMist" cooldown="0.2">XMLEffect</Effect>
     </AltTexture>
@@ -197790,6 +197847,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Cooldown>900</Cooldown>
     <BagType>2</BagType>
     <Activate hideEffect="true" cooldown="900" objectId="Dasher">Pet</Activate>
+    <Activate stat="SPD" amount="10" duration="30">StatBoostSelf</Activate>
     <OldSound>use_potion</OldSound>
     <feedPower>500</feedPower>
     <Soulbound />
@@ -197809,6 +197867,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Cooldown>900</Cooldown>
     <BagType>2</BagType>
     <Activate hideEffect="true" cooldown="900" objectId="Dancer">Pet</Activate>
+    <Activate stat="DEX" amount="10" duration="30">StatBoostSelf</Activate>
     <OldSound>use_potion</OldSound>
     <feedPower>500</feedPower>
     <Soulbound />
@@ -197828,6 +197887,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Cooldown>900</Cooldown>
     <BagType>2</BagType>
     <Activate hideEffect="true" cooldown="900" objectId="Prancer">Pet</Activate>
+    <Activate stat="WIS" amount="20" duration="30">StatBoostSelf</Activate>
     <OldSound>use_potion</OldSound>
     <feedPower>500</feedPower>
     <Soulbound />
@@ -197847,6 +197907,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Cooldown>900</Cooldown>
     <BagType>2</BagType>
     <Activate hideEffect="true" cooldown="900" objectId="Vixen">Pet</Activate>
+    <Activate stat="MAXHP" amount="100" duration="30">StatBoostSelf</Activate>
     <OldSound>use_potion</OldSound>
     <feedPower>500</feedPower>
     <Soulbound />
@@ -197867,6 +197928,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Cooldown>900</Cooldown>
     <BagType>2</BagType>
     <Activate hideEffect="true" cooldown="900" objectId="CupidReindeer">Pet</Activate>
+    <Activate stat="MAXMP" amount="100" duration="30">StatBoostSelf</Activate>
     <OldSound>use_potion</OldSound>
     <feedPower>500</feedPower>
     <Soulbound />
@@ -197886,6 +197948,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Cooldown>900</Cooldown>
     <BagType>2</BagType>
     <Activate hideEffect="true" cooldown="900" objectId="Comet">Pet</Activate>
+    <Activate stat="ATT" amount="10" duration="30">StatBoostSelf</Activate>
     <OldSound>use_potion</OldSound>
     <feedPower>500</feedPower>
     <Soulbound />
@@ -197905,6 +197968,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Cooldown>900</Cooldown>
     <BagType>2</BagType>
     <Activate hideEffect="true" cooldown="900" objectId="Donner">Pet</Activate>
+    <Activate stat="VIT" amount="20" duration="30">StatBoostSelf</Activate>
     <OldSound>use_potion</OldSound>
     <feedPower>500</feedPower>
     <Soulbound />
@@ -197924,6 +197988,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Cooldown>900</Cooldown>
     <BagType>2</BagType>
     <Activate hideEffect="true" cooldown="900" objectId="Rudolph">Pet</Activate>
+    <Activate stat="DEF" amount="10" duration="30">StatBoostSelf</Activate>
     <OldSound>use_potion</OldSound>
     <feedPower>500</feedPower>
     <Soulbound />
@@ -292639,7 +292704,39 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     </Texture>
     <AngleCorrection>1</AngleCorrection>
   </Object>
-  <Object type="0x4D2C" id="Pirate King's Cutlass Gold" collectionIcon="141">
+  <Object type="0x4D2C" id="Pirate King's Cutlass Not Gold" collectionIcon="141">
+    <DisplayId>Pirate King's Cutlass</DisplayId>
+    <Class>Equipment</Class>
+    <Item />
+    <PowerLevel>192</PowerLevel>
+    <Texture>
+      <File>lofiObjShiny</File>
+      <Index>2009</Index>
+    </Texture>
+    <SlotType>1</SlotType>
+    <Description>Used only by the pirates who would make themselves kings, this cutlass is said to be cursed as each Pirate King seems to be killed rather unexpectedly.</Description>
+    <Sound>weapon/glass_sword</Sound>
+    <Projectile id="0">
+      <ObjectId>Cutlass Bolt</ObjectId>
+      <Speed>150</Speed>
+      <MinDamage>180</MinDamage>
+      <MaxDamage>230</MaxDamage>
+      <LifetimeMS>220</LifetimeMS>
+    </Projectile>
+    <Subattack index="0" projectileId="0">
+      <NumProjectiles>1</NumProjectiles>
+      <RateOfFire>1.3</RateOfFire>
+    </Subattack>
+    <ActivateOnEquip stat="SPD" amount="3">IncrementStat</ActivateOnEquip>
+    <BagType>6</BagType>
+    <OldSound>bladeSwing</OldSound>
+    <feedPower>800</feedPower>
+    <XPBonus>6</XPBonus>
+    <UniqueID />
+    <EnchantmentSlots slotChance="1,1,1,1" seasonalSlotMod="1.05" forgeSlotMod="0.8" dustType="redDust" dustAmounts="50,65,80,100" enchantmentList="Default Enchantment Pool" />
+    <Labels>EQUIPMENT,WEAPON,SWORD,UT,TAB_UT,POWERTIER_B,TRADEABLE,XPBONUS,CUTLASS,ORG_DDOCKS</Labels>
+  </Object>
+  <Object type="0x4D30" id="Pirate King's Cutlass Gold" collectionIcon="141">
     <DisplayId>Pirate King's Cutlass</DisplayId>
     <Class>Equipment</Class>
     <Item />
@@ -293056,10 +293153,20 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
   </Object>
   <Object type="0x2B23" id="Deadwater Flintlock Shot Shiny">
     <Class>Projectile</Class>
-    <Texture>
-      <File>lofiObjShiny</File>
-      <Index>1043</Index>
-    </Texture>
+    <RandomTexture>
+      <Texture>
+        <File>lofiObjShiny</File>
+        <Index>2032</Index>
+      </Texture>
+      <Texture>
+        <File>lofiObjShiny</File>
+        <Index>2033</Index>
+      </Texture>
+      <Texture>
+        <File>lofiObjShiny</File>
+        <Index>2031</Index>
+      </Texture>
+    </RandomTexture>
   </Object>
   <Object id="Obsidian Lyre Shiny" type="0x2B24" collectionIcon="100">
     <DisplayId>Obsidian Lyre</DisplayId>
@@ -324966,7 +325073,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
       <Index>113</Index>
     </AnimatedTexture>
     <SlotType>10</SlotType>
-    <Description>An expert explorer of the ocean depths, nothing stops this fearless diver from uncovering the realms hidden secrets and forgotten relics buried deep in the sea.\n\nSkin Class: Paladin</Description>
+    <Description>An expert explorer of the ocean depths, nothing stops this fearless diver from uncovering the realms hidden secrets and Frozen Fragments buried deep in the sea.\n\nSkin Class: Paladin</Description>
     <Activate skinType="51722">UnlockSkin</Activate>
     <Consumable />
     <BagType>7</BagType>
@@ -329514,6 +329621,23 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <SlotType>10</SlotType>
     <Description>This Druid is properly dressed and ready to traverse into the desert in search for treasure!\n\nSkin Class: Druid</Description>
     <Activate skinType="64863">UnlockSkin</Activate>
+    <Consumable />
+    <BagType>7</BagType>
+    <Soulbound />
+    <feedPower>1000</feedPower>
+    <UniqueID />
+    <Track />
+  </Object>
+  <Object type="0x9E74" id="Mini Frozen Golem Wizard Skin">
+    <Class>Equipment</Class>
+    <Item />
+    <AnimatedTexture>
+      <File>playerskins</File>
+      <Index>1349</Index>
+    </AnimatedTexture>
+    <SlotType>10</SlotType>
+    <Description>A tiny frozen golem, carrying a spark of magic through the winter chill.\n\nSkin Class: Wizard</Description>
+    <Activate skinType="40563">UnlockSkin</Activate>
     <Consumable />
     <BagType>7</BagType>
     <Soulbound />
@@ -335411,6 +335535,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Track />
     <UniqueID />
     <Labels>TITLE,EQUIPMENT,CONSUMABLE,UT</Labels>
+    <Unobtainable />
   </Object>
   <Object type="0x9548" id="Witch Doctor Title Unlocker">
     <Class>Equipment</Class>
@@ -335428,6 +335553,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Track />
     <UniqueID />
     <Labels>TITLE,EQUIPMENT,CONSUMABLE,UT</Labels>
+    <Unobtainable />
   </Object>
   <Object type="0x9549" id="Sulfurous Speedster Title Unlocker">
     <Class>Equipment</Class>
@@ -335479,6 +335605,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Track />
     <UniqueID />
     <Labels>TITLE,EQUIPMENT,CONSUMABLE,UT</Labels>
+    <Unobtainable />
   </Object>
   <Object type="0x9552" id="Archivist of Valves Title Unlocker">
     <Class>Equipment</Class>
@@ -335496,6 +335623,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Track />
     <UniqueID />
     <Labels>TITLE,EQUIPMENT,CONSUMABLE,UT</Labels>
+    <Unobtainable />
   </Object>
   <Object type="0x9553" id="Hero of the Exoskeleton Title Unlocker">
     <Class>Equipment</Class>
@@ -341217,6 +341345,143 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <UniqueID />
     <Labels>EQUIPMENT,CONSUMABLE,UT</Labels>
   </Object>
+  <Object type="0xF9A7" id="WWizardST0" setType="0xF9A3" setName="Frozen Golem Wizard Set" collectionIcon="1">
+    <DisplayId>Frozen Golem Staff</DisplayId>
+    <Class>Equipment</Class>
+    <Item />
+    <PowerLevel>170</PowerLevel>
+    <Texture>
+      <File>lofiObj6</File>
+      <Index>1288</Index>
+    </Texture>
+    <SlotType>17</SlotType>
+    <Description>A staff carried by a frozen golem, fitted with a blue gem.</Description>
+    <RateOfFire>1</RateOfFire>
+    <Sound>weapon/wand_of_death</Sound>
+    <Projectile>
+      <ObjectId>Frozen Golem Staff Projectile</ObjectId>
+      <Speed>150</Speed>
+      <MinDamage>175</MinDamage>
+      <MaxDamage>210</MaxDamage>
+      <LifetimeMS>1600</LifetimeMS>
+      <Acceleration>-1000</Acceleration>
+      <AccelerationDelay>375</AccelerationDelay>
+      <SpeedClamp>0</SpeedClamp>
+      <Amplitude>0.2</Amplitude>
+      <Frequency>1.5</Frequency>
+      <Size>100</Size>
+    </Projectile>
+    <BagType>8</BagType>
+    <feedPower>800</feedPower>
+    <NumProjectiles>1</NumProjectiles>
+    <ArcGap>0</ArcGap>
+    <OldSound>magicShoot</OldSound>
+    <Soulbound />
+    <XPBonus>7</XPBonus>
+    <UniqueID />
+    <Labels>EQUIPMENT,WEAPON,STAFF,ST,TAB_ST,ST_WEAPON,STGEN_1,POWERTIER_SS,RESKIN,XPBONUS</Labels>
+    <EnchantmentSlots slotChance="0.5,0.375,0.25,0.125" seasonalSlotMod="1.05" forgeSlotMod="0.8" dustType="purpleDust" dustAmounts="50,65,80,100" enchantmentList="Default Enchantment Pool" />
+  </Object>
+  <Object type="0xF9A8" id="WWizardST1" setType="0xF9A3" setName="Frozen Golem Wizard Set" collectionIcon="1">
+    <DisplayId>Frozen Golem Spell</DisplayId>
+    <Class>Equipment</Class>
+    <Item />
+    <Texture>
+      <File>lofiObj6</File>
+      <Index>1290</Index>
+    </Texture>
+    <SlotType>11</SlotType>
+    <Description>A spell used to summon frozen golems.</Description>
+    <ExtraTooltipData>
+      <EffectInfo description="" name="With Frozen Golem Core" />
+      <EffectInfo description="Summon Shard Golem and Frost Golem for 4.8 seconds." name="" />
+      <EffectInfo description="5.8 seconds" name="Cooldown" />
+    </ExtraTooltipData>
+    <Sound>spell/magic_nova</Sound>
+    <Projectile>
+      <ObjectId>Frozen Golem Spell Projectile</ObjectId>
+      <Speed>0</Speed>
+      <MinDamage>85</MinDamage>
+      <MaxDamage>145</MaxDamage>
+      <LifetimeMS>2100</LifetimeMS>
+      <ArmorPiercing />
+      <Acceleration>200</Acceleration>
+      <AccelerationDelay>1000</AccelerationDelay>
+      <SpeedClamp>300</SpeedClamp>
+    </Projectile>
+    <OnPlayerAbilityActivate maxSpawnDistance="14.0" mustWear="0xF9AB" objectId="Frozen Golem Shard Summon" summonCost="0.0" lifeTime="0.0" proc="1" cooldown="5.8" targetMouse="true">SpawnCreep</OnPlayerAbilityActivate>
+    <OnPlayerAbilityActivate maxSpawnDistance="14.0" mustWear="0xF9AB" objectId="Frozen Golem Frost Summon" summonCost="0.0" lifeTime="0.0" proc="1" cooldown="5.8" targetMouse="true">SpawnCreep</OnPlayerAbilityActivate>
+    <Usable />
+    <BagType>8</BagType>
+    <ActivateOnEquip amount="20" stat="MAXMP">IncrementStat</ActivateOnEquip>
+    <ActivateOnEquip amount="5" stat="VIT">IncrementStat</ActivateOnEquip>
+    <feedPower>1000</feedPower>
+    <MpCost>90</MpCost>
+    <Activate numShots="16" scalingStat="WIS" statModScalingMin="42" statModDamage="2.3" statModNumShots="0.0667">BulletNova</Activate>
+    <MaxProjSpawnDist>13</MaxProjSpawnDist>
+    <Soulbound />
+    <XPBonus>7</XPBonus>
+    <UniqueID />
+    <SharedCooldownChannel id="8692" />
+    <Labels>EQUIPMENT,ABILITY,SPELL,STATMOD,ST,TAB_ST,ST_ABILITY,STGEN_1,POWERTIER_SS,RESKIN,XPBONUS,MPCOST</Labels>
+    <EnchantmentSlots slotChance="0.5,0.375,0.25,0.125" seasonalSlotMod="1.05" forgeSlotMod="0.8" dustType="purpleDust" dustAmounts="50,65,80,100" enchantmentList="Default Enchantment Pool" />
+  </Object>
+  <Object type="0xF9AA" id="WWizardST2" setType="0xF9A3" setName="Frozen Golem Wizard Set" collectionIcon="1">
+    <DisplayId>Thick Winter Coat</DisplayId>
+    <Class>Equipment</Class>
+    <Item />
+    <PowerLevel>82</PowerLevel>
+    <Texture>
+      <File>lofiObj6</File>
+      <Index>1291</Index>
+    </Texture>
+    <SlotType>14</SlotType>
+    <Description>A thick winter coat with a fur collar. Warm enough to work on frozen golems all day.</Description>
+    <ExtraTooltipData>
+      <EffectInfo description="Restore 100 mana when In Combat below 50% MP" name="On Shoot" />
+      <EffectInfo description="5 seconds" name="Cooldown" />
+    </ExtraTooltipData>
+    <ActivateOnEquip amount="60" stat="MAXHP">IncrementStat</ActivateOnEquip>
+    <ActivateOnEquip amount="50" stat="MAXMP">IncrementStat</ActivateOnEquip>
+    <ActivateOnEquip amount="10" stat="DEF">IncrementStat</ActivateOnEquip>
+    <ActivateOnEquip amount="5" stat="SPD">IncrementStat</ActivateOnEquip>
+    <OnPlayerShootActivate proc="1" amount="100" cooldown="5" manaMinThresholdRelative="0.5" requiredConditions="In Combat">Magic</OnPlayerShootActivate>
+    <BagType>8</BagType>
+    <feedPower>850</feedPower>
+    <Soulbound />
+    <XPBonus>6</XPBonus>
+    <UniqueID />
+    <SharedCooldownChannel id="8693" />
+    <Labels>EQUIPMENT,ARMOR,ROBE,SUMMONPOWERED,ST,TAB_ST,ST_ARMOR,STGEN_1,POWERTIER_S,RESKIN,XPBONUS</Labels>
+    <EnchantmentSlots slotChance="0.5,0.375,0.25,0.125" seasonalSlotMod="1.05" forgeSlotMod="0.8" dustType="purpleDust" dustAmounts="50,65,80,100" enchantmentList="Default Enchantment Pool" />
+  </Object>
+  <Object type="0xF9AB" id="WWizardST3" setType="0xF9A3" setName="Frozen Golem Wizard Set" collectionIcon="1">
+    <DisplayId>Frozen Golem Core</DisplayId>
+    <Class>Equipment</Class>
+    <Item />
+    <PowerLevel>60</PowerLevel>
+    <Texture>
+      <File>lofiObj6</File>
+      <Index>1292</Index>
+    </Texture>
+    <SlotType>9</SlotType>
+    <Description>A small golem core set in a ring. A blue light glows inside.</Description>
+    <ExtraTooltipData>
+      <EffectInfo description="Wearing Frozen Golem Spell with this ring allows you to summon Shard Golem and Frost Golem for 4.8 seconds." />
+      <EffectInfo description="5.8 seconds" name="Cooldown" />
+    </ExtraTooltipData>
+    <ActivateOnEquip amount="60" stat="MAXHP">IncrementStat</ActivateOnEquip>
+    <ActivateOnEquip amount="20" stat="MAXMP">IncrementStat</ActivateOnEquip>
+    <ActivateOnEquip amount="5" stat="DEF">IncrementStat</ActivateOnEquip>
+    <ActivateOnEquip amount="5" stat="SPD">IncrementStat</ActivateOnEquip>
+    <BagType>8</BagType>
+    <feedPower>750</feedPower>
+    <Soulbound />
+    <XPBonus>5</XPBonus>
+    <UniqueID />
+    <Labels>EQUIPMENT,RING,ST,TAB_ST,ST_RING,STGEN_1,POWERTIER_A,RESKIN,XPBONUS</Labels>
+    <EnchantmentSlots slotChance="0.5,0.375,0.25,0.125" seasonalSlotMod="1.05" forgeSlotMod="0.8" dustType="purpleDust" dustAmounts="50,65,80,100" enchantmentList="Default Enchantment Pool" />
+  </Object>
   <Object type="0x76f" id="Frozen Chest">
     <Group>Crystals</Group>
     <Enemy />
@@ -344697,7 +344962,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Labels>ENEMY,MINION</Labels>
   </Object>
   <Object type="0xb25c" id="Keyper Spawner">
-    <DisplayId>The Keyper</DisplayId>
+    <DisplayId>The Skeyper</DisplayId>
     <Class>GameObject</Class>
     <Enemy />
     <Invincible />
@@ -344722,18 +344987,80 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <DontFaceAttacks />
     <Level>20</Level>
     <TrackLoot />
+    <DisplayId>The Skeyper</DisplayId>
     <AnimatedTexture>
-      <File>crystalCaveChars16x16</File>
-      <Index>27</Index>
+      <File>chars16x16rEncounters</File>
+      <Index>163</Index>
     </AnimatedTexture>
     <AltTexture id="1">
       <AnimatedTexture>
-        <File>crystalCaveChars16x16</File>
-        <Index>29</Index>
+        <File>chars16x16rEncounters</File>
+        <Index>164</Index>
       </AnimatedTexture>
     </AltTexture>
-      --&gt;
-      <Size>1</Size><MaxHitPoints>50000</MaxHitPoints><Defense>25</Defense><Exp>2000</Exp><BXP>10000</BXP><HitSound>monster/pirate_king_hit</HitSound><DeathSound>monster/pirate_king_death</DeathSound><ParalyzeImmune /><PetrifyImmune /><StasisImmune /><StunImmune /><SlowImmune /><Projectile id="0"><ObjectId>Crystal Bolt</ObjectId><Speed>85</Speed><Damage>140</Damage><Size>100</Size><LifetimeMS>1800</LifetimeMS><MultiHit /><PassesCover /><ConditionEffect duration="4">Silenced</ConditionEffect></Projectile><Projectile id="1"><ObjectId>Keytastrophe</ObjectId><Speed>90</Speed><LifetimeMS>2500</LifetimeMS><Amplitude>0.5</Amplitude><Frequency>0.5</Frequency><Damage>100</Damage><Size>100</Size><MultiHit /><ArmorPiercing /><Boomerang /><PassesCover /></Projectile><Projectile id="2"><ObjectId>Yellow Big Spinner</ObjectId><Damage>20</Damage><Speed>75</Speed><LifetimeMS>1500</LifetimeMS><Size>120</Size><MultiHit /><PassesCover /><ConditionEffect duration="0.4">Paralyzed</ConditionEffect></Projectile><Projectile id="3"><ObjectId>White Big Spinner</ObjectId><Speed>30</Speed><LifetimeMS>4000</LifetimeMS><Damage>80</Damage><Size>90</Size><ConditionEffect duration="2">Slowed</ConditionEffect><MultiHit /></Projectile><HealthBarBoss radius="30" /><DamageBasedXP /><Labels>ENEMY,MINIBOSS,BOSSFIGHT,QUEST,STASISIMMUNE,TRACKLOOT</Labels><Presentation><Style id="SetAlt1"><StyleStep altTextureId="1">SetAltTexture</StyleStep></Style></Presentation></Object>
+    <Size>1</Size>
+    <MaxHitPoints>50000</MaxHitPoints>
+    <Defense>25</Defense>
+    <Exp>2000</Exp>
+    <BXP>10000</BXP>
+    <HitSound>monster/pirate_king_hit</HitSound>
+    <DeathSound>monster/pirate_king_death</DeathSound>
+    <ParalyzeImmune />
+    <PetrifyImmune />
+    <StasisImmune />
+    <StunImmune />
+    <SlowImmune />
+    <Projectile id="0">
+      <ObjectId>Crystal Bolt</ObjectId>
+      <Speed>85</Speed>
+      <Damage>140</Damage>
+      <Size>100</Size>
+      <LifetimeMS>1800</LifetimeMS>
+      <MultiHit />
+      <PassesCover />
+      <ConditionEffect duration="4">Silenced</ConditionEffect>
+    </Projectile>
+    <Projectile id="1">
+      <ObjectId>Keytastrophe</ObjectId>
+      <Speed>90</Speed>
+      <LifetimeMS>2500</LifetimeMS>
+      <Amplitude>0.5</Amplitude>
+      <Frequency>0.5</Frequency>
+      <Damage>100</Damage>
+      <Size>100</Size>
+      <MultiHit />
+      <ArmorPiercing />
+      <Boomerang />
+      <PassesCover />
+    </Projectile>
+    <Projectile id="2">
+      <ObjectId>Yellow Big Spinner</ObjectId>
+      <Damage>20</Damage>
+      <Speed>75</Speed>
+      <LifetimeMS>1500</LifetimeMS>
+      <Size>120</Size>
+      <MultiHit />
+      <PassesCover />
+      <ConditionEffect duration="0.4">Paralyzed</ConditionEffect>
+    </Projectile>
+    <Projectile id="3">
+      <ObjectId>White Big Spinner</ObjectId>
+      <Speed>30</Speed>
+      <LifetimeMS>4000</LifetimeMS>
+      <Damage>80</Damage>
+      <Size>90</Size>
+      <ConditionEffect duration="2">Slowed</ConditionEffect>
+      <MultiHit />
+    </Projectile>
+    <HealthBarBoss radius="30" />
+    <DamageBasedXP />
+    <Labels>ENEMY,MINIBOSS,BOSSFIGHT,QUEST,STASISIMMUNE,TRACKLOOT</Labels>
+    <Presentation>
+      <Style id="SetAlt1">
+        <StyleStep altTextureId="1">SetAltTexture</StyleStep>
+      </Style>
+    </Presentation>
+  </Object>
   <Object type="0x4b30" id="Prismimic Summoner">
     <Class>Character</Class>
     <Enemy />
@@ -348091,7 +348418,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Terrain>Mountains</Terrain>
   </Object>
   <Object type="0x80b9" id="The Appetizer Initiator">
-    <DisplayId>The Appetizer</DisplayId>
+    <DisplayId>The Santappetizer</DisplayId>
     <Class>GameObject</Class>
     <Enemy />
     <Invincible />
@@ -348111,9 +348438,10 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Quest />
     <Level>20</Level>
     <TrackLoot />
+    <DisplayId>The Santappetizer</DisplayId>
     <AnimatedTexture>
       <File>chars16x16rEncounters</File>
-      <Index>161</Index>
+      <Index>162</Index>
     </AnimatedTexture>
     <MaxHitPoints>150000</MaxHitPoints>
     <Defense>60</Defense>
@@ -348374,7 +348702,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Labels>ENEMY,MINION</Labels>
   </Object>
   <Object type="0x80bc" id="Pile of Power Pizza">
-    <DisplayId>The Appetizer</DisplayId>
+    <DisplayId>The Santappetizer</DisplayId>
     <Enemy />
     <Class>Character</Class>
     <TrackLoot />
@@ -348416,7 +348744,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <SpecialSpawn category="Swarm_Spirit_Snake_Spawner">Swarm Spirit Snake Spawner</SpecialSpawn>
   </Object>
   <Object type="0x80bd" id="Pile of Chocolate Cream Sandwich Cookie">
-    <DisplayId>The Appetizer</DisplayId>
+    <DisplayId>The Santappetizer</DisplayId>
     <Enemy />
     <Class>Character</Class>
     <TrackLoot />
@@ -348458,7 +348786,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <SpecialSpawn category="Swarm_Spirit_Snake_Spawner">Swarm Spirit Snake Spawner</SpecialSpawn>
   </Object>
   <Object type="0x80be" id="Pile of Grapes of Wrath">
-    <DisplayId>The Appetizer</DisplayId>
+    <DisplayId>The Santappetizer</DisplayId>
     <Enemy />
     <Class>Character</Class>
     <TrackLoot />
@@ -348500,7 +348828,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <SpecialSpawn category="Swarm_Spirit_Snake_Spawner">Swarm Spirit Snake Spawner</SpecialSpawn>
   </Object>
   <Object type="0x80bf" id="Pile of Superburger">
-    <DisplayId>The Appetizer</DisplayId>
+    <DisplayId>The Santappetizer</DisplayId>
     <Enemy />
     <Class>Character</Class>
     <TrackLoot />
@@ -348542,7 +348870,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <SpecialSpawn category="Swarm_Spirit_Snake_Spawner">Swarm Spirit Snake Spawner</SpecialSpawn>
   </Object>
   <Object type="0x80c0" id="Pile of Ambrosia">
-    <DisplayId>The Appetizer</DisplayId>
+    <DisplayId>The Santappetizer</DisplayId>
     <Enemy />
     <Class>Character</Class>
     <TrackLoot />
@@ -348584,7 +348912,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <SpecialSpawn category="Swarm_Spirit_Snake_Spawner">Swarm Spirit Snake Spawner</SpecialSpawn>
   </Object>
   <Object type="0x80c1" id="FoodPileSpawner">
-    <DisplayId>The Appetizer</DisplayId>
+    <DisplayId>The Santappetizer</DisplayId>
     <Class>GameObject</Class>
     <Enemy />
     <Invincible />
@@ -348597,7 +348925,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <NoMiniMap />
   </Object>
   <Object type="0x80c2" id="CircleAttackAnchor">
-    <DisplayId>The Appetizer</DisplayId>
+    <DisplayId>The Santappetizer</DisplayId>
     <Class>GameObject</Class>
     <Enemy />
     <Invincible />
@@ -348661,7 +348989,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Class>Character</Class>
     <Enemy />
     <NoMiniMap />
-    <DisplayId>The Appetizer</DisplayId>
+    <DisplayId>The Santappetizer</DisplayId>
     <Texture>
       <File>invisible</File>
       <Index>0</Index>
@@ -348830,7 +349158,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Labels>ENEMY,MINION</Labels>
   </Object>
   <Object type="0x80d3" id="BrownBomb">
-    <DisplayId>The Appetizer</DisplayId>
+    <DisplayId>The Santappetizer</DisplayId>
     <Class>GameObject</Class>
     <Enemy />
     <Invincible />
@@ -348900,7 +349228,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     </Presentation>
   </Object>
   <Object type="0x80d4" id="GreenBomb">
-    <DisplayId>The Appetizer</DisplayId>
+    <DisplayId>The Santappetizer</DisplayId>
     <Class>GameObject</Class>
     <Enemy />
     <Invincible />
@@ -348970,7 +349298,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     </Presentation>
   </Object>
   <Object type="0x80ed" id="SpirographAnchor">
-    <DisplayId>The Appetizer</DisplayId>
+    <DisplayId>The Santappetizer</DisplayId>
     <Class>GameObject</Class>
     <Enemy />
     <Invincible />
@@ -352888,7 +353216,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Labels>Event Portals</Labels>
   </Object>
   <Object type="0x7217" id="Loot Goblin">
-    <DisplayId>Loot Broom</DisplayId>
+    <DisplayId>Loot Elf</DisplayId>
     <Class>Character</Class>
     <Enemy />
     <Exp>195</Exp>
@@ -352900,7 +353228,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <TrackLoot />
     <AnimatedTexture>
       <File>oryxHordeChars16x16</File>
-      <Index>92</Index>
+      <Index>50</Index>
     </AnimatedTexture>
     <MaxHitPoints>15500</MaxHitPoints>
     <BXP>926</BXP>
@@ -364624,10 +364952,10 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <KillStat stat="GodKills" />
     <DamageBasedXP />
     <Labels>ENEMY,BOSS,BOSSFIGHT,BEAST,GOD,QUEST,TRACKLOOT,STGEMDROP,HPSCALEONENTRY,AMULET_VETERAN</Labels>
-    <SpecialSpawn category="Bis">PrC Gigantic Cave Portal</SpecialSpawn>
+    <SpecialSpawn category="Bis">Primordial Cavern Portal</SpecialSpawn>
     <SpecialSpawn category="Chef">Superburger</SpecialSpawn>
     <SpecialSpawn category="PetCollector">Rare Penguin Egg</SpecialSpawn>
-    <SpecialSpawn category="Generous">Crystallized Quest Chest Item</SpecialSpawn>
+    <SpecialSpawn category="Generous">Primordial Quest Chest Item</SpecialSpawn>
     <SpecialSpawn category="NobleBoss">Court of Oryx Portal</SpecialSpawn>
     <SpecialSpawn category="Dimitus">Dimitus</SpecialSpawn>
     <SpecialSpawn category="Prismimic">Prismimic Summoner</SpecialSpawn>
@@ -474117,9 +474445,13 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
   <Object type="0x2005" id="Craig, Intern of the Mad God">
     <Class>Character</Class>
     <AnimatedTexture>
-      <File>spriteWorldChars8x8</File>
-      <Index>3</Index>
+      <File>oryxHordeChars8x8</File>
+      <Index>21</Index>
     </AnimatedTexture>
+    <HitSound>monster/slimes_death</HitSound>
+    <DeathSound>monster/flying_brain_death</DeathSound>
+    <Size>100</Size>
+    <ShadowSize>50</ShadowSize>
   </Object>
   <Object type="0x2006" id="Dungeon placer A">
     <Class>GameObject</Class>
@@ -502360,7 +502692,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Labels>ENEMY,MINION</Labels>
   </Object>
   <Object type="0x4636" id="New Keyper Spawner">
-    <DisplayId>The Keyper</DisplayId>
+    <DisplayId>The Skeyper</DisplayId>
     <Class>GameObject</Class>
     <Enemy />
     <Invincible />
@@ -558814,10 +559146,10 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <DisplayId>Oryx the Mad God</DisplayId>
     <Enemy />
     <Class>Character</Class>
-    <AnimatedTexture>
-      <File>chars16x16dEncounters2</File>
-      <Index>37</Index>
-    </AnimatedTexture>
+    <Texture>
+      <File>d3LofiObjEmbed16</File>
+      <Index>0x19</Index>
+    </Texture>
     <MinimapIcon piece="Boss" />
     <HitSound>monster/oryx_hit</HitSound>
     <DeathSound>monster/oryx_death</DeathSound>
@@ -571144,8 +571476,8 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
   <Object type="0xb4dd" id="O3 Benefactor">
     <Class>GameObject</Class>
     <AnimatedTexture>
-      <File>d3Chars8x8rEmbed</File>
-      <Index>19</Index>
+      <File>oryxHordeChars8x8</File>
+      <Index>21</Index>
     </AnimatedTexture>
   </Object>
   <Object type="0xb4de" id="O3 Benefactor Portal">
@@ -581468,10 +581800,10 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <DisplayId>Oryx the Mad God</DisplayId>
     <Enemy />
     <Class>Character</Class>
-    <Texture>
-      <File>lofiChar16x16</File>
-      <Index>0x54</Index>
-    </Texture>
+    <AnimatedTexture>
+      <File>oryxHordeChars16x16</File>
+      <Index>30</Index>
+    </AnimatedTexture>
     <MinimapIcon piece="Boss" />
     <HitSound>monster/oryx_hit</HitSound>
     <DeathSound>monster/oryx_death</DeathSound>
@@ -586127,6 +586459,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <StunImmune />
     <ParalyzeImmune />
     <PetrifyImmune />
+    <Encounter terrain="EternalFrost" aliveMax="1" />
     <Color>0x8F04A8</Color>
     <MinimapIcon piece="Boss" />
     <Projectile id="0">
@@ -652494,6 +652827,46 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
       <Index>503</Index>
     </Texture>
   </Object>
+  <Object type="0xF9AE" id="Frozen Golem Staff Projectile">
+    <Class>Projectile</Class>
+    <Texture>
+      <File>lofiObj6</File>
+      <Index>1293</Index>
+    </Texture>
+    <AngleCorrection>1</AngleCorrection>
+  </Object>
+  <Object type="0xF9AF" id="Frozen Golem Spell Projectile">
+    <Class>Projectile</Class>
+    <Texture>
+      <File>lofiObj6</File>
+      <Index>1294</Index>
+    </Texture>
+    <AngleCorrection>1</AngleCorrection>
+  </Object>
+  <Object type="0xF9B0" id="Frozen Golem Staff Projectile Big">
+    <Class>Projectile</Class>
+    <Texture>
+      <File>lofiObj6</File>
+      <Index>1296</Index>
+    </Texture>
+    <AngleCorrection>1</AngleCorrection>
+  </Object>
+  <Object type="0xF9B1" id="Frozen Golem Shard Projectile">
+    <Class>Projectile</Class>
+    <Texture>
+      <File>lofiObj6</File>
+      <Index>1297</Index>
+    </Texture>
+    <AngleCorrection>1</AngleCorrection>
+  </Object>
+  <Object type="0xF9B2" id="Frozen Golem Frost Projectile">
+    <Class>Projectile</Class>
+    <Texture>
+      <File>lofiObj6</File>
+      <Index>1299</Index>
+    </Texture>
+    <Rotation>80</Rotation>
+  </Object>
   <Object type="0x7443" id="Puppet Theatre Boss Spawn">
     <Class>GameObject</Class>
     <Texture>
@@ -701221,6 +701594,28 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
       <Index>1041</Index>
     </AnimatedTexture>
     <PlayerClassType>0x0333</PlayerClassType>
+    <NoSkinSelect />
+  </Object>
+  <Object type="0x9E73" id="Mini Frozen Golem Wizard">
+    <Skin />
+    <Class>Skin</Class>
+    <AnimatedTexture>
+      <File>playerskins</File>
+      <Index>1349</Index>
+    </AnimatedTexture>
+    <PlayerClassType>0x030e</PlayerClassType>
+    <ItemTier>4</ItemTier>
+    <NoSkinSelect />
+  </Object>
+  <Object type="0xF9B7" id="Frozen Golem Wizard Set Skin">
+    <Skin />
+    <Class>Skin</Class>
+    <AnimatedTexture>
+      <File>playerskins16</File>
+      <Index>797</Index>
+    </AnimatedTexture>
+    <PlayerClassType>0x030e</PlayerClassType>
+    <UnlockSpecial>Set Skin</UnlockSpecial>
     <NoSkinSelect />
   </Object>
   <Object type="0x1731" id="Stheno Summoner">
@@ -857020,6 +857415,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <TitleTier>1</TitleTier>
     <UnlockRequirement>Unlocked in the second season of the Battle Pass.</UnlockRequirement>
     <TitleType>Full</TitleType>
+    <Unobtainable />
   </Object>
   <Object type="0x9a20" id="Title_Witch_Doctor">
     <Title />
@@ -857028,6 +857424,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <TitleTier>1</TitleTier>
     <UnlockRequirement>Unlocked in the second season of the Battle Pass.</UnlockRequirement>
     <TitleType>Full</TitleType>
+    <Unobtainable />
   </Object>
   <Object type="0x9a21" id="Title_Swamp">
     <Title />
@@ -857072,6 +857469,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <TitleTier>1</TitleTier>
     <UnlockRequirement>Unlocked in the third season of the Battle Pass.</UnlockRequirement>
     <TitleType>Full</TitleType>
+    <Unobtainable />
   </Object>
   <Object type="0x9a26" id="Title_Archivist_of_Valves">
     <Title />
@@ -857080,6 +857478,7 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <TitleTier>1</TitleTier>
     <UnlockRequirement>Unlocked in the third season of the Battle Pass.</UnlockRequirement>
     <TitleType>Full</TitleType>
+    <Unobtainable />
   </Object>
   <Object type="0x9a27" id="Title_Hero_of_the_Exoskeleton">
     <Title />
@@ -933615,6 +934014,666 @@ A dubious candy that specially made by a certain witch. Contains strange ingredi
     <Consumable />
     <Treasure />
     <Track />
+  </Object>
+  <Object type="0xfd41" id="Frozen Fragments x1">
+    <Class>Equipment</Class>
+    <Item />
+    <Texture>
+      <File>d2LofiObjEmbed</File>
+      <Index>2110</Index>
+    </Texture>
+    <SlotType>10</SlotType>
+    <Description>Consume the token to gain campaign points.</Description>
+    <Quantity>1</Quantity>
+    <ExtraTooltipData>
+      <EffectInfo name="Stack limit" description="30" />
+      <EffectInfo name="Event" description="Oryxmas 2026" />
+      <EffectInfo name="Info" description="When consumed, wait for the notification popup!" />
+    </ExtraTooltipData>
+    <Soulbound />
+    <Activate amount="5">GrantSupporterPoints</Activate>
+    <BagType>2</BagType>
+    <Treasure />
+    <Track />
+    <Consumable />
+  </Object>
+  <Object type="0xfd42" id="Frozen Fragments x2">
+    <Class>Equipment</Class>
+    <Item />
+    <Texture>
+      <File>d2LofiObjEmbed</File>
+      <Index>2110</Index>
+    </Texture>
+    <SlotType>10</SlotType>
+    <Description>Consume the token to gain campaign points.</Description>
+    <Quantity>2</Quantity>
+    <ExtraTooltipData>
+      <EffectInfo name="Stack limit" description="30" />
+      <EffectInfo name="Event" description="Oryxmas 2026" />
+      <EffectInfo name="Info" description="When consumed, wait for the notification popup!" />
+    </ExtraTooltipData>
+    <Soulbound />
+    <Activate amount="10">GrantSupporterPoints</Activate>
+    <BagType>2</BagType>
+    <Treasure />
+    <Track />
+    <Consumable />
+  </Object>
+  <Object type="0xfd43" id="Frozen Fragments x3">
+    <Class>Equipment</Class>
+    <Item />
+    <Texture>
+      <File>d2LofiObjEmbed</File>
+      <Index>2110</Index>
+    </Texture>
+    <SlotType>10</SlotType>
+    <Description>Consume the token to gain campaign points.</Description>
+    <Quantity>3</Quantity>
+    <ExtraTooltipData>
+      <EffectInfo name="Stack limit" description="30" />
+      <EffectInfo name="Event" description="Oryxmas 2026" />
+      <EffectInfo name="Info" description="When consumed, wait for the notification popup!" />
+    </ExtraTooltipData>
+    <Soulbound />
+    <Activate amount="15">GrantSupporterPoints</Activate>
+    <BagType>2</BagType>
+    <Treasure />
+    <Track />
+    <Consumable />
+  </Object>
+  <Object type="0xfd44" id="Frozen Fragments x4">
+    <Class>Equipment</Class>
+    <Item />
+    <Texture>
+      <File>d2LofiObjEmbed</File>
+      <Index>2110</Index>
+    </Texture>
+    <SlotType>10</SlotType>
+    <Description>Consume the token to gain campaign points.</Description>
+    <Quantity>4</Quantity>
+    <ExtraTooltipData>
+      <EffectInfo name="Stack limit" description="30" />
+      <EffectInfo name="Event" description="Oryxmas 2026" />
+      <EffectInfo name="Info" description="When consumed, wait for the notification popup!" />
+    </ExtraTooltipData>
+    <Soulbound />
+    <Activate amount="20">GrantSupporterPoints</Activate>
+    <BagType>2</BagType>
+    <Treasure />
+    <Track />
+    <Consumable />
+  </Object>
+  <Object type="0xfd45" id="Frozen Fragments x5">
+    <Class>Equipment</Class>
+    <Item />
+    <Texture>
+      <File>d2LofiObjEmbed</File>
+      <Index>2110</Index>
+    </Texture>
+    <SlotType>10</SlotType>
+    <Description>Consume the token to gain campaign points.</Description>
+    <Quantity>5</Quantity>
+    <ExtraTooltipData>
+      <EffectInfo name="Stack limit" description="30" />
+      <EffectInfo name="Event" description="Oryxmas 2026" />
+      <EffectInfo name="Info" description="When consumed, wait for the notification popup!" />
+    </ExtraTooltipData>
+    <Soulbound />
+    <Activate amount="25">GrantSupporterPoints</Activate>
+    <BagType>2</BagType>
+    <Treasure />
+    <Track />
+    <Consumable />
+  </Object>
+  <Object type="0xfd46" id="Frozen Fragments x6">
+    <Class>Equipment</Class>
+    <Item />
+    <Texture>
+      <File>d2LofiObjEmbed</File>
+      <Index>2110</Index>
+    </Texture>
+    <SlotType>10</SlotType>
+    <Description>Consume the token to gain campaign points.</Description>
+    <Quantity>6</Quantity>
+    <ExtraTooltipData>
+      <EffectInfo name="Stack limit" description="30" />
+      <EffectInfo name="Event" description="Oryxmas 2026" />
+      <EffectInfo name="Info" description="When consumed, wait for the notification popup!" />
+    </ExtraTooltipData>
+    <Soulbound />
+    <Activate amount="30">GrantSupporterPoints</Activate>
+    <BagType>2</BagType>
+    <Treasure />
+    <Track />
+    <Consumable />
+  </Object>
+  <Object type="0xfd47" id="Frozen Fragments x7">
+    <Class>Equipment</Class>
+    <Item />
+    <Texture>
+      <File>d2LofiObjEmbed</File>
+      <Index>2110</Index>
+    </Texture>
+    <SlotType>10</SlotType>
+    <Description>Consume the token to gain campaign points.</Description>
+    <Quantity>7</Quantity>
+    <ExtraTooltipData>
+      <EffectInfo name="Stack limit" description="30" />
+      <EffectInfo name="Event" description="Oryxmas 2026" />
+      <EffectInfo name="Info" description="When consumed, wait for the notification popup!" />
+    </ExtraTooltipData>
+    <Soulbound />
+    <Activate amount="35">GrantSupporterPoints</Activate>
+    <BagType>2</BagType>
+    <Treasure />
+    <Track />
+    <Consumable />
+  </Object>
+  <Object type="0xfd48" id="Frozen Fragments x8">
+    <Class>Equipment</Class>
+    <Item />
+    <Texture>
+      <File>d2LofiObjEmbed</File>
+      <Index>2110</Index>
+    </Texture>
+    <SlotType>10</SlotType>
+    <Description>Consume the token to gain campaign points.</Description>
+    <Quantity>8</Quantity>
+    <ExtraTooltipData>
+      <EffectInfo name="Stack limit" description="30" />
+      <EffectInfo name="Event" description="Oryxmas 2026" />
+      <EffectInfo name="Info" description="When consumed, wait for the notification popup!" />
+    </ExtraTooltipData>
+    <Soulbound />
+    <Activate amount="40">GrantSupporterPoints</Activate>
+    <BagType>2</BagType>
+    <Treasure />
+    <Track />
+    <Consumable />
+  </Object>
+  <Object type="0xfd49" id="Frozen Fragments x9">
+    <Class>Equipment</Class>
+    <Item />
+    <Texture>
+      <File>d2LofiObjEmbed</File>
+      <Index>2110</Index>
+    </Texture>
+    <SlotType>10</SlotType>
+    <Description>Consume the token to gain campaign points.</Description>
+    <Quantity>9</Quantity>
+    <ExtraTooltipData>
+      <EffectInfo name="Stack limit" description="30" />
+      <EffectInfo name="Event" description="Oryxmas 2026" />
+      <EffectInfo name="Info" description="When consumed, wait for the notification popup!" />
+    </ExtraTooltipData>
+    <Soulbound />
+    <Activate amount="45">GrantSupporterPoints</Activate>
+    <BagType>2</BagType>
+    <Treasure />
+    <Track />
+    <Consumable />
+  </Object>
+  <Object type="0xfd4a" id="Frozen Fragments x10">
+    <Class>Equipment</Class>
+    <Item />
+    <Texture>
+      <File>d2LofiObjEmbed</File>
+      <Index>2110</Index>
+    </Texture>
+    <SlotType>10</SlotType>
+    <Description>Consume the token to gain campaign points.</Description>
+    <Quantity>10</Quantity>
+    <ExtraTooltipData>
+      <EffectInfo name="Stack limit" description="30" />
+      <EffectInfo name="Event" description="Oryxmas 2026" />
+      <EffectInfo name="Info" description="When consumed, wait for the notification popup!" />
+    </ExtraTooltipData>
+    <Soulbound />
+    <Activate amount="50">GrantSupporterPoints</Activate>
+    <BagType>2</BagType>
+    <Treasure />
+    <Track />
+    <Consumable />
+  </Object>
+  <Object type="0xfd4b" id="Frozen Fragments x11">
+    <Class>Equipment</Class>
+    <Item />
+    <Texture>
+      <File>d2LofiObjEmbed</File>
+      <Index>2110</Index>
+    </Texture>
+    <SlotType>10</SlotType>
+    <Description>Consume the token to gain campaign points.</Description>
+    <Quantity>11</Quantity>
+    <ExtraTooltipData>
+      <EffectInfo name="Stack limit" description="30" />
+      <EffectInfo name="Event" description="Oryxmas 2026" />
+      <EffectInfo name="Info" description="When consumed, wait for the notification popup!" />
+    </ExtraTooltipData>
+    <Soulbound />
+    <Activate amount="55">GrantSupporterPoints</Activate>
+    <BagType>2</BagType>
+    <Treasure />
+    <Track />
+    <Consumable />
+  </Object>
+  <Object type="0xfd4c" id="Frozen Fragments x12">
+    <Class>Equipment</Class>
+    <Item />
+    <Texture>
+      <File>d2LofiObjEmbed</File>
+      <Index>2110</Index>
+    </Texture>
+    <SlotType>10</SlotType>
+    <Description>Consume the token to gain campaign points.</Description>
+    <Quantity>12</Quantity>
+    <ExtraTooltipData>
+      <EffectInfo name="Stack limit" description="30" />
+      <EffectInfo name="Event" description="Oryxmas 2026" />
+      <EffectInfo name="Info" description="When consumed, wait for the notification popup!" />
+    </ExtraTooltipData>
+    <Soulbound />
+    <Activate amount="60">GrantSupporterPoints</Activate>
+    <BagType>2</BagType>
+    <Treasure />
+    <Track />
+    <Consumable />
+  </Object>
+  <Object type="0xfd4d" id="Frozen Fragments x13">
+    <Class>Equipment</Class>
+    <Item />
+    <Texture>
+      <File>d2LofiObjEmbed</File>
+      <Index>2110</Index>
+    </Texture>
+    <SlotType>10</SlotType>
+    <Description>Consume the token to gain campaign points.</Description>
+    <Quantity>13</Quantity>
+    <ExtraTooltipData>
+      <EffectInfo name="Stack limit" description="30" />
+      <EffectInfo name="Event" description="Oryxmas 2026" />
+      <EffectInfo name="Info" description="When consumed, wait for the notification popup!" />
+    </ExtraTooltipData>
+    <Soulbound />
+    <Activate amount="65">GrantSupporterPoints</Activate>
+    <BagType>2</BagType>
+    <Treasure />
+    <Track />
+    <Consumable />
+  </Object>
+  <Object type="0xfd4e" id="Frozen Fragments x14">
+    <Class>Equipment</Class>
+    <Item />
+    <Texture>
+      <File>d2LofiObjEmbed</File>
+      <Index>2110</Index>
+    </Texture>
+    <SlotType>10</SlotType>
+    <Description>Consume the token to gain campaign points.</Description>
+    <Quantity>14</Quantity>
+    <ExtraTooltipData>
+      <EffectInfo name="Stack limit" description="30" />
+      <EffectInfo name="Event" description="Oryxmas 2026" />
+      <EffectInfo name="Info" description="When consumed, wait for the notification popup!" />
+    </ExtraTooltipData>
+    <Soulbound />
+    <Activate amount="70">GrantSupporterPoints</Activate>
+    <BagType>2</BagType>
+    <Treasure />
+    <Track />
+    <Consumable />
+  </Object>
+  <Object type="0xfd4f" id="Frozen Fragments x15">
+    <Class>Equipment</Class>
+    <Item />
+    <Texture>
+      <File>d2LofiObjEmbed</File>
+      <Index>2110</Index>
+    </Texture>
+    <SlotType>10</SlotType>
+    <Description>Consume the token to gain campaign points.</Description>
+    <Quantity>15</Quantity>
+    <ExtraTooltipData>
+      <EffectInfo name="Stack limit" description="30" />
+      <EffectInfo name="Event" description="Oryxmas 2026" />
+      <EffectInfo name="Info" description="When consumed, wait for the notification popup!" />
+    </ExtraTooltipData>
+    <Soulbound />
+    <Activate amount="75">GrantSupporterPoints</Activate>
+    <BagType>2</BagType>
+    <Treasure />
+    <Track />
+    <Consumable />
+  </Object>
+  <Object type="0xfd50" id="Frozen Fragments x16">
+    <Class>Equipment</Class>
+    <Item />
+    <Texture>
+      <File>d2LofiObjEmbed</File>
+      <Index>2110</Index>
+    </Texture>
+    <SlotType>10</SlotType>
+    <Description>Consume the token to gain campaign points.</Description>
+    <Quantity>16</Quantity>
+    <ExtraTooltipData>
+      <EffectInfo name="Stack limit" description="30" />
+      <EffectInfo name="Event" description="Oryxmas 2026" />
+      <EffectInfo name="Info" description="When consumed, wait for the notification popup!" />
+    </ExtraTooltipData>
+    <Soulbound />
+    <Activate amount="80">GrantSupporterPoints</Activate>
+    <BagType>2</BagType>
+    <Treasure />
+    <Track />
+    <Consumable />
+  </Object>
+  <Object type="0xfd51" id="Frozen Fragments x17">
+    <Class>Equipment</Class>
+    <Item />
+    <Texture>
+      <File>d2LofiObjEmbed</File>
+      <Index>2110</Index>
+    </Texture>
+    <SlotType>10</SlotType>
+    <Description>Consume the token to gain campaign points.</Description>
+    <Quantity>17</Quantity>
+    <ExtraTooltipData>
+      <EffectInfo name="Stack limit" description="30" />
+      <EffectInfo name="Event" description="Oryxmas 2026" />
+      <EffectInfo name="Info" description="When consumed, wait for the notification popup!" />
+    </ExtraTooltipData>
+    <Soulbound />
+    <Activate amount="85">GrantSupporterPoints</Activate>
+    <BagType>2</BagType>
+    <Treasure />
+    <Track />
+    <Consumable />
+  </Object>
+  <Object type="0xfd52" id="Frozen Fragments x18">
+    <Class>Equipment</Class>
+    <Item />
+    <Texture>
+      <File>d2LofiObjEmbed</File>
+      <Index>2110</Index>
+    </Texture>
+    <SlotType>10</SlotType>
+    <Description>Consume the token to gain campaign points.</Description>
+    <Quantity>18</Quantity>
+    <ExtraTooltipData>
+      <EffectInfo name="Stack limit" description="30" />
+      <EffectInfo name="Event" description="Oryxmas 2026" />
+      <EffectInfo name="Info" description="When consumed, wait for the notification popup!" />
+    </ExtraTooltipData>
+    <Soulbound />
+    <Activate amount="90">GrantSupporterPoints</Activate>
+    <BagType>2</BagType>
+    <Treasure />
+    <Track />
+    <Consumable />
+  </Object>
+  <Object type="0xfd53" id="Frozen Fragments x19">
+    <Class>Equipment</Class>
+    <Item />
+    <Texture>
+      <File>d2LofiObjEmbed</File>
+      <Index>2110</Index>
+    </Texture>
+    <SlotType>10</SlotType>
+    <Description>Consume the token to gain campaign points.</Description>
+    <Quantity>19</Quantity>
+    <ExtraTooltipData>
+      <EffectInfo name="Stack limit" description="30" />
+      <EffectInfo name="Event" description="Oryxmas 2026" />
+      <EffectInfo name="Info" description="When consumed, wait for the notification popup!" />
+    </ExtraTooltipData>
+    <Soulbound />
+    <Activate amount="95">GrantSupporterPoints</Activate>
+    <BagType>2</BagType>
+    <Treasure />
+    <Track />
+    <Consumable />
+  </Object>
+  <Object type="0xfd54" id="Frozen Fragments x20">
+    <Class>Equipment</Class>
+    <Item />
+    <Texture>
+      <File>d2LofiObjEmbed</File>
+      <Index>2110</Index>
+    </Texture>
+    <SlotType>10</SlotType>
+    <Description>Consume the token to gain campaign points.</Description>
+    <Quantity>20</Quantity>
+    <ExtraTooltipData>
+      <EffectInfo name="Stack limit" description="30" />
+      <EffectInfo name="Event" description="Oryxmas 2026" />
+      <EffectInfo name="Info" description="When consumed, wait for the notification popup!" />
+    </ExtraTooltipData>
+    <Soulbound />
+    <Activate amount="100">GrantSupporterPoints</Activate>
+    <BagType>2</BagType>
+    <Treasure />
+    <Track />
+    <Consumable />
+  </Object>
+  <Object type="0xfd55" id="Frozen Fragments x21">
+    <Class>Equipment</Class>
+    <Item />
+    <Texture>
+      <File>d2LofiObjEmbed</File>
+      <Index>2110</Index>
+    </Texture>
+    <SlotType>10</SlotType>
+    <Description>Consume the token to gain campaign points.</Description>
+    <Quantity>21</Quantity>
+    <ExtraTooltipData>
+      <EffectInfo name="Stack limit" description="30" />
+      <EffectInfo name="Event" description="Oryxmas 2026" />
+      <EffectInfo name="Info" description="When consumed, wait for the notification popup!" />
+    </ExtraTooltipData>
+    <Soulbound />
+    <Activate amount="105">GrantSupporterPoints</Activate>
+    <BagType>2</BagType>
+    <Treasure />
+    <Track />
+    <Consumable />
+  </Object>
+  <Object type="0xfd56" id="Frozen Fragments x22">
+    <Class>Equipment</Class>
+    <Item />
+    <Texture>
+      <File>d2LofiObjEmbed</File>
+      <Index>2110</Index>
+    </Texture>
+    <SlotType>10</SlotType>
+    <Description>Consume the token to gain campaign points.</Description>
+    <Quantity>22</Quantity>
+    <ExtraTooltipData>
+      <EffectInfo name="Stack limit" description="30" />
+      <EffectInfo name="Event" description="Oryxmas 2026" />
+      <EffectInfo name="Info" description="When consumed, wait for the notification popup!" />
+    </ExtraTooltipData>
+    <Soulbound />
+    <Activate amount="110">GrantSupporterPoints</Activate>
+    <BagType>2</BagType>
+    <Treasure />
+    <Track />
+    <Consumable />
+  </Object>
+  <Object type="0xfd57" id="Frozen Fragments x23">
+    <Class>Equipment</Class>
+    <Item />
+    <Texture>
+      <File>d2LofiObjEmbed</File>
+      <Index>2110</Index>
+    </Texture>
+    <SlotType>10</SlotType>
+    <Description>Consume the token to gain campaign points.</Description>
+    <Quantity>23</Quantity>
+    <ExtraTooltipData>
+      <EffectInfo name="Stack limit" description="30" />
+      <EffectInfo name="Event" description="Oryxmas 2026" />
+      <EffectInfo name="Info" description="When consumed, wait for the notification popup!" />
+    </ExtraTooltipData>
+    <Soulbound />
+    <Activate amount="115">GrantSupporterPoints</Activate>
+    <BagType>2</BagType>
+    <Treasure />
+    <Track />
+    <Consumable />
+  </Object>
+  <Object type="0xfd58" id="Frozen Fragments x24">
+    <Class>Equipment</Class>
+    <Item />
+    <Texture>
+      <File>d2LofiObjEmbed</File>
+      <Index>2110</Index>
+    </Texture>
+    <SlotType>10</SlotType>
+    <Description>Consume the token to gain campaign points.</Description>
+    <Quantity>24</Quantity>
+    <ExtraTooltipData>
+      <EffectInfo name="Stack limit" description="30" />
+      <EffectInfo name="Event" description="Oryxmas 2026" />
+      <EffectInfo name="Info" description="When consumed, wait for the notification popup!" />
+    </ExtraTooltipData>
+    <Soulbound />
+    <Activate amount="120">GrantSupporterPoints</Activate>
+    <BagType>2</BagType>
+    <Treasure />
+    <Track />
+    <Consumable />
+  </Object>
+  <Object type="0xfd59" id="Frozen Fragments x25">
+    <Class>Equipment</Class>
+    <Item />
+    <Texture>
+      <File>d2LofiObjEmbed</File>
+      <Index>2110</Index>
+    </Texture>
+    <SlotType>10</SlotType>
+    <Description>Consume the token to gain campaign points.</Description>
+    <Quantity>25</Quantity>
+    <ExtraTooltipData>
+      <EffectInfo name="Stack limit" description="30" />
+      <EffectInfo name="Event" description="Oryxmas 2026" />
+      <EffectInfo name="Info" description="When consumed, wait for the notification popup!" />
+    </ExtraTooltipData>
+    <Soulbound />
+    <Activate amount="125">GrantSupporterPoints</Activate>
+    <BagType>2</BagType>
+    <Treasure />
+    <Track />
+    <Consumable />
+  </Object>
+  <Object type="0xfd5a" id="Frozen Fragments x26">
+    <Class>Equipment</Class>
+    <Item />
+    <Texture>
+      <File>d2LofiObjEmbed</File>
+      <Index>2110</Index>
+    </Texture>
+    <SlotType>10</SlotType>
+    <Description>Consume the token to gain campaign points.</Description>
+    <Quantity>26</Quantity>
+    <ExtraTooltipData>
+      <EffectInfo name="Stack limit" description="30" />
+      <EffectInfo name="Event" description="Oryxmas 2026" />
+      <EffectInfo name="Info" description="When consumed, wait for the notification popup!" />
+    </ExtraTooltipData>
+    <Soulbound />
+    <Activate amount="130">GrantSupporterPoints</Activate>
+    <BagType>2</BagType>
+    <Treasure />
+    <Track />
+    <Consumable />
+  </Object>
+  <Object type="0xfd5b" id="Frozen Fragments x27">
+    <Class>Equipment</Class>
+    <Item />
+    <Texture>
+      <File>d2LofiObjEmbed</File>
+      <Index>2110</Index>
+    </Texture>
+    <SlotType>10</SlotType>
+    <Description>Consume the token to gain campaign points.</Description>
+    <Quantity>27</Quantity>
+    <ExtraTooltipData>
+      <EffectInfo name="Stack limit" description="30" />
+      <EffectInfo name="Event" description="Oryxmas 2026" />
+      <EffectInfo name="Info" description="When consumed, wait for the notification popup!" />
+    </ExtraTooltipData>
+    <Soulbound />
+    <Activate amount="135">GrantSupporterPoints</Activate>
+    <BagType>2</BagType>
+    <Treasure />
+    <Track />
+    <Consumable />
+  </Object>
+  <Object type="0xfd5c" id="Frozen Fragments x28">
+    <Class>Equipment</Class>
+    <Item />
+    <Texture>
+      <File>d2LofiObjEmbed</File>
+      <Index>2110</Index>
+    </Texture>
+    <SlotType>10</SlotType>
+    <Description>Consume the token to gain campaign points.</Description>
+    <Quantity>28</Quantity>
+    <ExtraTooltipData>
+      <EffectInfo name="Stack limit" description="30" />
+      <EffectInfo name="Event" description="Oryxmas 2026" />
+      <EffectInfo name="Info" description="When consumed, wait for the notification popup!" />
+    </ExtraTooltipData>
+    <Soulbound />
+    <Activate amount="140">GrantSupporterPoints</Activate>
+    <BagType>2</BagType>
+    <Treasure />
+    <Track />
+    <Consumable />
+  </Object>
+  <Object type="0xfd5d" id="Frozen Fragments x29">
+    <Class>Equipment</Class>
+    <Item />
+    <Texture>
+      <File>d2LofiObjEmbed</File>
+      <Index>2110</Index>
+    </Texture>
+    <SlotType>10</SlotType>
+    <Description>Consume the token to gain campaign points.</Description>
+    <Quantity>29</Quantity>
+    <ExtraTooltipData>
+      <EffectInfo name="Stack limit" description="30" />
+      <EffectInfo name="Event" description="Oryxmas 2026" />
+      <EffectInfo name="Info" description="When consumed, wait for the notification popup!" />
+    </ExtraTooltipData>
+    <Soulbound />
+    <Activate amount="145">GrantSupporterPoints</Activate>
+    <BagType>2</BagType>
+    <Treasure />
+    <Track />
+    <Consumable />
+  </Object>
+  <Object type="0xfd5e" id="Frozen Fragments x30">
+    <Class>Equipment</Class>
+    <Item />
+    <Texture>
+      <File>d2LofiObjEmbed</File>
+      <Index>2110</Index>
+    </Texture>
+    <SlotType>10</SlotType>
+    <Description>Consume the token to gain campaign points.</Description>
+    <Quantity>30</Quantity>
+    <ExtraTooltipData>
+      <EffectInfo name="Stack limit" description="30" />
+      <EffectInfo name="Event" description="Oryxmas 2026" />
+      <EffectInfo name="Info" description="When consumed, wait for the notification popup!" />
+    </ExtraTooltipData>
+    <Soulbound />
+    <Activate amount="150">GrantSupporterPoints</Activate>
+    <BagType>2</BagType>
+    <Treasure />
+    <Track />
+    <Consumable />
   </Object>
   <Object type="0x0d40" id="Tomb Portal of Cowardice">
     <DisplayId>Portal of Cowardice</DisplayId>

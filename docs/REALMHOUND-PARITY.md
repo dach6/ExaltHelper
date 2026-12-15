@@ -11,6 +11,44 @@ mode suitable for a second monitor, improved presentation, and the RealmHound
 features below. Its existing combat, equipment, party, ability, loot, Moonlight
 Village, overlay lock, and scrolling behavior must remain functional.
 
+## Game 7.3.1.0.0 compatibility update (ExaltHelper 1.1.7): 2026-12-15
+
+ExaltHelper 1.1.7 updates the launcher version file (`ExaltHelper_Data/version.txt`)
+and compiled `Program.GameVersion` fallback to `7.3.1.0.0`. Game data, sprite
+atlases, sprite coordinates, modifiers, enchantments, and forge properties were
+extracted together from the locally installed official Production client
+(`resources.assets` SHA-256 `C6355B28B84AC83118D7EBF989D7C2F52253610D0891710E036A24A69D0615D1`).
+The game metadata (`global-metadata.dat`, SHA-256
+`496D0D1A154ADE94A7958BBCB5AFBDA9A84AB999F923C7C3B1382E8EE8F64AD4`) identifies
+version `7.3.1.0.0` at byte offset 10822652.
+
+The aggregated bundle contains 37,247 distinct source objects (37,728 object rows),
+37,245 runtime uint16 object IDs (preserving the three inherited oversized source
+IDs), 12,980 items, and 10,499 ground definitions. Compared with `7.3.0.2.0`, it
+adds 45 objects (including 36 items such as `Pirate King's Cutlass Gold`, the
+`Frozen Golem` Wizard ST reskin set `WWizardST0`–`WWizardST3`, and `Frozen
+Fragments` stacks), updates 87 objects (including Oryxmas realm event reskins
+such as `Ice Cube God`, `Frostaract`, `Hat God`, `Frozen Ship`, and `The
+Santappetizer`), removes 0 objects, and updates `spritesheetf`, `mapObjects.png`,
+`characters.png`, `enchantments.xml`, and `forgeProperties.xml` while leaving
+`GroundTypes.xml`, `TileID.list`, and `mods.xml` unchanged. `ID3.list` and
+`ExaltHelper_Data/version.dll` are retained unchanged; all 16 IL2CPP exports
+referenced by `version.dll` remain present in `GameAssembly.dll`.
+
+The clean Release build (`dotnet build ExaltHelper.csproj -c Release --no-incremental`)
+completed with 0 errors and 49 existing warnings. Ten offline regression suites
+(11 runs) passed against the Release binary, including `Test-GameAssetBundle.ps1`
+(246 assertions with `-SourceDirectory` verifying the installed `7.3.1.0.0`
+sources, all slotted items with 0 mismatches, sentinel sprites/pixels, and
+manifest hashes), `Test-PackagedAssets.ps1` (24 assertions plus `-NamesOnly`),
+`Test-CombatTrackerView.ps1` (34 assertions),
+`Test-CombatRunNavigation.ps1` (45 assertions),
+`Test-ExpandedCalculator.ps1` (79 assertions across 1,130 ability modes),
+`Test-CombatPolicy.ps1` (118 checks), `Test-Callouts.ps1` (89 checks),
+`Test-PlayerRoster.ps1`, `Test-Missions.ps1` (133 checks), and
+`Test-LethalStrikeReplay.ps1` (264 assertions). Authenticated gameplay and the
+native hook's runtime mappings remain unverified for `7.3.1.0.0`.
+
 ## Game 7.3.0.2.0 compatibility update (ExaltHelper 1.1.6): 2026-12-10
 
 ExaltHelper 1.1.6 updates the launcher version file (`ExaltHelper_Data/version.txt`)

@@ -16210,7 +16210,7 @@
       <Index>129</Index>
     </Texture>
     <Description>Increases Life Regeneration by 6/s. Bonus doubled while out of combat.
-When hit below 40% HP gain a healing effect that restores 85 HP per second for 2 Seconds. (20 Second Cooldown)</Description>
+When hit below 40% HP gain a healing effect that restores 85 HP per second for 2 Seconds. (20 Second Cooldown)		</Description>
     <Weight>750</Weight>
     <CompatibleWithItemLabels>ARMOR</CompatibleWithItemLabels>
     <IncompatibleWithItemLabels>WEAPON,ABILITY,RING</IncompatibleWithItemLabels>
@@ -16231,7 +16231,7 @@ When hit below 40% HP gain a healing effect that restores 85 HP per second for 2
       <Index>129</Index>
     </Texture>
     <Description>Increases Mana Regeneration by 3/s. Bonus doubled while out of combat.
-On ability use below 50% MP gain an energized effect that restores 75 MP per second for 2 Seconds. (20 Second Cooldown)</Description>
+On ability use below 50% MP gain an energized effect that restores 75 MP per second for 2 Seconds. (20 Second Cooldown)		</Description>
     <Weight>750</Weight>
     <CompatibleWithItemLabels>ABILITY</CompatibleWithItemLabels>
     <IncompatibleWithItemLabels>WEAPON,ARMOR,RING</IncompatibleWithItemLabels>
@@ -16272,7 +16272,7 @@ On ability use below 50% MP gain an energized effect that restores 75 MP per sec
       <Index>129</Index>
     </Texture>
     <Description>Reduces incoming damage by 3%.
-When hit below 80% HP gain the Armored effect and 5 Additional Defense for 4 seconds. (20 Second Cooldown)</Description>
+When hit below 80% HP gain the Armored effect and 5 Additional Defense for 4 seconds. (20 Second Cooldown)		</Description>
     <Weight>750</Weight>
     <CompatibleWithItemLabels>ARMOR</CompatibleWithItemLabels>
     <IncompatibleWithItemLabels>WEAPON,ABILITY,RING</IncompatibleWithItemLabels>
@@ -16294,7 +16294,7 @@ When hit below 80% HP gain the Armored effect and 5 Additional Defense for 4 sec
       <Index>129</Index>
     </Texture>
     <Description>Increases Weapon Damage by 3%
-On shoot fire 2 ice shards that deal 35 Armor piercing damage each and pierce enemies. (0.4 second cooldown)</Description>
+On shoot fire 2 ice shards that deal 35 Armor piercing damage each and pierce enemies. (0.4 second cooldown)		</Description>
     <Weight>750</Weight>
     <CompatibleWithItemLabels>WEAPON</CompatibleWithItemLabels>
     <IncompatibleWithItemLabels>ABILITY,ARMOR,RING</IncompatibleWithItemLabels>
@@ -16317,7 +16317,7 @@ On shoot fire 2 ice shards that deal 35 Armor piercing damage each and pierce en
       <Index>129</Index>
     </Texture>
     <Description>Reduces MP Cost by 6%
-On ability use summon a snow golem that can be controlled and attacks nearby enemies dealing 100-150 damage and slowing them for 2 seconds. 6 second minion duration, 10 second cooldown.</Description>
+On ability use summon a snow golem that can be controlled and attacks nearby enemies dealing 100-150 damage and slowing them for 2 seconds. 6 second minion duration, 10 second cooldown.		</Description>
     <Weight>750</Weight>
     <CompatibleWithItemLabels>ABILITY</CompatibleWithItemLabels>
     <IncompatibleWithItemLabels>WEAPON,ARMOR,RING</IncompatibleWithItemLabels>
@@ -19978,7 +19978,7 @@ On ability use summon a snow golem that can be controlled and attacks nearby ene
     <IncompatibleWithItemLabels>WEAPON,ABILITY,RING</IncompatibleWithItemLabels>
     <IncompatibleWithItemIds />
     <EnchantmentLabels>AWAKENED,ROLLABLE,SINGLESTAT,ONHITSTAT,PROCVITALITY,STAT,LIFE</EnchantmentLabels>
-    <IncompatibleWithEnchantmentLabels>AWAKENED,ONHITSTAT,PROCVITALITY</IncompatibleWithEnchantmentLabels>
+    <IncompatibleWithEnchantmentLabels>AWAKENED,ONHITSTAT,SINGLESTAT,PROCVITALITY</IncompatibleWithEnchantmentLabels>
     <Mutators>
       <ActivateOnEquip amount="40" stat="MAXHP">IncrementStat</ActivateOnEquip>
       <AddOnPlayerHitActivate requiredConditions="Armor Broken" amount="10" channel="stack" cooldown="20" duration="10" proc="1" stat="VIT">StatBoostSelf</AddOnPlayerHitActivate>

@@ -1,0 +1,14 @@
+ExaltHelper 1.1.7 updates the launcher and bundled game data for **RotMG Exalt 7.3.1.0.0**, building on Version 1.1.6's `7.3.0.2.0` update and Version 1.1.3's expanded combat tracker and dungeon visit navigation.
+
+Download **ExaltHelper-1.1.7-Release.zip**, extract the entire ZIP to a writable folder, and run **ExaltHelper.exe**. Restart ExaltHelper after updating. Requires Windows, .NET Framework 4.8, and an installed RotMG Exalt client. Keep the assets, data folders, configuration, and DLLs beside the executable.
+
+- Updates the launcher handshake (`ExaltHelper_Data/version.txt`) and compiled `Program.GameVersion` fallback to `7.3.1.0.0`.
+- Refreshes bundled game catalogs (`Objects.xml`, `ObjectID.list`), flatbuffer sprite coordinates (`spritesheetf`), sprite atlases (`mapObjects.png`, `characters.png`), enchantments (`enchantments.xml`), and forge properties (`forgeProperties.xml`) from the installed `7.3.1.0.0` client (`global-metadata.dat` marker at byte offset `10822652`).
+- Covers `37,247` unique objects (`+45` added including `36` items such as `Pirate King's Cutlass Gold`, the `Frozen Golem` Wizard ST reskin set `WWizardST0`–`WWizardST3`, and `Frozen Fragments` stacks; `87` changed including Oryxmas realm event reskins such as `Ice Cube God`, `Frostaract`, `Hat God`, `Frozen Ship`, and `The Santappetizer`; `0` removed), `12,980` items, and `10,499` ground definitions.
+- Leaves `GroundTypes.xml`, `TileID.list`, `mods.xml`, `ID3.list`, and `ExaltHelper_Data/version.dll` unchanged (all 16 referenced IL2CPP exports remain present in `GameAssembly.dll`).
+
+**Source:** ExaltHelper-1.1.7-Source.zip contains this release's source, required build inputs, documentation, and tests. SHA256SUMS.txt provides checksums for both ZIP downloads.
+
+**Validation:** Clean Release build (`dotnet build ExaltHelper.csproj -c Release --no-incremental`) succeeded with `0` errors and `49` existing warnings. Ten offline regression suites (11 runs) passed against the `7.3.1.0.0` / `1.1.7` build, including `Test-GameAssetBundle.ps1` (`246` assertions against the installed `7.3.1.0.0` game sources), `Test-PackagedAssets.ps1` (`24` assertions plus `-NamesOnly`), `Test-CombatTrackerView.ps1` (`34` assertions), `Test-CombatRunNavigation.ps1` (`45` assertions), `Test-ExpandedCalculator.ps1` (`79` assertions across `1,130` ability modes), `Test-CombatPolicy.ps1` (`118` checks), `Test-Callouts.ps1` (`89` checks), `Test-PlayerRoster.ps1`, `Test-Missions.ps1` (`133` checks), and `Test-LethalStrikeReplay.ps1` (`264` assertions). Live authenticated gameplay and the native hook's runtime mappings remain unverified for `7.3.1.0.0`.
+
+See the [HUD guide](https://github.com/dach6/ExaltHelper/blob/v1.1.7/docs/HUD-GUIDE.md) and [source changes](https://github.com/dach6/ExaltHelper/compare/v1.1.6...v1.1.7).

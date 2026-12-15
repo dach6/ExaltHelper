@@ -2535,7 +2535,7 @@
 2351;;Projectile;;;411,oryxSanctuaryObjects8x8;;O3 Purple Spinner NRot
 2352;Jon Bilgewater the Pirate King;Character;JonBilgewater;,160,160,0,200,200,0,80,80,0,150,150,0,100,100,0,150,150,1,160,160,0,160,160,0,160,160,0,120,120,0,100,100,1;0,deadwaterDocksChars16x16;ENEMY,BOSS,BOSSFIGHT,QUEST,STASISIMMUNE,TRACKLOOT,HUMANOID,GOD,HPSCALEONENTRY,AMULET_ADEPT;DWD Jon Bilgewater the Pirate King
 2353;;Projectile;;;342,oryxSanctuaryObjects8x8;;O3 White Bash
-2354;Oryx the Mad God;Character;;,135,135,0,160,160,0,240,240,0,160,160,0,160,160,0,160,160,0,160,160,1,140,140,0,120,120,1,250,250,1,90,90,0,250,250,0,180,180,0,1,1,0,1,1,0;84,lofiChar16x16;ENEMY,BOSS,BOSSFIGHT,QUEST,STASISIMMUNE,TRACKLOOT,GOD,HPSCALEONENTRY,AMULET_VETERAN;Oryx the Mad God 2
+2354;Oryx the Mad God;Character;;,135,135,0,160,160,0,240,240,0,160,160,0,160,160,0,160,160,0,160,160,1,140,140,0,120,120,1,250,250,1,90,90,0,250,250,0,180,180,0,1,1,0,1,1,0;30,oryxHordeChars16x16;ENEMY,BOSS,BOSSFIGHT,QUEST,STASISIMMUNE,TRACKLOOT,GOD,HPSCALEONENTRY,AMULET_VETERAN;Oryx the Mad God 2
 2355;Testing Gift;Equipment;;;32,lofiObj;PETBLACKLIST;TKeys
 2356;;GameObject;;;0,invisible;;O3B Ninja Segment Head
 2357;;Character;Crystals;,90,90,0;52,chars16x16dMountains1;ENEMY,MINION,GOD,STASISIMMUNE,MINION_STRONG;Mysterious Crystal
@@ -5862,7 +5862,7 @@
 5949;;Equipment;;;127,playerskins;;Necromancer - Artist Extraordinaire Skin
 5950;;Equipment;;;127,playerskins;;Priest - Artist Extraordinaire Skin
 5951;;Equipment;;;127,playerskins;;Sorcerer - Artist Extraordinaire Skin
-5952;Oryx the Mad God;Character;;,160,160,0,280,280,0,90,90,1,40,40,0,60,60,0,100,100,0,120,120,0,290,290,0,90,90,0,400,400,0,120,120,0,1,1,0,1,1,0,100,100,0,210,210,0,180,180,0,100,100,0,100,100,0;37,chars16x16dEncounters2;ENEMY,BOSS,BOSSFIGHT,QUEST,STASISIMMUNE,TRACKLOOT,GOD,HPSCALEONENTRY,AMULET_ADEPT;Oryx the Mad God 1
+5952;Oryx the Mad God;Character;;,160,160,0,280,280,0,90,90,1,40,40,0,60,60,0,100,100,0,120,120,0,290,290,0,90,90,0,400,400,0,120,120,0,1,1,0,1,1,0,100,100,0,210,210,0,180,180,0,100,100,0,100,100,0;25,d3LofiObjEmbed16;ENEMY,BOSS,BOSSFIGHT,QUEST,STASISIMMUNE,TRACKLOOT,GOD,HPSCALEONENTRY,AMULET_ADEPT;Oryx the Mad God 1
 5953;;Character;;,110,110,0,80,80,0;23,chars16x16rEncounters;ENEMY,MINION,HUMANOID,MINION_STRONG;Assassin of Oryx
 5954;;Character;;,70,70,0,80,80,0;120,lofiObj2;ENEMY;White Moon
 5955;;Character;;,70,70,0,80,80,0;4,lofiCharBig;ENEMY;White Planet
@@ -7459,7 +7459,7 @@
 8194;;GameObject;;;164,lofiEnvironment;;md placer3
 8195;;GameObject;;;164,lofiEnvironment;;md placer2
 8196;;GameObject;;;164,lofiEnvironment;;md placer4
-8197;;Character;;;3,spriteWorldChars8x8;;Craig, Intern of the Mad God
+8197;;Character;;;21,oryxHordeChars8x8;;Craig, Intern of the Mad God
 8198;;GameObject;;;164,lofiEnvironment;ENEMY;Dungeon placer A
 8199;Janus Chest;GameObject;;;0,invisible;ENEMY,MINION,TRACKLOOT;md Loot Balloon Doorwarden
 8200;Janus the Doorwarden;Character;;,50,50,1,50,50,1;3,d1chars16x16r;ENEMY,MINIBOSS,BOSSFIGHT,QUEST,STASISIMMUNE,CONSTRUCT,GOD;md Janus the Doorwarden
@@ -9940,7 +9940,7 @@
 11040;Titan's Heart;Equipment;;;1044,lofiObjShiny;EQUIPMENT,ABILITY,ORB,UT,TAB_UT,POWERTIER_D,TRADEABLE,XPBONUS,MPCOST,ORG_RUINS,SHINY;Titan's Heart Shiny
 11041;Big Berdtha;Equipment;;29,90,100,0;1045,lofiObjShiny;EQUIPMENT,ABILITY,MACE,STATMOD,SUMMONPOWERED,UT,TAB_UT,POWERTIER_A,XPBONUS,MPCOST,ORG_DDOCKS,STATMOD,SHINY;Big Berdtha Shiny
 11042;Berdtha;Summon;;,120,150,0,120,150,0,120,150,0,120,150,0,120,150,0;25,newRealmSetPieceChars16x16;;Summon Berdtha Shiny
-11043;;Projectile;;;1043,lofiObjShiny;;Deadwater Flintlock Shot Shiny
+11043;;Projectile;;;;;Deadwater Flintlock Shot Shiny
 11044;Obsidian Lyre;Equipment;;28,500,650,0;1051,lofiObjShiny;EQUIPMENT,ABILITY,LUTE,UT,TAB_UT,POWERTIER_S,XPBONUS,MPCOST,REALMWHITE,STATMOD,SHINY;Obsidian Lyre Shiny
 11045;;Projectile;;;1043,lofiObjShiny;;Lyre Spinner Shiny
 11046;Cold Front;Equipment;;3,80,90,0,80,90,0,80,90,0,80,90,0,80,90,0;1047,lofiObjShiny;EQUIPMENT,WEAPON,BOW,UT,TAB_UT,POWERTIER_S,XPBONUS,REALMWHITE,SHINY;Cold Front Shiny
@@ -14767,7 +14767,7 @@
 17971;;GameObject;;;0,invisible;ENEMY,MINION;New Topaz Initiator
 17972;;GameObject;;;0,invisible;ENEMY,MINION;New Amethyst Initiator
 17973;;GameObject;;;0,invisible;ENEMY,MINION;New Ruby Initiator
-17974;The Keyper;GameObject;;;0,invisible;;New Keyper Spawner
+17974;The Skeyper;GameObject;;;0,invisible;;New Keyper Spawner
 17975;;GameObject;;;0,invisible;;New The Appetizer Spawner
 17988;;Projectile;;;227,gen3SetObjects;;Kogbold Rifle
 17989;;Projectile;;;231,gen3SetObjects;;Kogbold Rifle Plus
@@ -15124,7 +15124,7 @@
 19243;;GameObject;;;0,invisible;ENEMY,MINION;Amethyst Initiator
 19244;;GameObject;;;0,invisible;ENEMY,MINION;Ruby Initiator
 19245;The Keyper;GameObject;;;0,invisible;ENEMY,MINION;Keyper Initiator
-19246;;Character;;,140,140,0,100,100,1,20,20,0,80,80,0;27,crystalCaveChars16x16;ENEMY,MINIBOSS,BOSSFIGHT,QUEST,STASISIMMUNE,TRACKLOOT;The Keyper
+19246;The Skeyper;Character;;,140,140,0,100,100,1,20,20,0,80,80,0;163,chars16x16rEncounters;ENEMY,MINIBOSS,BOSSFIGHT,QUEST,STASISIMMUNE,TRACKLOOT;The Keyper
 19247;Prismimic;Character;;,110,110,0,60,60,0,130,130,0,70,70,0,125,125,0,125,125,0,180,180,0,100,100,0,160,160,0,160,160,0,160,160,0,150,150,0,250,250,0,90,90,1,70,70,1,60,60,0,80,80,0,100,100,0,120,120,0,140,140,0,130,130,0,50,50,0,200,200,0,230,230,0;138,chars16x16rEncounters;ENEMY,MINION,CONSTRUCT,STASISIMMUNE,TRACKLOOT,MINION_STRONG;Prismimic Attacker
 19248;;Character;;;164,lofiEnvironment;ENEMY,MINION;Prismimic Summoner
 19249;Prismimic;Character;;,110,110,0,45,45,0,90,90,0,150,150,0,150,150,0,100,100,0,90,90,0,80,80,1,70,70,0,30,30,0,30,30,0,110,110,0,90,90,1,80,80,0,60,60,0,100,100,1,70,70,1,120,120,0,70,70,1,90,90,0,65,65,0,100,100,0,14,14,0,25,25,0,150,150,0,130,130,0;138,chars16x16rEncounters;ENEMY,MINION,CONSTRUCT,STASISIMMUNE,TRACKLOOT,MINION_STRONG;Prismimic Defender
@@ -15565,10 +15565,11 @@
 19753;;Equipment;;21,5,5,0;2007,lofiObjShiny;EQUIPMENT,ABILITY,CLOAK;tD Cloak Proc Gold
 19754;;Projectile;;;39,wetlandsObjects8x8;;SulfW Dead Thorn
 19755;;Projectile;;;47,wetlandsObjects8x8;;SulfW Thorny Spinner
-19756;Pirate King's Cutlass;Equipment;;1,180,230,0;2009,lofiObjShiny;EQUIPMENT,WEAPON,SWORD,UT,TAB_UT,POWERTIER_B,TRADEABLE,XPBONUS,CUTLASS,ORG_DDOCKS;Pirate King's Cutlass Gold
+19756;Pirate King's Cutlass;Equipment;;1,180,230,0;2009,lofiObjShiny;EQUIPMENT,WEAPON,SWORD,UT,TAB_UT,POWERTIER_B,TRADEABLE,XPBONUS,CUTLASS,ORG_DDOCKS;Pirate King's Cutlass Not Gold
 19757;Cloak of Cubic Enigma;Equipment;;;2006,lofiObjShiny;EQUIPMENT,ABILITY,CLOAK,UT,TAB_UT,POWERTIER_A,XPBONUS,MPCOST,COOLDOWN,STATMOD,ORG_3D;tD Cloak Gold
 19758;;Projectile;;;63,wetlandsObjects8x8;;SulfW Thorny Spinner Lite
 19759;;Projectile;;;2010,lofiObjShiny;;Cutlass Bolt Gold
+19760;Pirate King's Cutlass;Equipment;;1,180,230,0;2009,lofiObjShiny;EQUIPMENT,WEAPON,SWORD,UT,TAB_UT,POWERTIER_B,TRADEABLE,XPBONUS,CUTLASS,ORG_DDOCKS;Pirate King's Cutlass Gold
 19948;;Equipment;;;618,d2LofiObjEmbed;EQUIPMENT,ABILITY,LUTE,UT,TAB_UT,POWERTIER_A,XPBONUS,MPCOST,ORG_DDOCKS;Wavecrest Concertina
 19949;;PlayerSpawnedObject;;;18,deadwaterDocksChars8x8;;Concertina Small Parrot
 19950;;Equipment;;;616,d2LofiObjEmbed;EQUIPMENT,ABILITY,LUTE,UT,TAB_UT,POWERTIER_B,TRADEABLE,XPBONUS,MPCOST,COOLDOWN,ORG_SPIT;Snake Charmer Pungi
@@ -16680,58 +16681,58 @@
 21980;;GameObject;;;127,lairOfDraconisObjects8x8;;New LOD Rock Dragon Marker TL
 21981;;GameObject;;;127,lairOfDraconisObjects8x8;;New LOD Rock Dragon Marker C
 21982;;GameObject;;;184,lofiObjBig;;New LOD Rock Dragon Movement
-21983;Rock Dragon;Character;;,120,120,0,120,120,0,140,140,0,160,160,0;9,lairOfDraconisChars16x16;ENEMY,MINIBOSS,BOSSFIGHT,QUEST,STASISIMMUNE,TRACKLOOT,BEAST,GOD,ENCOUNTER,New LOD Rock Dragon Head,ADEPT_ENCOUNTER;New LOD Rock Dragon Head
+21983;Wrapped Dragon;Character;;,120,120,0,120,120,0,140,140,0,160,160,0;14,oryxHordeChars16x16;ENEMY,MINIBOSS,BOSSFIGHT,QUEST,STASISIMMUNE,TRACKLOOT,BEAST,GOD,ENCOUNTER,New LOD Rock Dragon Head,ADEPT_ENCOUNTER;New LOD Rock Dragon Head
 21984;;GameObject;;;99,chars16x16rEncounters;;New LOD Rock Dragon Leader 1
 21985;;GameObject;;;99,chars16x16rEncounters;;New LOD Rock Dragon Leader 2
 21986;;GameObject;;;99,chars16x16rEncounters;;New LOD Rock Dragon Cleanup
-21987;Rock Dragon;Character;New LOD Rock Dragon Body Segments;,100,100,0;117,lairOfDraconisObjects16x16;ENEMY,STASISIMMUNE,BEAST;New LOD Rock Dragon Body
-21988;Rock Dragon;Character;New LOD Rock Dragon Body Segments;,100,100,0,120,120,0;106,lairOfDraconisObjects16x16;ENEMY,STASISIMMUNE,BEAST;New LOD Rock Dragon Body Eye
-21989;Rock Dragon;Character;;,150,150,0;119,lairOfDraconisObjects16x16;ENEMY;New LOD Rock Dragon Bomb
-21990;Rock Dragon;Character;;,150,150,0;111,lairOfDraconisObjects16x16;ENEMY;New LOD Rock Dragon Bomb Eye
-21991;;Character;;;10,lairOfDraconisChars16x16;ENEMY;New LOD Rock Dragon Tail
-21992;Rock Dragon Bat;Character;;,80,80,0,60,60,0,40,40,0,80,80,0;126,lairOfDraconisObjects16x16;ENEMY,MINION,CRITTER,MINION_MID;New LOD Rock Dragon Bat
+21987;Rock Dragon;Character;New LOD Rock Dragon Body Segments;,100,100,0;33,oryxHordeObjects16x16;ENEMY,STASISIMMUNE,BEAST;New LOD Rock Dragon Body
+21988;Rock Dragon;Character;New LOD Rock Dragon Body Segments;,100,100,0,120,120,0;81,oryxHordeObjects16x16;ENEMY,STASISIMMUNE,BEAST;New LOD Rock Dragon Body Eye
+21989;Rock Dragon;Character;;,150,150,0;35,oryxHordeObjects16x16;ENEMY;New LOD Rock Dragon Bomb
+21990;Rock Dragon;Character;;,150,150,0;83,oryxHordeObjects16x16;ENEMY;New LOD Rock Dragon Bomb Eye
+21991;;Character;;;15,oryxHordeChars16x16;ENEMY;New LOD Rock Dragon Tail
+21992;Rock Dragon Bat;Character;;,80,80,0,60,60,0,40,40,0,80,80,0;26,oryxHordeObjects16x16;ENEMY,MINION,CRITTER,MINION_MID;New LOD Rock Dragon Bat
 21996;Lord of the Lost Lands;Character;;,250,250,0,250,250,0,90,90,0,90,90,0,90,90,0,90,90,0,90,90,0,90,90,0,80,80,0,80,80,0,90,90,1,90,90,1,120,120,0,110,110,0,130,130,0,50,50,0,50,50,0,50,50,0,50,50,0,0,0,0,125,125,0;67,sorcEncountersChars16x16;ENCOUNTER,VETERAN_ENCOUNTER;New Lord of the Lost Lands
-22000;Grand Sphinx;Character;;,85,85,0,150,150,0,120,120,0;10,Rookie_24x24;ENCOUNTER,Grand Sphinx,ADEPT_ENCOUNTER;New Grand Sphinx
+22000;Jolly Sphinx;Character;;,85,85,0,150,150,0,120,120,0;29,oryxHordeChars16x16;ENCOUNTER,Grand Sphinx,ADEPT_ENCOUNTER;New Grand Sphinx
 22001;;GameObject;;;164,lofiEnvironment;;New Tomb Wall Deleter
-22002;Horrid Reaper;Character;;,80,80,0,65,65,0;74,charsRookie8x8;;New Horrid Reaper
-22003;Skull Shrine;Character;;,100,100,0;6,risenHellChars16x16;ENCOUNTER,Skull Shrine,ADEPT_ENCOUNTER;New Skull Shrine
-22004;Red Flaming Skull;Character;New Flaming Skulls;,80,80,0;0,risenHellChars8x8;;New Red Flaming Skull
-22005;Blue Flaming Skull;Character;New Flaming Skulls;,60,60,0;1,risenHellChars8x8;;New Blue Flaming Skull
+22002;Winter Reaper;Character;;,80,80,0,65,65,0;20,oryxHordeChars8x8;;New Horrid Reaper
+22003;Snow Shrine;Character;;,100,100,0;106,oryxHordeObjects16x16;ENCOUNTER,Skull Shrine,ADEPT_ENCOUNTER;New Skull Shrine
+22004;Red Hat Snowball;Character;New Flaming Skulls;,80,80,0;262,oryxHordeObjects8x8;;New Red Flaming Skull
+22005;Blue Hat Snow;Character;New Flaming Skulls;,60,60,0;263,oryxHordeObjects8x8;;New Blue Flaming Skull
 22006;Pumpkin Shrine;Character;;,100,100,0;4,d3Chars16x16rEmbed;;New Pumpkin Shrine
 22007;Green Floating Pumpkin;Character;New Floating Pumpkins;,80,80,0;11,d3Chars8x8rEmbed;;New Green Floating Pumpkin
 22008;Blue Floating Pumpkin;Character;New Floating Pumpkins;,60,60,0;9,d3Chars8x8rEmbed;;New Blue Floating Pumpkin
-22009;Cube God;Character;;,100,100,0,150,150,0;10,Rookie_16x16;ENCOUNTER,Cube God,ADEPT_ENCOUNTER;New Cube God
-22010;Cube Overseer;Character;;,60,60,0,100,100,0;54,Rookie_8x8;;New Cube Overseer
-22011;Cube Defender;Character;New Cube Minions;,50,50,0;51,Rookie_8x8;;New Cube Defender
-22012;Cube Blaster;Character;New Cube Minions;,10,10,0,40,40,0;52,Rookie_8x8;;New Cube Blaster
+22009;Ice Cube God;Character;;,100,100,0,150,150,0;15,oryxHordeObjects16x16;ENCOUNTER,Cube God,ADEPT_ENCOUNTER;New Cube God
+22010;Ice Cube Overseer;Character;;,60,60,0,100,100,0;89,oryxHordeObjects8x8;;New Cube Overseer
+22011;Ice Cube Defender;Character;New Cube Minions;,50,50,0;90,oryxHordeObjects8x8;;New Cube Defender
+22012;Ice Cube Blaster;Character;New Cube Minions;,10,10,0,40,40,0;91,oryxHordeObjects8x8;;New Cube Blaster
 22013;Gobble God;Character;;,100,100,0,150,150,0;125,chars16x16rEncounters;;New Turkey God
 22014;Gobble Overseer;Character;;,60,60,0,100,100,0;120,chars8x8rEncounters;;New Turkey God Overseer
 22015;Gobble Defender;Character;New Turkey God Minions;,50,50,0;121,chars8x8rEncounters;;New Turkey God Defender
 22016;Gobble Blaster;Character;New Turkey God Minions;,10,10,0,40,40,0;122,chars8x8rEncounters;;New Turkey God Blaster
-22017;Pentaract Eye;Character;;,80,80,0;53,Rookie_8x8;;New Pentaract Eye
-22018;Pentaract Tower;Character;;,150,150,0;150,risenHellObjects16x16;;New Pentaract Tower
-22019;Pentaract;Character;;;181,lofiChar8x8;ENCOUNTER,ADEPT_ENCOUNTER;New Pentaract
+22017;Frostaract Eye;Character;;,80,80,0;44,oryxHordeObjects8x8;;New Pentaract Eye
+22018;Frostaract;Character;;,150,150,0;56,oryxHordeObjects16x16;;New Pentaract Tower
+22019;Frostaract;Character;;;56,oryxHordeObjects16x16;ENCOUNTER,ADEPT_ENCOUNTER;New Pentaract
 22020;;Character;;;56,lofiChar216x16;;New Pentaract Tower Corpse
 22021;Pentaract Tower Ultra;Character;;;28,lofiObjBig;;New Pentaract Tower Ultra
 22022;;GameObject;;;0,invisible;;New Hermit WaterDrain
-22023;Hermit God;Character;New Hermit God Encounter;,45,45,0,65,65,0,100,100,0,100,100,0;9,charsVeteran16x16;Hermit God,ADEPT_ENCOUNTER;New Hermit God
-22024;Hermit Minion;Character;New Hermit God Encounter;,50,50,0,60,60,0;21,chars8x8rEncounters;;New Hermit Minion
+22023;Hat God;Character;New Hermit God Encounter;,45,45,0,65,65,0,100,100,0,100,100,0;22,oryxHordeChars16x16;Hermit God,ADEPT_ENCOUNTER;New Hermit God
+22024;Hat Minion;Character;New Hermit God Encounter;,50,50,0,60,60,0;10,oryxHordeChars8x8;;New Hermit Minion
 22025;Whirlpool;Character;New Hermit God Encounter;,50,50,0;13,charsVeteran16x16;;New Whirlpool
-22026;Hermit God Tentacle;Character;New Hermit God Encounter;,45,45,0,40,40,0;11,charsVeteran16x16;;New Hermit God Tentacle
+22026;Hat God Tentacle;Character;New Hermit God Encounter;,45,45,0,40,40,0;26,oryxHordeChars16x16;;New Hermit God Tentacle
 22027;;Character;New Hermit God Encounter;;0,invisible;;New Hermit God Tentacle Spawner
 22028;;GameObject;New Hermit God Encounter;;11,chars16x16dEncounters2;;New Hermit God Drop
 22029;Zombie Horde;Character;;;255,lofiEnvironment3;;New Zombie Horde
 22030;Bonegrind the Undead Butcher;Character;;,60,60,0,90,90,0,120,120,0,110,110,0;8,d3Chars16x16rEmbed;;New Bonegrind 2
 22031;;GameObject;;;0,invisible;;New Horde Spawner
 22034;;Character;;;37,chars8x8rEncounters;ENEMY,ENCOUNTER,ADEPT_ENCOUNTER;New Beach Bum
-22035;Water Mine;Character;;,80,80,0;8,charsVeteran16x16;;New Water Mine
+22035;Ice Mine;Character;;,80,80,0;18,oryxHordeChars16x16;;New Water Mine
 22036;Water Mine;Character;;,80,80,0;38,chars16x16rEncounters;;New Water Mine Path
-22037;Beach Spectre;Character;;,35,35,0;73,charsRookie8x8;;New Beach Spectre
+22037;Ice Spectre;Character;;,35,35,0;9,oryxHordeChars8x8;;New Beach Spectre
 22038;;Character;;;36,chars8x8rEncounters;;New Beach Spectre Spawner
-22039;Tempest Cloud;Character;;,66,66,0;0,invisible;;New Tempest Cloud
-22040;Vengeful Spirit;Character;;,65,65,0;12,charsVeteran16x16;;New Vengeful Spirit
+22039;Blizzard Cloud;Character;;,66,66,0;0,invisible;;New Tempest Cloud
+22040;Glacial Spirit;Character;;,65,65,0;19,oryxHordeChars16x16;;New Vengeful Spirit
 22041;Ghost Ship Whirlpool;Character;;,75,75,0;40,chars16x16dEncounters2;ENCOUNTER,Ghost Ship Anchor;New Ghost Ship Anchor
-22042;Ghost Ship;Character;;,80,80,0,250,250,0;7,charsVeteran16x16;;New Ghost Ship
+22042;Frozen Ship;Character;;,80,80,0,250,250,0;16,oryxHordeChars16x16;;New Ghost Ship
 22043;;Character;;;0,invisible;;New Phoenix Lord Spawner
 22044;;GameObject;;;136,innerWorkingsObjects8x8;;New Train Point 1
 22045;;Projectile;;;432,oryxHordeObjects8x8;;Primal Arcana Projectile Red
@@ -20231,7 +20232,7 @@
 29204;Oryxmas Snowman Tier 2;Character;;,60,60,0,70,70,0;81,oryxHordeChars16x16;Oryxmas Snowman;Oryxmas Snowman R
 29205;Event Portal Dropper;GameObject;;;0,invisible;Event Portal Dropper;Event Portal Dropper
 29206;Event Portals;GameObject;;;0,invisible;Event Portals;Event Portals
-29207;Loot Broom;Character;;;92,oryxHordeChars16x16;ENEMY,MINION,STASISIMMUNE,TRACKLOOT,CRITTER,MINION_STRONG,Loot Goblin;Loot Goblin
+29207;Loot Elf;Character;;;50,oryxHordeChars16x16;ENEMY,MINION,STASISIMMUNE,TRACKLOOT,CRITTER,MINION_STRONG,Loot Goblin;Loot Goblin
 29208;Small Present;Character;;;;ENEMY,MINION,STASISIMMUNE,MINION_WEAK;Oryxmas Present Small Realm
 29209;Hadopelagic Jellyfish;Character;Gods;,150,150,0,120,120,0,120,120,0;2,deepSeaChars16x16;ENEMY,MINION,DEEPSEA,GOD,MINION_HIGH,VETERAN;Deep Sea Jellyfish
 29210;;GameObject;;;439,lofiObjBig;;destnex Trickster Grave
@@ -23460,17 +23461,17 @@
 32950;;Equipment;;;318,d2LofiObjEmbed;;Malogia Fragment x24
 32951;;Equipment;;;318,d2LofiObjEmbed;;Malogia Fragment x25
 32952;;GameObject;;;0,invisible;;The Appetizer Spawner
-32953;The Appetizer;GameObject;;;0,invisible;ENEMY,MINION;The Appetizer Initiator
-32954;;Character;;,60,60,1,65,65,1,70,70,1,75,75,1,80,80,1,85,85,1,90,90,1,95,95,1,100,100,1,105,105,1,110,110,1,115,115,1,120,120,1,125,125,1,130,130,1,90,90,0,100,100,0,110,110,0,120,120,0,130,130,0;161,chars16x16rEncounters;ENEMY,BOSSFIGHT,MINIBOSS,HUMANOID,GOD,QUEST,STASISIMMUNE,TRACKLOOT;The Appetizer
+32953;The Santappetizer;GameObject;;;0,invisible;ENEMY,MINION;The Appetizer Initiator
+32954;The Santappetizer;Character;;,60,60,1,65,65,1,70,70,1,75,75,1,80,80,1,85,85,1,90,90,1,95,95,1,100,100,1,105,105,1,110,110,1,115,115,1,120,120,1,125,125,1,130,130,1,90,90,0,100,100,0,110,110,0,120,120,0,130,130,0;162,chars16x16rEncounters;ENEMY,BOSSFIGHT,MINIBOSS,HUMANOID,GOD,QUEST,STASISIMMUNE,TRACKLOOT;The Appetizer
 32955;;GameObject;;;0,invisible;ENEMY,MINION;AppetizerTeleportHelper
-32956;The Appetizer;Character;FoodPile;;464,lofiObjBig;ENEMY,MINION,STASISIMMUNE,TRACKLOOT,MINION_STRONG;Pile of Power Pizza
-32957;The Appetizer;Character;FoodPile;;465,lofiObjBig;ENEMY,MINION,STASISIMMUNE,TRACKLOOT,MINION_STRONG;Pile of Chocolate Cream Sandwich Cookie
-32958;The Appetizer;Character;FoodPile;;466,lofiObjBig;ENEMY,MINION,STASISIMMUNE,TRACKLOOT,MINION_STRONG;Pile of Grapes of Wrath
-32959;The Appetizer;Character;FoodPile;;467,lofiObjBig;ENEMY,MINION,STASISIMMUNE,TRACKLOOT,MINION_STRONG;Pile of Superburger
-32960;The Appetizer;Character;FoodPile;;468,lofiObjBig;ENEMY,MINION,STASISIMMUNE,TRACKLOOT,MINION_STRONG;Pile of Ambrosia
-32961;The Appetizer;GameObject;;;0,invisible;;FoodPileSpawner
-32962;The Appetizer;GameObject;;;0,invisible;ENEMY,MINION;CircleAttackAnchor
-32963;The Appetizer;Character;;,60,60,1,65,65,1,70,70,1,75,75,1,80,80,1,85,85,1,90,90,1,95,95,1,100,100,1,105,105,1,110,110,1,115,115,1,120,120,1,125,125,1,130,130,1;0,invisible;ENEMY,MINION;Food Shot
+32956;The Santappetizer;Character;FoodPile;;464,lofiObjBig;ENEMY,MINION,STASISIMMUNE,TRACKLOOT,MINION_STRONG;Pile of Power Pizza
+32957;The Santappetizer;Character;FoodPile;;465,lofiObjBig;ENEMY,MINION,STASISIMMUNE,TRACKLOOT,MINION_STRONG;Pile of Chocolate Cream Sandwich Cookie
+32958;The Santappetizer;Character;FoodPile;;466,lofiObjBig;ENEMY,MINION,STASISIMMUNE,TRACKLOOT,MINION_STRONG;Pile of Grapes of Wrath
+32959;The Santappetizer;Character;FoodPile;;467,lofiObjBig;ENEMY,MINION,STASISIMMUNE,TRACKLOOT,MINION_STRONG;Pile of Superburger
+32960;The Santappetizer;Character;FoodPile;;468,lofiObjBig;ENEMY,MINION,STASISIMMUNE,TRACKLOOT,MINION_STRONG;Pile of Ambrosia
+32961;The Santappetizer;GameObject;;;0,invisible;;FoodPileSpawner
+32962;The Santappetizer;GameObject;;;0,invisible;ENEMY,MINION;CircleAttackAnchor
+32963;The Santappetizer;Character;;,60,60,1,65,65,1,70,70,1,75,75,1,80,80,1,85,85,1,90,90,1,95,95,1,100,100,1,105,105,1,110,110,1,115,115,1,120,120,1,125,125,1,130,130,1;0,invisible;ENEMY,MINION;Food Shot
 32964;;Projectile;;;208,oryxHordeObjects8x8;;Small Pizza Shot
 32965;;Projectile;;;209,oryxHordeObjects8x8;;Medium Pizza Shot
 32966;;Projectile;;;210,oryxHordeObjects8x8;;Large Pizza Shot
@@ -23486,8 +23487,8 @@
 32976;;Projectile;;;220,oryxHordeObjects8x8;;Small Ambrosia Shot
 32977;;Projectile;;;221,oryxHordeObjects8x8;;Medium Ambrosia Shot
 32978;;Projectile;;;222,oryxHordeObjects8x8;;Large Ambrosia Shot
-32979;The Appetizer;GameObject;;;224,oryxHordeObjects8x8;ENEMY,MINION;BrownBomb
-32980;The Appetizer;GameObject;;;240,oryxHordeObjects8x8;ENEMY,MINION;GreenBomb
+32979;The Santappetizer;GameObject;;;224,oryxHordeObjects8x8;ENEMY,MINION;BrownBomb
+32980;The Santappetizer;GameObject;;;240,oryxHordeObjects8x8;ENEMY,MINION;GreenBomb
 32981;;Projectile;;;80,undeadLairObjects8x8;;UDL Green Star
 32982;;Projectile;;;81,undeadLairObjects8x8;;UDL Grey Star
 32983;;Projectile;;;82,undeadLairObjects8x8;;UDL Orange Bolt
@@ -23512,7 +23513,7 @@
 33002;;Projectile;;;724,d2LofiObjEmbed;;Measuring Wand Projectile
 33003;;Projectile;;;729,d2LofiObjEmbed;;Sawblade Projectile
 33004;;Projectile;;;1,undeadLairObjects8x8;;Doom Arrow
-33005;The Appetizer;GameObject;;,60,60,1,65,65,1,70,70,1,75,75,1,80,80,1,85,85,1,90,90,1,95,95,1,100,100,1,105,105,1,110,110,1,115,115,1,120,120,1,125,125,1,130,130,1;0,invisible;ENEMY,MINION;SpirographAnchor
+33005;The Santappetizer;GameObject;;,60,60,1,65,65,1,70,70,1,75,75,1,80,80,1,85,85,1,90,90,1,95,95,1,100,100,1,105,105,1,110,110,1,115,115,1,120,120,1,125,125,1,130,130,1;0,invisible;ENEMY,MINION;SpirographAnchor
 33006;;Projectile;;;111,undeadLairObjects8x8;;UDL Brown Shot
 33007;;Projectile;;;95,undeadLairObjects8x8;;UDL Blue Star
 33008;;Projectile;;;110,undeadLairObjects8x8;;UDL Blue Shot
@@ -26662,6 +26663,8 @@
 40560;8/8 Ocean Trench Gravestone;Gravestone;;;175,lofiGravestone16x16;;Ocean Trench Gravestone 11
 40561;;Skin;;;1348,playerskins;;Last Breath Thessal
 40562;;Equipment;;;1348,playerskins;;Last Breath Thessal Skin
+40563;;Skin;;;1349,playerskins;;Mini Frozen Golem Wizard
+40564;;Equipment;;;1349,playerskins;;Mini Frozen Golem Wizard Skin
 40597;;Equipment;;;1847,d2LofiObjEmbed;;Exalted Druid Token x1
 40598;;Equipment;;;1847,d2LofiObjEmbed;;Exalted Druid Token x2
 40599;;Equipment;;;1847,d2LofiObjEmbed;;Exalted Druid Token x3
@@ -29930,7 +29933,7 @@
 45657;;GameObject;;;105,lairOfDraconisObjects8x8;;LOD Black Rock Top
 45658;;GameObject;;;2,lairOfDraconisChars8x8;;LOD Viridian Soul Shard Corpse
 45659;;GameObject;;;106,lairOfDraconisObjects8x8;;LOD Blue Rock
-45660;The Keyper;GameObject;;;0,invisible;;Keyper Spawner
+45660;The Skeyper;GameObject;;;0,invisible;;Keyper Spawner
 45661;Abundant Shield;Character;;,85,85,0;107,lairOfDraconisObjects16x16;ENEMY;LOD Abundant Shield Projectile
 45662;;GameObject;;;0,invisible;;LOD Limoz Helper
 45663;;Projectile;;;403,oryxSanctuaryObjects8x8;;O3 Purple Stake
@@ -30571,7 +30574,7 @@
 46298;;Projectile;;;316,oryxSanctuaryObjects16x16;;Treasurer Shuriken R
 46299;;GameObject;;;446,lofiObjBig;;destnex Samurai Grave
 46300;;Character;;;2,lofiObj;CHEST;O3 Potion Chest
-46301;;GameObject;;;19,d3Chars8x8rEmbed;;O3 Benefactor
+46301;;GameObject;;;21,oryxHordeChars8x8;;O3 Benefactor
 46302;;GameObject;;;0,invisible;;O3 Benefactor Portal
 46303;;GameObject;;;34,lofiEnvironment3;;Arena DC RV
 46304;;GameObject;;;447,lofiObjBig;;destnex Bard Grave
@@ -35293,37 +35296,37 @@
 52988;Sanguine Forest Beacon (Veteran);Beacon;;;0,invisible;BEACON;Teleport Beacon Sanguine Forest
 52989;Runic Tundra Beacon (Veteran);Beacon;;;0,invisible;BEACON;Teleport Beacon Runic Tundra
 52990;Legion Beach Guard;Character;;,15,15,0;66,Rookie_8x8;ENEMY,STASISIMMUNE,BEACON_GUARDIAN;Beacon Guardian Shore
-52991;Legion Nature Ruins Guard;Character;;,20,20,0,30,30,0;64,Rookie_8x8;ENEMY,STASISIMMUNE,BEACON_GUARDIAN;Beacon Guardian Forest
-52992;Legion Undead Forest Guard;Character;;,15,15,0;64,Rookie_8x8;ENEMY,STASISIMMUNE,BEACON_GUARDIAN;Beacon Guardian Undead Forest
-52993;Legion Desert Guard;Character;;,20,20,0,0,0,0;65,Rookie_8x8;ENEMY,STASISIMMUNE,BEACON_GUARDIAN;Beacon Guardian Desert
-52994;Legion Plains Guard;Character;;,30,30,0;66,Rookie_8x8;ENEMY,STASISIMMUNE,BEACON_GUARDIAN;Beacon Guardian Plains
-52995;Legion City Guardian;Character;;,40,40,1,40,40,1,40,40,1,75,75,0;46,Rookie_16x16;ENEMY,STASISIMMUNE,BEACON_GUARDIAN;Beacon Guardian Abandoned City
+52991;Legion Nature Ruins Guard;Character;;,20,20,0,30,30,0;95,Rookie_8x8;ENEMY,STASISIMMUNE,BEACON_GUARDIAN;Beacon Guardian Forest
+52992;Legion Undead Forest Guard;Character;;,15,15,0;95,Rookie_8x8;ENEMY,STASISIMMUNE,BEACON_GUARDIAN;Beacon Guardian Undead Forest
+52993;Legion Desert Guard;Character;;,20,20,0,0,0,0;96,Rookie_8x8;ENEMY,STASISIMMUNE,BEACON_GUARDIAN;Beacon Guardian Desert
+52994;Legion Plains Guard;Character;;,30,30,0;97,Rookie_8x8;ENEMY,STASISIMMUNE,BEACON_GUARDIAN;Beacon Guardian Plains
+52995;Legion City Guardian;Character;;,40,40,1,40,40,1,40,40,1,75,75,0;96,Rookie_16x16;ENEMY,STASISIMMUNE,BEACON_GUARDIAN;Beacon Guardian Abandoned City
 52996;Legion Reef Guardian;Character;;,60,60,0,80,80,0;10,oryxSanctuaryChars16x16;ENEMY,STASISIMMUNE,BEACON_GUARDIAN;Beacon Guardian Coral Reefs
-52997;Legion Church Guardian;Character;;,40,40,1,75,75,1;39,Rookie_16x16;ENEMY,STASISIMMUNE,BEACON_GUARDIAN;Beacon Guardian Dead Church
-52998;Reanimated Legion Minion;Character;;,50,50,0;70,Rookie_8x8;;Beacon Guardian Dead Church Minion
-52999;Legion Graveyard Guardian;Character;;,60,60,0,100,100,0;44,Rookie_16x16;ENEMY,STASISIMMUNE,BEACON_GUARDIAN;Beacon Guardian Haunted Hallows
-53000;Legion Hell Guardian;Character;;,80,80,0,40,40,1;38,Rookie_16x16;ENEMY,STASISIMMUNE,BEACON_GUARDIAN;Beacon Guardian Risen Hell
-53001;Legion Cove Guardian;Character;;,60,60,0,60,60,0;43,Rookie_16x16;ENEMY,STASISIMMUNE,BEACON_GUARDIAN;Beacon Guardian Shipwreck Cove
-53002;Legion Fey Guardian;Character;;,80,80,0,80,80,0,80,80,0,40,40,1;42,Rookie_16x16;ENEMY,STASISIMMUNE,BEACON_GUARDIAN;Beacon Guardian Sprite Forest
-53003;Legion Colonel;Character;;,145,145,0,115,115,0,180,180,0,155,155,0,135,135,0;33,Rookie_16x16;ENEMY,STASISIMMUNE,BEACON_GUARDIAN;Beacon Guardian Carboniferous
+52997;Legion Church Guardian;Character;;,40,40,1,75,75,1;97,Rookie_16x16;ENEMY,STASISIMMUNE,BEACON_GUARDIAN;Beacon Guardian Dead Church
+52998;Reanimated Legion Minion;Character;;,50,50,0;98,Rookie_8x8;;Beacon Guardian Dead Church Minion
+52999;Legion Graveyard Guardian;Character;;,60,60,0,100,100,0;98,Rookie_16x16;ENEMY,STASISIMMUNE,BEACON_GUARDIAN;Beacon Guardian Haunted Hallows
+53000;Legion Hell Guardian;Character;;,80,80,0,40,40,1;99,Rookie_16x16;ENEMY,STASISIMMUNE,BEACON_GUARDIAN;Beacon Guardian Risen Hell
+53001;Legion Cove Guardian;Character;;,60,60,0,60,60,0;100,Rookie_16x16;ENEMY,STASISIMMUNE,BEACON_GUARDIAN;Beacon Guardian Shipwreck Cove
+53002;Legion Fey Guardian;Character;;,80,80,0,80,80,0,80,80,0,40,40,1;102,Rookie_16x16;ENEMY,STASISIMMUNE,BEACON_GUARDIAN;Beacon Guardian Sprite Forest
+53003;Legion Colonel;Character;;,145,145,0,115,115,0,180,180,0,155,155,0,135,135,0;103,Rookie_16x16;ENEMY,STASISIMMUNE,BEACON_GUARDIAN;Beacon Guardian Carboniferous
 53004;Captured Prehistoric Beacon;Character;;;0,invisible;;Beacon Guardian Carboniferous Attack Anchor
 53005;;GameObject;;;19,oryxSanctuaryObjects32x32;;Beacon Guardian Carboniferous Patrol Point
 53006;;GameObject;;;19,oryxSanctuaryObjects32x32;;Beacon Guardian Carboniferous Patrol Point Helper
 53007;Legion Soldier;Character;;,135,135,0,60,60,1,100,100,0,120,120,0,120,120,0;2,oryxSanctuaryChars16x16;;Beacon Guardian Carboniferous Minion
 53008;Legion Abyssal Defender;Character;;,1,1,1;2,oryxSanctuaryChars16x16;ENEMY,STASISIMMUNE,BEACON_GUARDIAN;Beacon Guardian Deep Sea Abyss
-53009;Legion Commissioner;Character;;,100,100,0,100,100,0,100,100,0,100,100,0,100,100,0,100,100,0,100,100,0;37,Rookie_16x16;ENEMY,STASISIMMUNE,BEACON_GUARDIAN;Beacon Guardian Floral Escape
+53009;Legion Commissioner;Character;;,100,100,0,100,100,0,100,100,0,100,100,0,100,100,0,100,100,0,100,100,0;105,Rookie_16x16;ENEMY,STASISIMMUNE,BEACON_GUARDIAN;Beacon Guardian Floral Escape
 53010;Captured Floral Beacon;Character;;,140,140,0;0,invisible;;Beacon Guardian Floral Escape Attack Anchor
 53011;Intentional Game Mechanic;Character;;,0,0,0;97,undeadLairObjects8x8;;Beacon Guardian Floral Escape Teleport Point
-53012;Legion Commissioner;Character;;,100,100,0;37,Rookie_16x16;;Beacon Guardian Floral Escape Decoy
-53013;Legion Missionary;Character;;,140,140,0,140,140,0,120,120,0,120,120,0,120,120,0,160,160,0,160,160,0,140,140,0,140,140,0,140,140,0;34,Rookie_16x16;ENEMY,STASISIMMUNE,BEACON_GUARDIAN;Beacon Guardian Sanguine Forest
+53012;Legion Commissioner;Character;;,100,100,0;105,Rookie_16x16;;Beacon Guardian Floral Escape Decoy
+53013;Legion Missionary;Character;;,140,140,0,140,140,0,120,120,0,120,120,0,120,120,0,160,160,0,160,160,0,140,140,0,140,140,0,140,140,0;106,Rookie_16x16;ENEMY,STASISIMMUNE,BEACON_GUARDIAN;Beacon Guardian Sanguine Forest
 53014;Captured Sanguine Beacon;Character;;;0,invisible;;Beacon Guardian Sanguine Forest Attack Anchor
 53015;;GameObject;;;0,invisible;;Beacon Guardian Sanguine Forest Patrol Point
 53016;;GameObject;;;0,invisible;;Beacon Guardian Sanguine Forest Orb Helper
-53017;Legion Missionary Holy Orb;Character;;,90,90,0;80,archbishopObjects16x16;;Beacon Guardian Sanguine Forest Light Orb
-53018;Legion Missionary Chaos Orb;Character;;,110,110,0;96,archbishopObjects16x16;;Beacon Guardian Sanguine Forest Dark Orb
+53017;Legion Missionary Holy Orb;Character;;,90,90,0;12,Rookie_24x24;;Beacon Guardian Sanguine Forest Light Orb
+53018;Legion Missionary Chaos Orb;Character;;,110,110,0;12,Rookie_16x16;;Beacon Guardian Sanguine Forest Dark Orb
 53019;Legion Missionary Holy Beam;Character;;;0,invisible;ENEMY;Beacon Guardian Sanguine Forest Light Beam
 53020;Legion Missionary Chaos Beam;Character;;;0,invisible;ENEMY;Beacon Guardian Sanguine Forest Dark Beam
-53021;Legion Principal;Character;;,115,115,0,65,65,1;47,Rookie_16x16;ENEMY,STASISIMMUNE,BEACON_GUARDIAN;Beacon Guardian Runic Tundra
+53021;Legion Principal;Character;;,115,115,0,65,65,1;107,Rookie_16x16;ENEMY,STASISIMMUNE,BEACON_GUARDIAN;Beacon Guardian Runic Tundra
 53022;Captured Frozen Beacon;Character;;,155,155,0;0,invisible;;Beacon Guardian Runic Tundra Attack Anchor
 53023;Legion Principal Portal;Character;;,115,115,0;6,Rookie_16x16;;Beacon Guardian Runic Tundra Portal
 53024;Legion Principal Portal;Character;;,125,125,0,150,150,0;29,Rookie_24x24;;Beacon Guardian Runic Tundra Big Portal
@@ -37032,7 +37035,49 @@
 63901;;Projectile;;;998,lofiObj6;;Sweettreats Dagger Projectile
 63902;;Equipment;;2,85,100,0;991,lofiObj6;EQUIPMENT,WEAPON,DAGGER,UT,TAB_UT,POWERTIER_B,RESKIN,XPBONUS,ORG_LIBRARY;Sweettreats Dagger
 63903;;Projectile;;;1088,lofiObj6;;Sweettreats Bow Projectile
+63911;Frozen Golem Staff;Equipment;;17,175,210,0;1288,lofiObj6;EQUIPMENT,WEAPON,STAFF,ST,TAB_ST,ST_WEAPON,STGEN_1,POWERTIER_SS,RESKIN,XPBONUS;WWizardST0
+63912;Frozen Golem Spell;Equipment;;11,85,145,1;1290,lofiObj6;EQUIPMENT,ABILITY,SPELL,STATMOD,ST,TAB_ST,ST_ABILITY,STGEN_1,POWERTIER_SS,RESKIN,XPBONUS,MPCOST;WWizardST1
+63914;Thick Winter Coat;Equipment;;;1291,lofiObj6;EQUIPMENT,ARMOR,ROBE,SUMMONPOWERED,ST,TAB_ST,ST_ARMOR,STGEN_1,POWERTIER_S,RESKIN,XPBONUS;WWizardST2
+63915;Frozen Golem Core;Equipment;;;1292,lofiObj6;EQUIPMENT,RING,ST,TAB_ST,ST_RING,STGEN_1,POWERTIER_A,RESKIN,XPBONUS;WWizardST3
+63918;;Projectile;;;1293,lofiObj6;;Frozen Golem Staff Projectile
+63919;;Projectile;;;1294,lofiObj6;;Frozen Golem Spell Projectile
+63920;;Projectile;;;1296,lofiObj6;;Frozen Golem Staff Projectile Big
+63921;;Projectile;;;1297,lofiObj6;;Frozen Golem Shard Projectile
+63922;;Projectile;;;1299,lofiObj6;;Frozen Golem Frost Projectile
+63923;Frost Golem;Summon;;,90,100,0;198,oryxHordeChars16x16;;Frozen Golem Frost Summon
+63926;Shard Golem;Summon;;,130,150,1;197,oryxHordeChars16x16;;Frozen Golem Shard Summon
+63927;;Skin;;;797,playerskins16;;Frozen Golem Wizard Set Skin
 63993;;Skin;;;51,players;;Evolutionary Skeletosaur
+64833;;Equipment;;;2110,d2LofiObjEmbed;;Frozen Fragments x1
+64834;;Equipment;;;2110,d2LofiObjEmbed;;Frozen Fragments x2
+64835;;Equipment;;;2110,d2LofiObjEmbed;;Frozen Fragments x3
+64836;;Equipment;;;2110,d2LofiObjEmbed;;Frozen Fragments x4
+64837;;Equipment;;;2110,d2LofiObjEmbed;;Frozen Fragments x5
+64838;;Equipment;;;2110,d2LofiObjEmbed;;Frozen Fragments x6
+64839;;Equipment;;;2110,d2LofiObjEmbed;;Frozen Fragments x7
+64840;;Equipment;;;2110,d2LofiObjEmbed;;Frozen Fragments x8
+64841;;Equipment;;;2110,d2LofiObjEmbed;;Frozen Fragments x9
+64842;;Equipment;;;2110,d2LofiObjEmbed;;Frozen Fragments x10
+64843;;Equipment;;;2110,d2LofiObjEmbed;;Frozen Fragments x11
+64844;;Equipment;;;2110,d2LofiObjEmbed;;Frozen Fragments x12
+64845;;Equipment;;;2110,d2LofiObjEmbed;;Frozen Fragments x13
+64846;;Equipment;;;2110,d2LofiObjEmbed;;Frozen Fragments x14
+64847;;Equipment;;;2110,d2LofiObjEmbed;;Frozen Fragments x15
+64848;;Equipment;;;2110,d2LofiObjEmbed;;Frozen Fragments x16
+64849;;Equipment;;;2110,d2LofiObjEmbed;;Frozen Fragments x17
+64850;;Equipment;;;2110,d2LofiObjEmbed;;Frozen Fragments x18
+64851;;Equipment;;;2110,d2LofiObjEmbed;;Frozen Fragments x19
+64852;;Equipment;;;2110,d2LofiObjEmbed;;Frozen Fragments x20
+64853;;Equipment;;;2110,d2LofiObjEmbed;;Frozen Fragments x21
+64854;;Equipment;;;2110,d2LofiObjEmbed;;Frozen Fragments x22
+64855;;Equipment;;;2110,d2LofiObjEmbed;;Frozen Fragments x23
+64856;;Equipment;;;2110,d2LofiObjEmbed;;Frozen Fragments x24
+64857;;Equipment;;;2110,d2LofiObjEmbed;;Frozen Fragments x25
+64858;;Equipment;;;2110,d2LofiObjEmbed;;Frozen Fragments x26
+64859;;Equipment;;;2110,d2LofiObjEmbed;;Frozen Fragments x27
+64860;;Equipment;;;2110,d2LofiObjEmbed;;Frozen Fragments x28
+64861;;Equipment;;;2110,d2LofiObjEmbed;;Frozen Fragments x29
+64862;;Equipment;;;2110,d2LofiObjEmbed;;Frozen Fragments x30
 64863;;Skin;;;1041,playerskins;;Desert Wind Druid
 64864;;Equipment;;;1041,playerskins;;Desert Wind Druid Skin
 64865;Uncommon Voided Epic Quest Chest;Equipment;;;425,d2LofiObjEmbed;EQUIPMENT,CONSUMABLE,UT;Uncommon Voided Quest Chest Item

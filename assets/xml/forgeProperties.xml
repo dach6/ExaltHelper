@@ -9137,7 +9137,19 @@
     <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
     <RequireDismantleWithLabel amount="2">ORG_DDOCKS</RequireDismantleWithLabel>
   </ForgeProperties>
-  <ForgeProperties type="0x4D2C" id="Pirate King's Cutlass Gold">
+  <ForgeProperties type="0x4D2C" id="Pirate King's Cutlass Not Gold">
+    <CanDismantle />
+    <CanCraft />
+    <Description>Requires 2 items [sprite='CollectionIcon' index=141]</Description>
+    <DismantleRequirements common="30" rare="15" legendary="0" mythical="0" />
+    <CraftRequirements common="120" rare="60" legendary="0" mythical="0" />
+    <ForgefireCost>500</ForgefireCost>
+    <ForgefireDismantle>0</ForgefireDismantle>
+    <ForgeTab>0</ForgeTab>
+    <HideItemsWithLabels>TAB_ST,TIERED,ALIEN_ESSENCE</HideItemsWithLabels>
+    <RequireDismantleWithLabel amount="2">ORG_DDOCKS</RequireDismantleWithLabel>
+  </ForgeProperties>
+  <ForgeProperties type="0x4D30" id="Pirate King's Cutlass Gold">
     <CanDismantle />
     <CanCraft />
     <Description>Requires 2 items [sprite='CollectionIcon' index=141]</Description>
@@ -23055,5 +23067,37 @@
     <ForgefireCost>0</ForgefireCost>
     <ForgefireDismantle>-120</ForgefireDismantle>
     <Ingredient />
+  </ForgeProperties>
+  <ForgeProperties type="0xF9A7" id="WWizardST0">
+    <CanDismantle />
+    <Description />
+    <DismantleRequirements common="0" rare="0" legendary="0" mythical="20" />
+    <CraftRequirements common="0" rare="0" legendary="0" mythical="0" />
+    <ForgefireCost>500</ForgefireCost>
+    <ForgefireDismantle>0</ForgefireDismantle>
+  </ForgeProperties>
+  <ForgeProperties type="0xF9A8" id="WWizardST1">
+    <CanDismantle />
+    <Description />
+    <DismantleRequirements common="0" rare="0" legendary="0" mythical="20" />
+    <CraftRequirements common="0" rare="0" legendary="0" mythical="0" />
+    <ForgefireCost>500</ForgefireCost>
+    <ForgefireDismantle>0</ForgefireDismantle>
+  </ForgeProperties>
+  <ForgeProperties type="0xF9AA" id="WWizardST2">
+    <CanDismantle />
+    <Description />
+    <DismantleRequirements common="0" rare="0" legendary="0" mythical="15" />
+    <CraftRequirements common="0" rare="0" legendary="0" mythical="0" />
+    <ForgefireCost>500</ForgefireCost>
+    <ForgefireDismantle>0</ForgefireDismantle>
+  </ForgeProperties>
+  <ForgeProperties type="0xF9AB" id="WWizardST3">
+    <CanDismantle />
+    <Description />
+    <DismantleRequirements common="0" rare="0" legendary="0" mythical="10" />
+    <CraftRequirements common="0" rare="0" legendary="0" mythical="0" />
+    <ForgefireCost>500</ForgefireCost>
+    <ForgefireDismantle>0</ForgefireDismantle>
   </ForgeProperties>
 </Objects>

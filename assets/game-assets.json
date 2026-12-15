@@ -1,27 +1,27 @@
 {
     "schemaVersion":  1,
-    "gameVersion":  "7.3.0.2.0",
+    "gameVersion":  "7.3.1.0.0",
     "provenance":  {
                        "origin":  "Locally installed official Production client",
-                       "extractedUtc":  "2026-12-11T04:01:51.0000000Z",
+                       "extractedUtc":  "2026-12-15T21:46:07.2445242Z",
                        "sources":  [
                                        {
                                            "fileName":  "resources.assets",
                                            "relativePath":  "resources.assets",
-                                           "sha256":  "82324B875C8C0002C91EE38628D0B86D479AE95332A2BB9F628A6422AA311BF3",
-                                           "bytes":  430784544
+                                           "sha256":  "C6355B28B84AC83118D7EBF989D7C2F52253610D0891710E036A24A69D0615D1",
+                                           "bytes":  430831936
                                        },
                                        {
                                            "fileName":  "global-metadata.dat",
                                            "relativePath":  "il2cpp_data/Metadata/global-metadata.dat",
-                                           "sha256":  "77D9EFDF8B103E5B8AAB248127D595C94C042965722EEE6832B15D41579F6D27",
-                                           "bytes":  17806056
+                                           "sha256":  "496D0D1A154ADE94A7958BBCB5AFBDA9A84AB999F923C7C3B1382E8EE8F64AD4",
+                                           "bytes":  17588444
                                        }
                                    ],
                        "versionEvidence":  {
-                                               "byteOffset":  11286306,
+                                               "byteOffset":  10822652,
                                                "fileName":  "global-metadata.dat",
-                                               "value":  "7.3.0.2.0"
+                                               "value":  "7.3.1.0.0"
                                            },
                        "extractor":  {
                                          "fileName":  "Tomato-v1.9.2.jar",
@@ -37,22 +37,21 @@
                                                     ]
                    },
     "counts":  {
-                   "objects":  37202,
-                   "runtimeObjects":  37200,
-                   "items":  12944,
+                   "objects":  37247,
+                   "runtimeObjects":  37245,
+                   "items":  12980,
                    "grounds":  10499,
-                   "objectRows":  37683,
+                   "objectRows":  37728,
                    "groundRows":  10499
                },
     "changes":  {
-                    "previousGameVersion":  "7.3.0.1.0",
+                    "previousGameVersion":  "7.3.0.2.0",
                     "previousObjectsSha256":  "317EE86B4E02D5F88023B317B18E7719917D0198668ED6C8F8EA6B0006BB2820",
-                    "addedObjects":  0,
-                    "changedObjects":  0,
+                    "addedObjects":  45,
+                    "changedObjects":  87,
                     "removedObjects":  0,
-                    "addedItems":  0,
-                    "addedGrounds":  0,
-                    "note":  "Client binary and metadata hotfix (GameAssembly.dll, global-metadata.dat, and 64-byte resources.assets update); all 257 extracted XML, sprite, and flatbuffer assets are byte-identical to 7.3.0.1.0."
+                    "addedItems":  36,
+                    "addedGrounds":  0
                 },
     "sourceIdExceptions":  [
                                {
@@ -92,14 +91,14 @@
                        },
     "nativeHook":  {
                        "file":  "ExaltHelper_Data/version.dll",
-                       "status":  "Retained unchanged. Required 16 IL2CPP exports present in current GameAssembly.dll; game-specific mappings and authenticated gameplay remain unverified for 7.3.0.2.0.",
-                       "gameAssemblySha256":  "4DD1A3EED345701AED160267DCC185DAD55972316B700E841D15D0F6560ACD43"
+                       "status":  "Retained unchanged. Required 16 IL2CPP exports present in current GameAssembly.dll; game-specific mappings and authenticated gameplay remain unverified for 7.3.1.0.0.",
+                       "gameAssemblySha256":  "6DAF801793B5892D604EA19313A3CAD3BF6A04AC214BC6707F0D76D6FF59C7A9"
                    },
     "files":  [
                   {
                       "relativePath":  "ExaltHelper_Data/Objects.xml",
-                      "sha256":  "317EE86B4E02D5F88023B317B18E7719917D0198668ED6C8F8EA6B0006BB2820",
-                      "bytes":  30779505
+                      "sha256":  "8695F03152236F4ABC87B88C82721E0C1CCDA02C1A2787F8622350A31B2AAE0A",
+                      "bytes":  30814934
                   },
                   {
                       "relativePath":  "ExaltHelper_Data/GroundTypes.xml",
@@ -108,8 +107,8 @@
                   },
                   {
                       "relativePath":  "ObjectID.list",
-                      "sha256":  "A747C7383346DD8CE1FF124F364972E76F62B7D7FB3A2E0A1C4050E40F65B987",
-                      "bytes":  3041788,
+                      "sha256":  "0327CE6D841333688CBA2602271645DD57B63A0E96C1900987ECAA1F81004432",
+                      "bytes":  3045175,
                       "embeddedResource":  "ObjectID.list"
                   },
                   {
@@ -119,18 +118,18 @@
                   },
                   {
                       "relativePath":  "assets/flatbuffer/spritesheetf",
-                      "sha256":  "711C6CF3EF65AF49D05572BE5287BE1569478B0B71C4ECD847262E3B2010CA19",
-                      "bytes":  13985400
+                      "sha256":  "91BC4A8DF118A7E1F704480F648D55098B6AFD6860090EF1E426057157DD1883",
+                      "bytes":  13992680
                   },
                   {
                       "relativePath":  "assets/sprites/mapObjects.png",
-                      "sha256":  "B0B14D4CB28E8797C37BAD9A55E1CE32F1E4F2605BB2113F3D0D725E1DB588B5",
-                      "bytes":  7829902
+                      "sha256":  "94A2D0267D0647D657239B355B84E21EF1349E3EF9E3A92762E509A09D2B8917",
+                      "bytes":  7829985
                   },
                   {
                       "relativePath":  "assets/sprites/characters.png",
-                      "sha256":  "21819994D91E40C012B811A17CA74FC95B53B9E36A2C923F0BD6D97D455713E5",
-                      "bytes":  8311005
+                      "sha256":  "B4413C016A301D16BFFB1EADEC532F426181388A7650DB3420DE31D142D40AD3",
+                      "bytes":  9251655
                   },
                   {
                       "relativePath":  "assets/xml/mods.xml",
@@ -139,13 +138,13 @@
                   },
                   {
                       "relativePath":  "assets/xml/enchantments.xml",
-                      "sha256":  "7E12B384634ACF644DEDB86CF945FCCC9E821B1F1F8F450D6C7A14F63B89BAEB",
-                      "bytes":  992850
+                      "sha256":  "87B689F98544BD18BF2461985AB5C14C724216C41855FEC6D9B35FD1EF1488CE",
+                      "bytes":  992871
                   },
                   {
                       "relativePath":  "assets/xml/forgeProperties.xml",
-                      "sha256":  "BF08BFD57E01349A2D2D678242CF0ADD3381169EC74787A1A81B3ABDF97274C9",
-                      "bytes":  1138203
+                      "sha256":  "2BC9292AFA4C727CFD6B31A5F87AF94490ABBCD18296B750E4BFB3638E932605",
+                      "bytes":  1140280
                   },
                   {
                       "relativePath":  "ID3.list",
@@ -155,7 +154,7 @@
                   },
                   {
                       "relativePath":  "ExaltHelper_Data/version.txt",
-                      "sha256":  "401987C0BF40611AB4E2967649454D028BD7BAA228D84EE5BF08F6E5CB6F1FEA",
+                      "sha256":  "5E0A1AFDA744133E8CDB361AB32B032CA356B76EC4CD3D61B42BA7147FC07896",
                       "bytes":  9
                   },
                   {
@@ -189,7 +188,7 @@
                                                         ],
                                         "spriteRect":  {
                                                            "x":  6838,
-                                                           "y":  1490,
+                                                           "y":  1610,
                                                            "width":  8,
                                                            "height":  8,
                                                            "atlasRelativePath":  "assets/sprites/mapObjects.png"
@@ -227,7 +226,7 @@
                                                         ],
                                         "spriteRect":  {
                                                            "x":  6838,
-                                                           "y":  1478,
+                                                           "y":  1598,
                                                            "width":  8,
                                                            "height":  8,
                                                            "atlasRelativePath":  "assets/sprites/mapObjects.png"
@@ -332,7 +331,7 @@
                                                         ],
                                         "spriteRect":  {
                                                            "x":  6838,
-                                                           "y":  1670,
+                                                           "y":  1790,
                                                            "width":  8,
                                                            "height":  8,
                                                            "atlasRelativePath":  "assets/sprites/mapObjects.png"
@@ -390,7 +389,7 @@
                                         "sprite":  true,
                                         "spriteRect":  {
                                                            "x":  6478,
-                                                           "y":  1670,
+                                                           "y":  1682,
                                                            "width":  8,
                                                            "height":  8,
                                                            "atlasRelativePath":  "assets/sprites/mapObjects.png"
@@ -399,12 +398,125 @@
                       },
                       {
                           "id":  64864,
-                          "kind":  "added",
+                          "kind":  "existing",
                           "after":  {
                                         "objectName":  "Desert Wind Druid Skin",
                                         "displayName":  "Desert Wind Druid Skin",
                                         "slotType":  10,
                                         "sprite":  false
+                                    }
+                      },
+                      {
+                          "id":  19760,
+                          "kind":  "added",
+                          "after":  {
+                                        "objectName":  "Pirate King\u0027s Cutlass Gold",
+                                        "displayName":  "Pirate King\u0027s Cutlass (Shiny)",
+                                        "slotType":  1,
+                                        "labels":  [
+                                                       "EQUIPMENT",
+                                                       "WEAPON",
+                                                       "SWORD",
+                                                       "UT",
+                                                       "TAB_UT",
+                                                       "POWERTIER_B",
+                                                       "TRADEABLE",
+                                                       "XPBONUS",
+                                                       "CUTLASS",
+                                                       "ORG_DDOCKS"
+                                                   ],
+                                        "sprite":  true,
+                                        "projectiles":  [
+                                                            {
+                                                                "id":  0,
+                                                                "minDamage":  180,
+                                                                "maxDamage":  230,
+                                                                "rateOfFire":  1.3
+                                                            }
+                                                        ],
+                                        "spriteRect":  {
+                                                           "x":  6906,
+                                                           "y":  3266,
+                                                           "width":  8,
+                                                           "height":  8,
+                                                           "atlasRelativePath":  "assets/sprites/mapObjects.png"
+                                                       }
+                                    }
+                      },
+                      {
+                          "id":  63911,
+                          "kind":  "added",
+                          "after":  {
+                                        "objectName":  "WWizardST0",
+                                        "displayName":  "Frozen Golem Staff",
+                                        "slotType":  17,
+                                        "labels":  [
+                                                       "EQUIPMENT",
+                                                       "WEAPON",
+                                                       "STAFF",
+                                                       "ST",
+                                                       "TAB_ST",
+                                                       "ST_WEAPON",
+                                                       "STGEN_1",
+                                                       "POWERTIER_SS",
+                                                       "RESKIN",
+                                                       "XPBONUS"
+                                                   ],
+                                        "sprite":  true,
+                                        "projectiles":  [
+                                                            {
+                                                                "id":  0,
+                                                                "minDamage":  175,
+                                                                "maxDamage":  210,
+                                                                "rateOfFire":  1
+                                                            }
+                                                        ],
+                                        "spriteRect":  {
+                                                           "x":  6718,
+                                                           "y":  638,
+                                                           "width":  8,
+                                                           "height":  8,
+                                                           "atlasRelativePath":  "assets/sprites/mapObjects.png"
+                                                       }
+                                    }
+                      },
+                      {
+                          "id":  63912,
+                          "kind":  "added",
+                          "after":  {
+                                        "objectName":  "WWizardST1",
+                                        "displayName":  "Frozen Golem Spell",
+                                        "slotType":  11,
+                                        "labels":  [
+                                                       "EQUIPMENT",
+                                                       "ABILITY",
+                                                       "SPELL",
+                                                       "STATMOD",
+                                                       "ST",
+                                                       "TAB_ST",
+                                                       "ST_ABILITY",
+                                                       "STGEN_1",
+                                                       "POWERTIER_SS",
+                                                       "RESKIN",
+                                                       "XPBONUS",
+                                                       "MPCOST"
+                                                   ],
+                                        "sprite":  true,
+                                        "projectiles":  [
+                                                            {
+                                                                "id":  0,
+                                                                "minDamage":  85,
+                                                                "maxDamage":  145,
+                                                                "rateOfFire":  1
+                                                            }
+                                                        ],
+                                        "spriteRect":  {
+                                                           "x":  6718,
+                                                           "y":  662,
+                                                           "width":  8,
+                                                           "height":  8,
+                                                           "atlasRelativePath":  "assets/sprites/mapObjects.png"
+                                                       }
                                     }
                       }
                   ]
